@@ -1,0 +1,94 @@
+application: "- 适用于单细胞细胞通讯（如 CellChat）中聚焦某一发送细胞亚群的跨条件对比展示，通过固定圆周节点布局、发送者同色半透明弧线、边宽映射强度与边上数值标注，直观呈现外发信号的扩张与强化格局。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；3 个运行期 CSV 表：edges.csv（33 行×4 列）；nodes.csv（11 行×4 列）；panels.csv（4 行×7 列）
+description: 在正常组织、原发灶与转移灶等不同微环境状态下，单一关键细胞亚群（如上皮细胞 Epi 或成纤维细胞 Fib）向其他所有细胞亚群发出的信号强度分布如何变化？ 适用于单细胞细胞通讯（如 CellChat）中聚焦某一发送细胞亚群的跨条件对比展示，通过固定圆周节点布局、发送者同色半透明弧线、边宽映射强度与边上数值标注，直观呈现外发信号的扩张与强化格局。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/edges.csv
+  - data/nodes.csv
+  - data/panels.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/edges.csv
+  - data/nodes.csv
+  - data/panels.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: communication-shell
+packages:
+  - dplyr
+  - ggplot2
+  - patchwork
+  - ragg
+  - readr
+plotFamily: network
+preview:
+  bytes: 455242
+  mediaType: image/png
+  path: preview.png
+  sha256: 3355480470145b57659ace32548e20fdb05138fc1c851c948d6be2a137dae2f8
+provenance:
+  - note: Prepared from reviewed Local Published entry communication-shell; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/edges.csv
+  - data/nodes.csv
+  - data/panels.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在正常组织、原发灶与转移灶等不同微环境状态下，单一关键细胞亚群（如上皮细胞 Epi 或成纤维细胞 Fib）向其他所有细胞亚群发出的信号强度分布如何变化？
+tags:
+  - communication
+  - communication-shell
+  - dplyr
+  - ggplot2
+  - network
+  - patchwork
+  - r-plot
+  - ragg
+  - readr
+  - shell
+  - synthetic-example
+thumbnail:
+  bytes: 39680
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 01f8c1c9000d03afdc11046c035d31a1811269c3cdacfaa4fb6b5e4f36250590
+title: 单源细胞传出通讯贝壳图配对比较
+titleEn: Paired Single-Sender Cell-Cell Communication Shell Diagrams

@@ -1,0 +1,91 @@
+application: "- 适用于单细胞发育、分化或状态转换轨迹分析的综合摘要展示。左、中、右三列严格等高对齐，同步读取基因模块规模与代表基因、连续拟时序表达动态及对应功能通路。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；3 个运行期 CSV 表：cluster_meta.csv（3 行×5 列）；expression.csv（19680 行×5 列）；go_terms.csv（11 行×3 列）
+description: 沿单细胞拟时序轨迹动态变化的差异基因可分为哪些时序表达模块，各模块的代表性基因与富集的 GO 生物学过程分别是什么？ 适用于单细胞发育、分化或状态转换轨迹分析的综合摘要展示。左、中、右三列严格等高对齐，同步读取基因模块规模与代表基因、连续拟时序表达动态及对应功能通路。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/cluster_meta.csv
+  - data/expression.csv
+  - data/go_terms.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/cluster_meta.csv
+  - data/expression.csv
+  - data/go_terms.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: pseudotime-go-heatmap
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+plotFamily: pseudotime_heatmap
+preview:
+  bytes: 637929
+  mediaType: image/png
+  path: preview.png
+  sha256: 854e0e1dfda1153e0cca10d9e7bb0c484faea4327eb60a6f3d57f902f77fb111
+provenance:
+  - note: Prepared from reviewed Local Published entry pseudotime-go-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/cluster_meta.csv
+  - data/expression.csv
+  - data/go_terms.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 沿单细胞拟时序轨迹动态变化的差异基因可分为哪些时序表达模块，各模块的代表性基因与富集的 GO 生物学过程分别是什么？
+tags:
+  - dplyr
+  - ggplot2
+  - go
+  - heatmap
+  - pseudotime
+  - pseudotime-go-heatmap
+  - pseudotime_heatmap
+  - r-plot
+  - ragg
+  - synthetic-example
+thumbnail:
+  bytes: 30130
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 1f8294ed0b44a7f66c75322c0b277eb1a38524bc0a8bee2c404bbb22be353d19
+title: 拟时序聚类基因热图与 GO 功能富集联排图
+titleEn: Pseudotime Trajectory Gene Cluster Heatmap with Enriched GO Terms

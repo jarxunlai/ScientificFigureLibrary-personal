@@ -1,0 +1,107 @@
+application: "- 适用于比较恢复样地或生态处理的群落组成与环境梯度，也可用同一张图对照全模型和少变量模型的样方分布、物种向量及环境拟合强度。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；8 个运行期 CSV 表：abundance.csv（50 行×8 列）；environment-fit.csv（16 行×4 列）；environment-vectors.csv（11 行×4 列）；environment.csv（50 行×9 列）；model-summary.csv（2 行×6 列）；site-groups.csv（50 行×2 列）；site-scores.csv（100 行×5 列）；species-scores.csv（14 行×4 列）
+description: 不同植被恢复年限的样方在群落组成上如何分布，哪些土壤梯度与这种排序关联较强，简化模型能否保留主要分布格局？ 适用于比较恢复样地或生态处理的群落组成与环境梯度，也可用同一张图对照全模型和少变量模型的样方分布、物种向量及环境拟合强度。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/abundance.csv
+  - data/environment-fit.csv
+  - data/environment-vectors.csv
+  - data/environment.csv
+  - data/model-summary.csv
+  - data/site-groups.csv
+  - data/site-scores.csv
+  - data/species-scores.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/abundance.csv
+  - data/environment-fit.csv
+  - data/environment-vectors.csv
+  - data/environment.csv
+  - data/model-summary.csv
+  - data/site-groups.csv
+  - data/site-scores.csv
+  - data/species-scores.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: rda-triplot
+packages:
+  - ggplot2
+  - ggrepel
+  - patchwork
+  - ragg
+plotFamily: ordination
+preview:
+  bytes: 477236
+  mediaType: image/png
+  path: preview.png
+  sha256: 22e8bce0f133ebb8ed7a4a6fc041baaa53faab3040142c37b10c35e6f9906732
+provenance:
+  - note: Prepared from reviewed Local Published entry rda-triplot; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/abundance.csv
+  - data/environment-fit.csv
+  - data/environment-vectors.csv
+  - data/environment.csv
+  - data/model-summary.csv
+  - data/site-groups.csv
+  - data/site-scores.csv
+  - data/species-scores.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 不同植被恢复年限的样方在群落组成上如何分布，哪些土壤梯度与这种排序关联较强，简化模型能否保留主要分布格局？
+tags:
+  - ggplot2
+  - ggrepel
+  - ordination
+  - patchwork
+  - r-plot
+  - ragg
+  - rda
+  - rda-triplot
+  - synthetic-example
+  - triplot
+thumbnail:
+  bytes: 30712
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: d59f8de13042c1ef47a6f4aaf4a81322a9ddbed0a9159901d6c0aa90f4719580
+title: RDA 约束排序三序图与环境因子拟合条形图
+titleEn: RDA Triplots with Environmental Fit Bars

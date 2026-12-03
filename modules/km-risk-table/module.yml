@@ -1,0 +1,88 @@
+application: "- 临床预后队列、治疗方案疗效比较与时间-事件分析的标准主图；同步展示 KM 阶梯曲线、95% 置信区间带、删失刻度、中位生存虚线、Log-rank P 值及对齐的底部风险表。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；1 个运行期 CSV 表：failure-times.csv（225 行×4 列）
+description: 不同处理或风险分层组在随访时间轴上的生存概率差异及各时间点在险样本量如何同步呈现？ 临床预后队列、治疗方案疗效比较与时间-事件分析的标准主图；同步展示 KM 阶梯曲线、95% 置信区间带、删失刻度、中位生存虚线、Log-rank P 值及对齐的底部风险表。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/failure-times.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/failure-times.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: km-risk-table
+packages:
+  - ggplot2
+  - patchwork
+  - ragg
+  - survival
+  - survminer
+plotFamily: survival
+preview:
+  bytes: 132082
+  mediaType: image/png
+  path: preview.png
+  sha256: ff0405fd9b371f8ae7abe535d07b9222d95598740c9a1e291eb771ee1ebac402
+provenance:
+  - note: Prepared from reviewed Local Published entry km-risk-table; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/failure-times.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 不同处理或风险分层组在随访时间轴上的生存概率差异及各时间点在险样本量如何同步呈现？
+tags:
+  - ggplot2
+  - km
+  - km-risk-table
+  - patchwork
+  - r-plot
+  - ragg
+  - risk
+  - survival
+  - survminer
+  - synthetic-example
+  - table
+thumbnail:
+  bytes: 34485
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 3cfd3b4977176b2c9706871e5c939d5692eaf92dfe9d30c6a97698e7cfb14e5e
+title: Kaplan-Meier 生存曲线与在险人数风险表
+titleEn: Kaplan-Meier survival curve with aligned risk table

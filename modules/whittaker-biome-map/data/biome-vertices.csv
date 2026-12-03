@@ -1,0 +1,96 @@
+"biome","temperature","precipitation"
+"Tundra",-15,8
+"Tundra",-12,30
+"Tundra",-8,46
+"Tundra",-5,63
+"Tundra",-2,60
+"Tundra",0,45
+"Tundra",-3,25
+"Tundra",-5,9
+"Boreal forest",-2,60
+"Boreal forest",-1,78
+"Boreal forest",2,111
+"Boreal forest",4,140
+"Boreal forest",6,155
+"Boreal forest",7,146
+"Boreal forest",6,112
+"Boreal forest",5,90
+"Boreal forest",4,62
+"Boreal forest",2,48
+"Boreal forest",0,45
+"Temperate seasonal forest",4,62
+"Temperate seasonal forest",5,90
+"Temperate seasonal forest",6,112
+"Temperate seasonal forest",7,146
+"Temperate seasonal forest",10,174
+"Temperate seasonal forest",15,209
+"Temperate seasonal forest",19,218
+"Temperate seasonal forest",19,110
+"Temperate seasonal forest",17,104
+"Temperate seasonal forest",14,97
+"Temperate seasonal forest",9,83
+"Temperate rain forest",10,174
+"Temperate rain forest",12,223
+"Temperate rain forest",14,246
+"Temperate rain forest",17,273
+"Temperate rain forest",19,307
+"Temperate rain forest",20,311
+"Temperate rain forest",20,258
+"Temperate rain forest",19,218
+"Temperate rain forest",15,209
+"Tropical rain forest",20,240
+"Tropical rain forest",20,258
+"Tropical rain forest",21,296
+"Tropical rain forest",23,340
+"Tropical rain forest",25,388
+"Tropical rain forest",27,428
+"Tropical rain forest",28,410
+"Tropical rain forest",29,352
+"Tropical rain forest",30,288
+"Tropical rain forest",29,264
+"Tropical rain forest",25,243
+"Tropical rain forest",22,230
+"Tropical seasonal forest/savanna",19,110
+"Tropical seasonal forest/savanna",19,218
+"Tropical seasonal forest/savanna",20,258
+"Tropical seasonal forest/savanna",20,240
+"Tropical seasonal forest/savanna",22,230
+"Tropical seasonal forest/savanna",25,243
+"Tropical seasonal forest/savanna",29,264
+"Tropical seasonal forest/savanna",30,288
+"Tropical seasonal forest/savanna",31,232
+"Tropical seasonal forest/savanna",31,175
+"Tropical seasonal forest/savanna",32,120
+"Tropical seasonal forest/savanna",31,82
+"Tropical seasonal forest/savanna",27,68
+"Tropical seasonal forest/savanna",23,65
+"Tropical seasonal forest/savanna",21,60
+"Tropical seasonal forest/savanna",19,64
+"Subtropical desert",16,7
+"Subtropical desert",17,25
+"Subtropical desert",19,64
+"Subtropical desert",21,60
+"Subtropical desert",23,65
+"Subtropical desert",27,68
+"Subtropical desert",31,82
+"Subtropical desert",32,60
+"Subtropical desert",32,28
+"Subtropical desert",32,7
+"Temperate grassland/desert",-5,9
+"Temperate grassland/desert",-3,25
+"Temperate grassland/desert",0,45
+"Temperate grassland/desert",2,48
+"Temperate grassland/desert",4,62
+"Temperate grassland/desert",9,83
+"Temperate grassland/desert",14,97
+"Temperate grassland/desert",13,73
+"Temperate grassland/desert",16,57
+"Temperate grassland/desert",19,64
+"Temperate grassland/desert",17,25
+"Temperate grassland/desert",16,7
+"Woodland/shrubland",13,73
+"Woodland/shrubland",14,97
+"Woodland/shrubland",17,104
+"Woodland/shrubland",19,110
+"Woodland/shrubland",19,64
+"Woodland/shrubland",16,57

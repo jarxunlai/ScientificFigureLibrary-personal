@@ -1,0 +1,11 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/shap_values.csv
+    format: csv
+    rows: 1280
+    columns:
+      - sample_id
+      - feature
+      - feature_value
+      - shap_value

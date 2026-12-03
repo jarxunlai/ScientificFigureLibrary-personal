@@ -1,0 +1,12 @@
+lr_pair,lr_order,is_focal
+Il17 receptor AC_Il17a,1,TRUE
+Egfr_Tgfb1,2,TRUE
+Ccl24_Ccr2,3,TRUE
+Ccl2_Ccr10,4,FALSE
+Ccl2_Ccr2,5,TRUE
+Ccr2_Ccl7,6,TRUE
+Tgfb1_aVb6 complex,7,TRUE
+Tgfb3_Tgfbeta receptor1,8,TRUE
+Ccr2_Ccl8,9,TRUE
+Cxcr6_Cxcl16,10,TRUE
+Il18 receptor_Il18,11,TRUE

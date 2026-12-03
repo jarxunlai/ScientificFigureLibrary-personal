@@ -1,0 +1,86 @@
+application: "- 展示连续变量在生存模型中的调整后关联，适用于希望保留暴露梯度又允许非线性变化的场景。读者可在指定参照值下比较不同评分的 HR，并同时查看点态置信区间。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；2 个运行期 CSV 表：spline-curve.csv（242 行×5 列）；spline-knots.csv（4 行×2 列）
+description: 调整试片制备工艺后，连续暴露评分与随访失效率的关联有多陡，在哪些评分范围内估计更精确？ 展示连续变量在生存模型中的调整后关联，适用于希望保留暴露梯度又允许非线性变化的场景。读者可在指定参照值下比较不同评分的 HR，并同时查看点态置信区间。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/spline-curve.csv
+  - data/spline-knots.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/spline-curve.csv
+  - data/spline-knots.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: restricted-cubic-spline
+packages:
+  - ggplot2
+  - ragg
+plotFamily: regression
+preview:
+  bytes: 87991
+  mediaType: image/png
+  path: preview.png
+  sha256: c6289edd7e65a0d37299abfb2a27dfd3995342f769ec18c95260d2c6435500e8
+provenance:
+  - note: Prepared from reviewed Local Published entry restricted-cubic-spline; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/spline-curve.csv
+  - data/spline-knots.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 调整试片制备工艺后，连续暴露评分与随访失效率的关联有多陡，在哪些评分范围内估计更精确？
+tags:
+  - cubic
+  - ggplot2
+  - r-plot
+  - ragg
+  - regression
+  - restricted
+  - restricted-cubic-spline
+  - spline
+  - synthetic-example
+thumbnail:
+  bytes: 20131
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 6a2d0dbd07bd98d85259703ec8ef226362e90ef99f6f85de2183d3abb0011714
+title: 限制性立方样条 Cox 回归曲线
+titleEn: Restricted Cubic Spline for Adjusted Hazard Ratios

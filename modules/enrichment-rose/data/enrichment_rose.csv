@@ -1,0 +1,96 @@
+"cell_type","treatment","pathway","neg_log10_padj","highlight","sector_rank"
+"AH-like","OA","Statin inhibition of
+cholesterol production",1.05,TRUE,1
+"AH-like","OA","PPAR-α pathway",1.35,TRUE,2
+"AH-like","OA","VEGFA-VEGFR2 signaling",1.65,FALSE,3
+"AH-like","OA","Fatty acid transporters",1.95,TRUE,4
+"AH-like","OA","Adipogenesis",2.35,TRUE,5
+"AH-like","OA","PPAR signaling",2.75,TRUE,6
+"AH-like","OA","Lipid homeostasis",3.15,FALSE,7
+"AH-like","OA","Cell-specific response",3.6,FALSE,8
+"AH-like","OA","Gastrin signaling",4.15,FALSE,9
+"AH-like","OA","IL-18 signaling",5.1,TRUE,10
+"AH-like","TGF-β1","Apoptosis (Notch3)",1.55,TRUE,1
+"AH-like","TGF-β1","Muscle contraction",1.8,TRUE,2
+"AH-like","TGF-β1","Focal adhesion",2.05,TRUE,3
+"AH-like","TGF-β1","Selenium network",2.35,FALSE,4
+"AH-like","TGF-β1","G13 signaling",2.7,FALSE,5
+"AH-like","TGF-β1","Actin cytoskeleton",3.1,TRUE,6
+"AH-like","TGF-β1","Unfolded protein response",3.65,FALSE,7
+"AH-like","TGF-β1","ECM remodeling",4.35,FALSE,8
+"AH-like","TGF-β1","MAPK cascade",5.35,FALSE,9
+"AH-like","TGF-β1","VEGFA-VEGFR2",6.9,FALSE,10
+"AH-like","PA","Steroid biosynthesis",1.45,FALSE,1
+"AH-like","PA","Nuclear receptors",1.75,FALSE,2
+"AH-like","PA","Cell-specific response",2.05,FALSE,3
+"AH-like","PA","Selenium micronutrient",2.4,FALSE,4
+"AH-like","PA","Vitamin B12 metabolism",2.8,FALSE,5
+"AH-like","PA","NF-κB survival signaling",3.25,TRUE,6
+"AH-like","PA","TNF-α signaling",3.75,TRUE,7
+"AH-like","PA","Folate metabolism",4.4,FALSE,8
+"AH-like","PA","Glucocorticoid receptor",5.2,FALSE,9
+"AH-like","PA","IL-18 signaling",6.7,TRUE,10
+"Hepatic stellate cell-like","OA","Statin inhibition of
+cholesterol production",0.95,TRUE,1
+"Hepatic stellate cell-like","OA","Apoptosis",1.2,TRUE,2
+"Hepatic stellate cell-like","OA","Nuclear receptors",1.48,FALSE,3
+"Hepatic stellate cell-like","OA","Angiogenesis",1.78,TRUE,4
+"Hepatic stellate cell-like","OA","Composition of lipid
+particles",2.08,TRUE,5
+"Hepatic stellate cell-like","OA","Neovascularization",2.42,TRUE,6
+"Hepatic stellate cell-like","OA","PPAR-α pathway",2.78,TRUE,7
+"Hepatic stellate cell-like","OA","EMT regulation",3.2,FALSE,8
+"Hepatic stellate cell-like","OA","PPAR signaling",3.65,TRUE,9
+"Hepatic stellate cell-like","OA","VEGFA-VEGFR2 signaling",4.15,FALSE,10
+"Hepatic stellate cell-like","TGF-β1","Selenium network",1.5,FALSE,1
+"Hepatic stellate cell-like","TGF-β1","Fatty liver pathway",1.75,TRUE,2
+"Hepatic stellate cell-like","TGF-β1","Translation factors",2.05,FALSE,3
+"Hepatic stellate cell-like","TGF-β1","Androgen receptor",2.38,TRUE,4
+"Hepatic stellate cell-like","TGF-β1","Actin cytoskeleton",2.75,TRUE,5
+"Hepatic stellate cell-like","TGF-β1","Ferroptosis",3.18,FALSE,6
+"Hepatic stellate cell-like","TGF-β1","Autophagy regulation",3.7,FALSE,7
+"Hepatic stellate cell-like","TGF-β1","Electron transport chain",4.4,FALSE,8
+"Hepatic stellate cell-like","TGF-β1","Proteasome degradation",5.45,FALSE,9
+"Hepatic stellate cell-like","TGF-β1","VEGFA-VEGFR2",7.05,FALSE,10
+"Hepatic stellate cell-like","PA","Nuclear receptors",1,FALSE,1
+"Hepatic stellate cell-like","PA","Cholesterol metabolism",1.25,FALSE,2
+"Hepatic stellate cell-like","PA","Laminopathy pathway",1.52,FALSE,3
+"Hepatic stellate cell-like","PA","IL-18 signaling",1.8,FALSE,4
+"Hepatic stellate cell-like","PA","Adipogenesis",2.12,FALSE,5
+"Hepatic stellate cell-like","PA","Statin inhibition of
+cholesterol",2.48,FALSE,6
+"Hepatic stellate cell-like","PA","NRF2 pathway",2.9,FALSE,7
+"Hepatic stellate cell-like","PA","Matrix organization",3.4,FALSE,8
+"Hepatic stellate cell-like","PA","Wnt signaling",4.05,FALSE,9
+"Hepatic stellate cell-like","PA","Endochondral ossification",4.95,FALSE,10
+"Ductal cell-like","OA","Protein folding",0.95,FALSE,1
+"Ductal cell-like","OA","Laminopathy pathway",1.18,FALSE,2
+"Ductal cell-like","OA","Ion homeostasis",1.42,FALSE,3
+"Ductal cell-like","OA","Statin inhibition of
+cholesterol production",1.7,TRUE,4
+"Ductal cell-like","OA","Unfolded protein response",2.02,FALSE,5
+"Ductal cell-like","OA","Cell-specific response",2.38,FALSE,6
+"Ductal cell-like","OA","Adipogenesis",2.8,TRUE,7
+"Ductal cell-like","OA","Gastrin signaling",3.4,FALSE,8
+"Ductal cell-like","OA","VEGFA-VEGFR2",4.65,TRUE,9
+"Ductal cell-like","OA","IL-18 signaling",6.8,TRUE,10
+"Ductal cell-like","TGF-β1","Prolactin signaling",1.3,FALSE,1
+"Ductal cell-like","TGF-β1","TGF-β signaling (EMT)",1.58,TRUE,2
+"Ductal cell-like","TGF-β1","Cardiomyopathy",1.88,FALSE,3
+"Ductal cell-like","TGF-β1","Glomerulosclerosis",2.2,FALSE,4
+"Ductal cell-like","TGF-β1","TGF-β signaling",2.55,TRUE,5
+"Ductal cell-like","TGF-β1","Unfolded protein response",2.95,FALSE,6
+"Ductal cell-like","TGF-β1","Cell adhesion",3.4,FALSE,7
+"Ductal cell-like","TGF-β1","G13 signaling",3.95,FALSE,8
+"Ductal cell-like","TGF-β1","Oxidative stress",4.75,FALSE,9
+"Ductal cell-like","TGF-β1","VEGFA-VEGFR2",5.95,FALSE,10
+"Ductal cell-like","PA","Selenium network",1.25,FALSE,1
+"Ductal cell-like","PA","Immune response signaling",1.58,TRUE,2
+"Ductal cell-like","PA","NF-κB survival signaling",1.92,TRUE,3
+"Ductal cell-like","PA","Adipogenesis",2.3,FALSE,4
+"Ductal cell-like","PA","Acute inflammatory response",2.75,TRUE,5
+"Ductal cell-like","PA","Fatty liver pathway",3.25,TRUE,6
+"Ductal cell-like","PA","Electron transport chain",3.9,FALSE,7
+"Ductal cell-like","PA","Nuclear receptors",4.7,FALSE,8
+"Ductal cell-like","PA","Cytokine signaling",5.7,FALSE,9
+"Ductal cell-like","PA","IL-18 signaling",7.15,TRUE,10

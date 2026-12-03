@@ -1,0 +1,28 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/cluster_meta.csv
+    format: csv
+    rows: 3
+    columns:
+      - cluster
+      - cluster_label
+      - gene_count
+      - rep_genes_line1
+      - rep_genes_line2
+  - path: data/expression.csv
+    format: csv
+    rows: 19680
+    columns:
+      - gene
+      - cluster
+      - row_order
+      - pseudotime
+      - z_score
+  - path: data/go_terms.csv
+    format: csv
+    rows: 11
+    columns:
+      - cluster
+      - term_order
+      - go_term

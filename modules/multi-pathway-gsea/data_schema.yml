@@ -1,0 +1,30 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/gsea_curves.csv
+    format: csv
+    rows: 7029
+    columns:
+      - pathway
+      - rank
+      - running_es
+  - path: data/gsea_hits.csv
+    format: csv
+    rows: 500
+    columns:
+      - pathway
+      - rank
+  - path: data/gsea_summary.csv
+    format: csv
+    rows: 5
+    columns:
+      - pathway
+      - pathway_label
+      - color
+      - n_genes
+      - display_order
+      - es
+      - nes
+      - p_value
+      - p_label
+      - n_total_genes

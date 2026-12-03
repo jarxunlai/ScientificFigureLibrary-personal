@@ -1,0 +1,18 @@
+"cell_type","marker_count","go_term","p_value","row_order"
+"Cycling progenitor",1465,"DNA replication",3.16227766016838e-37,1
+"Resting progenitor",1295,"Regulation of cell cycle",1.58489319246111e-23,2
+"Early epithelial",1075,"Epithelial cell differentiation",2.51188643150957e-20,3
+"Basal epithelial",1160,"Cell junction assembly",1.58489319246111e-22,4
+"Secretory epithelial",860,"Vesicle-mediated transport",3.16227766016838e-17,5
+"Ciliated epithelial",185,"Cilium organization",6.30957344480193e-08,6
+"Surface epithelial",620,"Cell morphogenesis",7.94328234724282e-13,7
+"Matrix fibroblast",930,"Extracellular matrix organization",2.51188643150957e-18,8
+"Remodeling fibroblast",1545,"Collagen fibril organization",1e-25,9
+"Contractile fibroblast",880,"Actin filament organization",1.58489319246111e-07,10
+"Early endothelial",1275,"Endothelial cell differentiation",1.25892541179417e-21,11
+"Mature endothelial",1010,"Cell-cell adhesion",2.51188643150958e-16,12
+"Support stromal",595,"Response to mechanical stimulus",7.94328234724279e-22,13
+"Early myogenic",745,"Muscle cell differentiation",1.58489319246111e-15,14
+"Differentiated myogenic",1005,"Muscle contraction",1.58489319246112e-34,15
+"Early neural",545,"Neuron projection development",7.94328234724279e-33,16
+"Differentiated neural",870,"Axon development",6.30957344480194e-14,17

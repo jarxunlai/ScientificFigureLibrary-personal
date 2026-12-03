@@ -1,0 +1,97 @@
+application: "- 适用于转录组、蛋白质组或单细胞差异分析中，在同一坐标系下并排展示 3–6 条代表性通路的 GSEA 富集趋势、基因命中密度轨道及标准化富集统计量（NES、P 值与基因数）。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；3 个运行期 CSV 表：gsea_curves.csv（7029 行×3 列）；gsea_hits.csv（500 行×2 列）；gsea_summary.csv（5 行×10 列）
+description: 在全基因组差异排序列表中，多个关键信号通路（正向与负向富集）的运行富集得分轨迹、峰值排序位置及成员基因分布如何直观对比？ 适用于转录组、蛋白质组或单细胞差异分析中，在同一坐标系下并排展示 3–6 条代表性通路的 GSEA 富集趋势、基因命中密度轨道及标准化富集统计量（NES、P 值与基因数）。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/gsea_curves.csv
+  - data/gsea_hits.csv
+  - data/gsea_summary.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/gsea_curves.csv
+  - data/gsea_hits.csv
+  - data/gsea_summary.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: multi-pathway-gsea
+packages:
+  - dplyr
+  - ggplot2
+  - patchwork
+  - ragg
+  - readr
+  - scales
+plotFamily: enrichment
+preview:
+  bytes: 238647
+  mediaType: image/png
+  path: preview.png
+  sha256: 22bd706f2c9be2c8da5593fd77bdb7c90439d774b1bd46da42dcd87330735ff5
+provenance:
+  - note: Prepared from reviewed Local Published entry multi-pathway-gsea; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/gsea_curves.csv
+  - data/gsea_hits.csv
+  - data/gsea_summary.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在全基因组差异排序列表中，多个关键信号通路（正向与负向富集）的运行富集得分轨迹、峰值排序位置及成员基因分布如何直观对比？
+tags:
+  - dplyr
+  - enrichment
+  - ggplot2
+  - gsea
+  - multi
+  - multi-pathway-gsea
+  - patchwork
+  - pathway
+  - r-plot
+  - ragg
+  - readr
+  - scales
+  - synthetic-example
+thumbnail:
+  bytes: 43983
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 3b530b175499836471dd1ea93dc9c7137e9928a7ae644c2d78a21138d2ba82b0
+title: 多通路 GSEA 富集曲线与分层基因排序条形码图
+titleEn: Multi-Pathway GSEA Running Enrichment Curve and Gene-Rank Barcode Plot

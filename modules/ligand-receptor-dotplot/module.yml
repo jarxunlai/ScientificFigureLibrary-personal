@@ -1,0 +1,91 @@
+application: "- 适用于单细胞转录组细胞通讯（如 CellPhoneDB、CellChat）的配体-受体对精细展示，通过双变量气泡编码同时比较均值/标准化表达量（发散色标）与显著性（气泡面积），并用右侧行标签着色高亮关键通路。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；2 个运行期 CSV 表：dotplot_matrix.csv（132 行×7 列）；lr_pairs.csv（11 行×3 列）
+description: 在不同细胞发送-接收配对之间，关键配体-受体轴的标准化表达强度与统计显著性如何分布并区分双向信号方向？ 适用于单细胞转录组细胞通讯（如 CellPhoneDB、CellChat）的配体-受体对精细展示，通过双变量气泡编码同时比较均值/标准化表达量（发散色标）与显著性（气泡面积），并用右侧行标签着色高亮关键通路。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/dotplot_matrix.csv
+  - data/lr_pairs.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/dotplot_matrix.csv
+  - data/lr_pairs.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: ligand-receptor-dotplot
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+  - readr
+  - scales
+plotFamily: dotplot
+preview:
+  bytes: 450471
+  mediaType: image/png
+  path: preview.png
+  sha256: 136826380702f809d5f4c4c3268b47c9766e40dfc4f4cefbff99c9be79a4aac5
+provenance:
+  - note: Prepared from reviewed Local Published entry ligand-receptor-dotplot; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/dotplot_matrix.csv
+  - data/lr_pairs.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在不同细胞发送-接收配对之间，关键配体-受体轴的标准化表达强度与统计显著性如何分布并区分双向信号方向？
+tags:
+  - dotplot
+  - dplyr
+  - ggplot2
+  - ligand
+  - ligand-receptor-dotplot
+  - r-plot
+  - ragg
+  - readr
+  - receptor
+  - scales
+  - synthetic-example
+thumbnail:
+  bytes: 55138
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: f19418181db5c296cc9188e5d1d6538e88c5f40d92c923b54f5e90dc777d2563
+title: 细胞通讯配体-受体互作气泡矩阵图
+titleEn: Ligand-Receptor Cell-Cell Interaction Bubble Matrix

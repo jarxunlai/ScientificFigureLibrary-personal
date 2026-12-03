@@ -1,0 +1,48 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/cis_links.csv
+    format: csv
+    rows: 4
+    columns:
+      - link_id
+      - start
+      - end
+      - score
+  - path: data/coverage_tracks.csv
+    format: csv
+    rows: 4010
+    columns:
+      - cell_type
+      - position
+      - signal
+  - path: data/fragment_tiles.csv
+    format: csv
+    rows: 1992
+    columns:
+      - cell_type
+      - cell_rank
+      - bin_center
+      - fragment_count
+  - path: data/gene_annotations.csv
+    format: csv
+    rows: 7
+    columns:
+      - gene
+      - strand
+      - feature
+      - start
+      - end
+  - path: data/gene_expression.csv
+    format: csv
+    rows: 2200
+    columns:
+      - cell_type
+      - expression
+  - path: data/peaks.csv
+    format: csv
+    rows: 8
+    columns:
+      - peak_id
+      - start
+      - end

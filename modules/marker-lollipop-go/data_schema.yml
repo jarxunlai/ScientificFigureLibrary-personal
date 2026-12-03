@@ -1,0 +1,12 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/marker_go.csv
+    format: csv
+    rows: 17
+    columns:
+      - cell_type
+      - marker_count
+      - go_term
+      - p_value
+      - row_order

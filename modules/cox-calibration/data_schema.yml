@@ -1,0 +1,15 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/calibration.csv
+    format: csv
+    rows: 10
+    columns:
+      - cohort
+      - group
+      - horizon_days
+      - n
+      - predicted
+      - observed
+      - lower
+      - upper

@@ -1,0 +1,11 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/failure-times.csv
+    format: csv
+    rows: 225
+    columns:
+      - unit_id
+      - configuration
+      - time_days
+      - event

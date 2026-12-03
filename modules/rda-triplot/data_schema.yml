@@ -1,0 +1,77 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/abundance.csv
+    format: csv
+    rows: 50
+    columns:
+      - sample_id
+      - Rush
+      - Sedge
+      - Bentgrass
+      - Fescue
+      - Plantain
+      - Trefoil
+      - Clover
+  - path: data/environment-fit.csv
+    format: csv
+    rows: 16
+    columns:
+      - model
+      - variable
+      - r2
+      - p
+  - path: data/environment-vectors.csv
+    format: csv
+    rows: 11
+    columns:
+      - model
+      - variable
+      - RDA1
+      - RDA2
+  - path: data/environment.csv
+    format: csv
+    rows: 50
+    columns:
+      - sample_id
+      - SWC
+      - BD
+      - pH
+      - SOC
+      - TN
+      - TP
+      - AP
+      - AK
+  - path: data/model-summary.csv
+    format: csv
+    rows: 2
+    columns:
+      - model
+      - axis1_percent
+      - axis2_percent
+      - r2
+      - adjusted_r2
+      - p
+  - path: data/site-groups.csv
+    format: csv
+    rows: 50
+    columns:
+      - sample_id
+      - group
+  - path: data/site-scores.csv
+    format: csv
+    rows: 100
+    columns:
+      - model
+      - sample_id
+      - group
+      - RDA1
+      - RDA2
+  - path: data/species-scores.csv
+    format: csv
+    rows: 14
+    columns:
+      - model
+      - species
+      - RDA1
+      - RDA2

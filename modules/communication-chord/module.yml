@@ -1,0 +1,92 @@
+application: "- 适用于单细胞转录组多条件对照的细胞通讯差异比较，集中呈现多处理组、正负调控方向与多个核心细胞亚群的双向配体-受体通讯强度格局。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；3 个运行期 CSV 表：chord_links.csv（753 行×8 列）；focal_cells.csv（5 行×3 列）；treatments.csv（3 行×3 列）
+description: 在不同代谢或纤维化刺激条件下，各类关键细胞亚群的增强型与减弱型细胞间通讯网络如何发生重塑？ 适用于单细胞转录组多条件对照的细胞通讯差异比较，集中呈现多处理组、正负调控方向与多个核心细胞亚群的双向配体-受体通讯强度格局。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/chord_links.csv
+  - data/focal_cells.csv
+  - data/treatments.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/chord_links.csv
+  - data/focal_cells.csv
+  - data/treatments.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: communication-chord
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+  - readr
+plotFamily: network
+preview:
+  bytes: 1777970
+  mediaType: image/png
+  path: preview.png
+  sha256: 92f42ed2d77f8da19fcee95dce419c26bdd5224bf82550428d00db4affd9bbff
+provenance:
+  - note: Prepared from reviewed Local Published entry communication-chord; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/chord_links.csv
+  - data/focal_cells.csv
+  - data/treatments.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在不同代谢或纤维化刺激条件下，各类关键细胞亚群的增强型与减弱型细胞间通讯网络如何发生重塑？
+tags:
+  - chord
+  - communication
+  - communication-chord
+  - dplyr
+  - ggplot2
+  - network
+  - r-plot
+  - ragg
+  - readr
+  - synthetic-example
+thumbnail:
+  bytes: 54009
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: b4a225d5c011d317ff486138275bcbfd649e2e8dbd593315b6c78e3186cac8d6
+title: 多条件分面细胞通讯半圆弦图矩阵
+titleEn: Multi-Condition Faceted Cell-Cell Communication Chord Matrix

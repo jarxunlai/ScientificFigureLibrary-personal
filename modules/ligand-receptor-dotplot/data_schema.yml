@@ -1,0 +1,21 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/dotplot_matrix.csv
+    format: csv
+    rows: 132
+    columns:
+      - cell_pair
+      - lr_pair
+      - col_idx
+      - row_idx
+      - pvalue
+      - neg_log10p
+      - scaled_exp
+  - path: data/lr_pairs.csv
+    format: csv
+    rows: 11
+    columns:
+      - lr_pair
+      - lr_order
+      - is_focal

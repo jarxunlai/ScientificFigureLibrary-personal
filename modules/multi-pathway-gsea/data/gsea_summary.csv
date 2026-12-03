@@ -1,0 +1,6 @@
+pathway,pathway_label,color,n_genes,display_order,es,nes,p_value,p_label,n_total_genes
+mTORC1 signalling,mTORC1 signalling,#009E73,154,1,0.3738,2.022,0.001,< 0.001,7800
+G2M checkpoint,G2M checkpoint,#2BB3E8,138,2,0.6764,3.648,0.001,< 0.001,7800
+TNF signalling through NF-kB,"TNF signalling
+through NF-κB",#F09B00,124,3,-0.2755,-1.406,0.016,0.016,7800
+Cell cycle,Cell cycle,#000000,84,4,0.6076,2.954,0.001,< 0.001,7800

@@ -1,0 +1,84 @@
+application: "- 适用于同时比较多个细胞亚群与多种干预条件下通路富集显著性（-log10(p-adj.)）的高信息密度展示。三扇区递增玫瑰结构结合无交叉折线引导标注，便于在横向紧凑版面中快速读取各处理的核心通路。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；1 个运行期 CSV 表：enrichment_rose.csv（95 行×6 列）
+description: 三种肝脏相关细胞类型（AH-like、Hepatic stellate cell-like、Ductal cell-like）在三种处理条件（OA、PA、TGF-β1）下分别富集了哪些代表性信号通路，其显著性强度有何差异？ 适用于同时比较多个细胞亚群与多种干预条件下通路富集显著性（-log10(p-adj.)）的高信息密度展示。三扇区递增玫瑰结构结合无交叉折线引导标注，便于在横向紧凑版面中快速读取各处理的核心通路。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/enrichment_rose.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/enrichment_rose.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: enrichment-rose
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+plotFamily: polar_enrichment
+preview:
+  bytes: 812015
+  mediaType: image/png
+  path: preview.png
+  sha256: 328a061259c8bfe109556cf5ec0f47e4182ed633a56f46cde0799fe6cb34970b
+provenance:
+  - note: Prepared from reviewed Local Published entry enrichment-rose; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/enrichment_rose.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 三种肝脏相关细胞类型（AH-like、Hepatic stellate cell-like、Ductal cell-like）在三种处理条件（OA、PA、TGF-β1）下分别富集了哪些代表性信号通路，其显著性强度有何差异？
+tags:
+  - dplyr
+  - enrichment
+  - enrichment-rose
+  - ggplot2
+  - polar_enrichment
+  - r-plot
+  - ragg
+  - rose
+  - synthetic-example
+thumbnail:
+  bytes: 23440
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 232e8612cfe2d83baac2a41d4cc430e8a6978e04a0efa0855feee4d106cc9af3
+title: 多细胞类型与多处理条件极坐标通路富集玫瑰图
+titleEn: Multi-Cell-Type Polar Pathway Enrichment Rose Diagrams

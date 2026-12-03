@@ -1,0 +1,14 @@
+group_id,start_idx,end_idx,n_programs,group_label,mp_range_label
+1,1,104,104,Cell cycle,(MP1–4)
+2,105,156,52,Stress or hypoxia,(MP5–7)
+3,157,184,28,Protein reg.,(MP8–11)
+4,185,207,23,Mesenchymal,(MP12–16)
+5,208,221,14,Interferon and MHC II,(MP17 and MP18)
+6,222,233,12,Senescence,(MP19)
+7,234,242,9,Oncogenic,(MP20)
+8,243,250,8,Respiration,(MP21)
+9,251,257,7,Secreted,(MP22 and MP23)
+10,258,262,5,Cilia,(MP24)
+11,263,300,38,Lineage related,"(Neural MP25–29)
+(Other MP30–32)
+(Haemat. MP33–37)"
