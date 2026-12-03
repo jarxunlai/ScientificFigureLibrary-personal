@@ -637,6 +637,30 @@
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
     },
     {
+      "bytes": 419531,
+      "file": "archives/clinical-oncoprint.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/genes.csv",
+        "data/samples.csv",
+        "data/tmb.csv",
+        "data/variants.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "clinical-oncoprint",
+      "sha256": "dc5c39e0c60baffb8132b10264af12ff1e5915e88ccc2767f5ae684f277e125a",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 192611,
       "file": "archives/cluster-dendrogram.zip",
       "files": [
@@ -732,6 +756,52 @@
       "moduleId": "colocalization-matrix",
       "sha256": "bef6f3800a861dec3c533c7cc236e0e1041b00da4d1d315b2b3516c36bb91d87",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 1761319,
+      "file": "archives/communication-chord.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/chord_links.csv",
+        "data/focal_cells.csv",
+        "data/treatments.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "communication-chord",
+      "sha256": "bd271a23237c3e39fa780f53484ed2e456a7d1875d7420caf624459318f9099a",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
+      "bytes": 481368,
+      "file": "archives/communication-shell.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/edges.csv",
+        "data/nodes.csv",
+        "data/panels.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "communication-shell",
+      "sha256": "b321c2e7e81f399406578e7b1d3e62ff9921248bd2524b1dc3117597b106d874",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     },
     {
       "bytes": 92016,
@@ -999,6 +1069,27 @@
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
     },
     {
+      "bytes": 112520,
+      "file": "archives/cox-calibration.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/calibration.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "cox-calibration",
+      "sha256": "3abd4352045b463c26cbfa28227e868a67cada434a0a0f72c68f3f5e62fd53c2",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 308853,
       "file": "archives/custom-sankey.zip",
       "files": [
@@ -1220,6 +1311,27 @@
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
     },
     {
+      "bytes": 807828,
+      "file": "archives/enrichment-rose.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/enrichment_rose.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "enrichment-rose",
+      "sha256": "d3a657e998465d3e312018534533d9799b6c534d5b94156c4d185d49dc7771b2",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 90654,
       "file": "archives/expression-radar.zip",
       "files": [
@@ -1419,6 +1531,32 @@
       "moduleId": "gantt-survival-bars",
       "sha256": "b13376733f0171a814ad6a34b961db8c3ca464f9ada5b6f052e7f03f36a194b8",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 436697,
+      "file": "archives/genomic-coverage-tracks.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/cis_links.csv",
+        "data/coverage_tracks.csv",
+        "data/fragment_tiles.csv",
+        "data/gene_annotations.csv",
+        "data/gene_expression.csv",
+        "data/peaks.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "genomic-coverage-tracks",
+      "sha256": "bb4171eb099dd383169232ef170db3d8e2082d15f1eda2e344972322a7f5ae52",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     },
     {
       "bytes": 170117,
@@ -2057,6 +2195,27 @@
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
     },
     {
+      "bytes": 151534,
+      "file": "archives/km-risk-table.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/failure-times.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "km-risk-table",
+      "sha256": "7580e79f68e8d04e23a65b7acde0e3e640d4e6f84ca995f07555f6eb5a309eeb",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 54604,
       "file": "archives/ks-density-histogram.zip",
       "files": [
@@ -2094,6 +2253,28 @@
       "moduleId": "labelled-subtype-umap",
       "sha256": "c061105313aaa549162f30cba1f9f1ee94349f10c309d7974b10aa22a01335fd",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 463971,
+      "file": "archives/ligand-receptor-dotplot.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/dotplot_matrix.csv",
+        "data/lr_pairs.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "ligand-receptor-dotplot",
+      "sha256": "637c0464a49bf84fbc03f819641055c3511216a8466a6066d15b621465d38f41",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     },
     {
       "bytes": 1216493,
@@ -2142,6 +2323,71 @@
       "moduleId": "manhattan-plot",
       "sha256": "fbe6d85778572711514fe41c397bcf88762aaf71a97006728ffd7a307eea4f27",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 317854,
+      "file": "archives/marker-lollipop-go.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/marker_go.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "marker-lollipop-go",
+      "sha256": "fa97e9fb2806e17842212ae1d933e9f79778c05ff9b3e9fd333798c3878a512e",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
+      "bytes": 354567,
+      "file": "archives/multi-pathway-gsea.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/gsea_curves.csv",
+        "data/gsea_hits.csv",
+        "data/gsea_summary.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "multi-pathway-gsea",
+      "sha256": "f07569765237865be2d39c6dd3584889b1c98f979fc9648d8051fef9440646a6",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
+      "bytes": 227320,
+      "file": "archives/multicohort-roc.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/scores.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "multicohort-roc",
+      "sha256": "6a3eaf114310304d2ae4574cb299609c96f338294b001b908b0e20c43cedb4b8",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     },
     {
       "bytes": 1029708,
@@ -2473,6 +2719,32 @@
       "sourceCommit": "3fa92e9ef255d6739f713804be1ba94d206341cd"
     },
     {
+      "bytes": 461929,
+      "file": "archives/nmf-program-similarity.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/group_blocks.csv",
+        "data/jaccard_similarity_matrix.csv",
+        "data/mp_annotations.csv",
+        "data/mp_blocks.csv",
+        "data/program_metadata.csv",
+        "data/sublineage_blocks.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "nmf-program-similarity",
+      "sha256": "9c6089cd829bce7bb56355221b033a059641aa68ba9c4f6d0407cbe4fab7d27d",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 246761,
       "file": "archives/open-radial-multitrack-annotation.zip",
       "files": [
@@ -2663,6 +2935,29 @@
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
     },
     {
+      "bytes": 780806,
+      "file": "archives/pseudotime-go-heatmap.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/cluster_meta.csv",
+        "data/expression.csv",
+        "data/go_terms.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "pseudotime-go-heatmap",
+      "sha256": "2aa33f79c2b0459fcd88e19edc360e49f7a25b1a8fb35c498b8f6a3c611701a7",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 1135400,
       "file": "archives/radial-regulon-count-network.zip",
       "files": [
@@ -2761,6 +3056,78 @@
       "moduleId": "rat-cardiovascular-marker-go-dotplot-panel-a",
       "sha256": "850d52efe4d0dad6d0dd5df73e4740d2080792568dfb9eb30bfd2d932fd83e72",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 481550,
+      "file": "archives/rda-triplot.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/abundance.csv",
+        "data/environment-fit.csv",
+        "data/environment-vectors.csv",
+        "data/environment.csv",
+        "data/model-summary.csv",
+        "data/site-groups.csv",
+        "data/site-scores.csv",
+        "data/species-scores.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "rda-triplot",
+      "sha256": "a887e43d8260f6545e913e73b9bc8377cb08788dd5bb7de5123d4561444599f8",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
+      "bytes": 107576,
+      "file": "archives/restricted-cubic-spline.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/spline-curve.csv",
+        "data/spline-knots.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "restricted-cubic-spline",
+      "sha256": "8f9913fbd02463bfa4aee83a290a8f54ba2ffe667c87d2a333759da493edb847",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
+      "bytes": 325196,
+      "file": "archives/rf-permutation-importance.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/rf_importance.csv",
+        "data/rf_predictions.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "rf-permutation-importance",
+      "sha256": "4f275b953357df76191bdfb5f50701f254dbf3fbc917861d0fb7feef1aaebee1",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     },
     {
       "bytes": 494990,
@@ -3064,6 +3431,27 @@
       "moduleId": "science-mantel-corrplot",
       "sha256": "452999eb3d42ecd2f006ee226a771b87cfeb5d9e7e192b11fb4ef2450441158d",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 483019,
+      "file": "archives/shap-global-importance.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/shap_values.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "shap-global-importance",
+      "sha256": "16eff2bc17083c2a9464082e653646ac93e0955f61f621e69da1f4b837c1d480",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     },
     {
       "bytes": 202187,
@@ -3420,6 +3808,29 @@
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
     },
     {
+      "bytes": 292337,
+      "file": "archives/treatment-swimmer.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/events.csv",
+        "data/patients.csv",
+        "data/segments.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "treatment-swimmer",
+      "sha256": "3c00f0bfa2941f3b2c9e7a05a358943f8a0be214b1b77af8bf459fe7cdc845df",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+    },
+    {
       "bytes": 6244787,
       "file": "archives/umap-circular-multitrack.zip",
       "files": [
@@ -3716,6 +4127,29 @@
       "moduleId": "volcano-inset-enrichment-bars",
       "sha256": "f93ee568b95e546a3befc057afee61cd45e1f96e0970e30608bd06fdd74d0eda",
       "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+    },
+    {
+      "bytes": 2010013,
+      "file": "archives/whittaker-biome-map.zip",
+      "files": [
+        "LICENSE-CODE.txt",
+        "LICENSE-CONTENT.txt",
+        "README.md",
+        "code/example-data.R",
+        "code/organized.R",
+        "data/biome-vertices.csv",
+        "data/sampling-sites.csv",
+        "data/world-vertices.csv",
+        "data_schema.yml",
+        "description.md",
+        "module.yml",
+        "preview.png",
+        "provenance.md",
+        "thumbnail.jpg"
+      ],
+      "moduleId": "whittaker-biome-map",
+      "sha256": "141aac0775f6cd144c2846482113d5d184c1422c13c86bca086d89e76a467806",
+      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
     }
   ],
   "generatedAt": "2000-01-01T00:00:00.000Z",
