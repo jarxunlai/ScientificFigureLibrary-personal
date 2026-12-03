@@ -1,0 +1,90 @@
+application: "- 适用于生态学、环境科学或常规回归建模场景，左侧快速排序并标出各预测因子的 %IncMSE 与置换检验显著性，右侧同步验证模型在训练集与测试集上的一致性、线性拟合和误差水平。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；2 个运行期 CSV 表：rf_importance.csv（9 行×4 列）；rf_predictions.csv（170 行×4 列）
+description: 在预测土壤多样性指数的随机森林回归模型中，哪些环境变量具有统计显著的置换重要性，且模型在训练集与测试集上的预测拟合表现如何？ 适用于生态学、环境科学或常规回归建模场景，左侧快速排序并标出各预测因子的 %IncMSE 与置换检验显著性，右侧同步验证模型在训练集与测试集上的一致性、线性拟合和误差水平。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/rf_importance.csv
+  - data/rf_predictions.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/rf_importance.csv
+  - data/rf_predictions.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: rf-permutation-importance
+packages:
+  - dplyr
+  - ggplot2
+  - patchwork
+  - ragg
+plotFamily: model_evaluation
+preview:
+  bytes: 319438
+  mediaType: image/png
+  path: preview.png
+  sha256: eaa935643bb6fcf24f22e7c251589701bbbb2b67107d62bdbb8b7bb9a7e40c06
+provenance:
+  - note: Prepared from reviewed Local Published entry rf-permutation-importance; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/rf_importance.csv
+  - data/rf_predictions.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在预测土壤多样性指数的随机森林回归模型中，哪些环境变量具有统计显著的置换重要性，且模型在训练集与测试集上的预测拟合表现如何？
+tags:
+  - dplyr
+  - ggplot2
+  - importance
+  - model_evaluation
+  - patchwork
+  - permutation
+  - r-plot
+  - ragg
+  - rf
+  - rf-permutation-importance
+  - synthetic-example
+thumbnail:
+  bytes: 25601
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 465089a4b5fb3d530edaf0bde1be130e63ca8e2802ea603d050d3f811ce11c46
+title: 随机森林置换特征重要性与拟合评估双面板图
+titleEn: Random Forest Permutation Importance and Observed-vs-Predicted Fit

@@ -1,0 +1,30 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/edges.csv
+    format: csv
+    rows: 33
+    columns:
+      - panel_id
+      - sender
+      - target
+      - strength
+  - path: data/nodes.csv
+    format: csv
+    rows: 11
+    columns:
+      - cell_type
+      - angle_deg
+      - node_hex
+      - group_size
+  - path: data/panels.csv
+    format: csv
+    rows: 4
+    columns:
+      - panel_id
+      - panel_tag
+      - sender
+      - condition
+      - panel_title
+      - col_slot
+      - row_slot

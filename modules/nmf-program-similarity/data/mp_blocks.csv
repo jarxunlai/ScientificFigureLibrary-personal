@@ -1,0 +1,38 @@
+mp_id,mp_name,group_id,group_name,sublineage,start_idx,end_idx,n_programs
+MP1,G2/M,1,Cell cycle,NA,1,64,64
+MP2,G1/S,1,Cell cycle,NA,65,94,30
+MP3,HMG rich,1,Cell cycle,NA,95,99,5
+MP4,Chromatin,1,Cell cycle,NA,100,104,5
+MP5,Stress,2,Stress or hypoxia,NA,105,134,30
+MP6,Hypoxia,2,Stress or hypoxia,NA,135,147,13
+MP7,Stress (in vitro),2,Stress or hypoxia,NA,148,156,9
+MP8,Proteasomal deg.,3,Protein reg.,NA,157,174,18
+MP9,Unfolded prot. response,3,Protein reg.,NA,175,178,4
+MP10,Protein maturation,3,Protein reg.,NA,179,181,3
+MP11,Translation init.,3,Protein reg.,NA,182,184,3
+MP12,EMT I,4,Mesenchymal,NA,185,190,6
+MP13,EMT II,4,Mesenchymal,NA,191,196,6
+MP14,EMT III,4,Mesenchymal,NA,197,201,5
+MP15,EMT IV,4,Mesenchymal,NA,202,204,3
+MP16,MES (glioma),4,Mesenchymal,NA,205,207,3
+MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA,208,216,9
+MP18,Interferon and MHC II (II),5,Interferon and MHC II,NA,217,221,5
+MP19,EpiSen,6,Senescence,NA,222,233,12
+MP20,MYC,7,Oncogenic,NA,234,242,9
+MP21,Respiration,8,Respiration,NA,243,250,8
+MP22,Secreted I,9,Secreted,NA,251,254,4
+MP23,Secreted II,9,Secreted,NA,255,257,3
+MP24,Cilia,10,Cilia,NA,258,262,5
+MP25,Astrocytes,11,Lineage related,Neural,263,266,4
+MP26,NPC (glioma),11,Lineage related,Neural,267,269,3
+MP27,Oligo. progenitor,11,Lineage related,Neural,270,272,3
+MP28,Oligo. normal,11,Lineage related,Neural,273,275,3
+MP29,NPC and OPC,11,Lineage related,Neural,276,277,2
+MP30,PDAC classical,11,Lineage related,Other,278,281,4
+MP31,Alveolar,11,Lineage related,Other,282,284,3
+MP32,Skin pigmentation,11,Lineage related,Other,285,287,3
+MP33,RBCs,11,Lineage related,Haemat.,288,290,3
+MP34,Platelet activation,11,Lineage related,Haemat.,291,293,3
+MP35,Haemato. related I,11,Lineage related,Haemat.,294,296,3
+MP36,Immunoglobulins,11,Lineage related,Haemat.,297,298,2
+MP37,Haemato. related II,11,Lineage related,Haemat.,299,300,2

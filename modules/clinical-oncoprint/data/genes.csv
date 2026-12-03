@@ -1,0 +1,47 @@
+"gene","pathway","pathway_order"
+"ATM","DNA Repair Pathway",1
+"TP53","DNA Repair Pathway",1
+"BRCA2","DNA Repair Pathway",1
+"RAD50","DNA Repair Pathway",1
+"BRCA1","DNA Repair Pathway",1
+"MUTYH","DNA Repair Pathway",1
+"NSD2","DNA Repair Pathway",1
+"KMT2D","Histone/Chromatin Modification",2
+"SMARCA4","Histone/Chromatin Modification",2
+"SP140","Histone/Chromatin Modification",2
+"ARID1A","Histone/Chromatin Modification",2
+"KMT2C","Histone/Chromatin Modification",2
+"KMT2B","Histone/Chromatin Modification",2
+"CCND1","Cell Cycle",3
+"SYNE1","Cell Cycle",3
+"PCNT","Cell Cycle",3
+"DYNC1I1","Cell Cycle",3
+"PCLO","Cell Cycle",3
+"UBR5","Ubiquitin Protein Transferase",4
+"CARD11","NF-kappaB",5
+"NFKBIE","NF-kappaB",5
+"TSC2","PI3K-AKT signaling pathway",6
+"ERBB2","PI3K-AKT signaling pathway",6
+"S1PR1","Other",7
+"DNAH5","Other",7
+"KIAA1671","Other",7
+"ANK2","Other",7
+"APC","Other",7
+"CHD2","Other",7
+"LRP2","Other",7
+"MEFV","Other",7
+"PLCB1","Other",7
+"SAMHD1","Other",7
+"TET2","Other",7
+"ZFHX4","Other",7
+"CHD7","Other",7
+"EWSR1","Other",7
+"FAT4","Other",7
+"GNAS","Other",7
+"SPEN","NOTCH Signaling Pathway",8
+"EP300","NOTCH Signaling Pathway",8
+"NCOR1","NOTCH Signaling Pathway",8
+"NOTCH1","NOTCH Signaling Pathway",8
+"NOTCH2","NOTCH Signaling Pathway",8
+"BIRC3","Apoptosis",9
+"SPTAN1","Apoptosis",9

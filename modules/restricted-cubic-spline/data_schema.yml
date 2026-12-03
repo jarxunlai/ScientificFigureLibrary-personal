@@ -1,0 +1,18 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/spline-curve.csv
+    format: csv
+    rows: 242
+    columns:
+      - exposure_score
+      - hr
+      - lower
+      - upper
+      - reference_score
+  - path: data/spline-knots.csv
+    format: csv
+    rows: 4
+    columns:
+      - quantile
+      - exposure_score

@@ -1,0 +1,745 @@
+"sample","variant","count"
+"S001","Missense Mutation",62
+"S001","Frame Shift Ins",1
+"S001","Frame Shift Del",4
+"S001","Nonsense Mutation",6
+"S001","In Frame Ins",1
+"S001","Splice Site",7
+"S002","Missense Mutation",99
+"S002","Frame Shift Ins",2
+"S002","Frame Shift Del",5
+"S002","In Frame Del",3
+"S002","Nonsense Mutation",18
+"S002","Splice Site",3
+"S003","Missense Mutation",150
+"S003","Frame Shift Ins",3
+"S003","Frame Shift Del",7
+"S003","In Frame Del",4
+"S003","Nonsense Mutation",16
+"S003","In Frame Ins",4
+"S003","Splice Site",11
+"S004","Missense Mutation",60
+"S004","Frame Shift Ins",1
+"S004","Frame Shift Del",2
+"S004","In Frame Del",2
+"S004","Nonsense Mutation",7
+"S004","Splice Site",6
+"S005","Missense Mutation",163
+"S005","Frame Shift Ins",4
+"S005","Frame Shift Del",4
+"S005","In Frame Del",1
+"S005","Nonsense Mutation",10
+"S005","In Frame Ins",1
+"S005","Splice Site",11
+"S006","Missense Mutation",74
+"S006","Frame Shift Ins",2
+"S006","Frame Shift Del",3
+"S006","In Frame Del",1
+"S006","Nonsense Mutation",7
+"S006","In Frame Ins",2
+"S006","Splice Site",9
+"S007","Missense Mutation",49
+"S007","Frame Shift Ins",3
+"S007","Frame Shift Del",3
+"S007","Nonsense Mutation",8
+"S007","Splice Site",3
+"S008","Missense Mutation",45
+"S008","Frame Shift Ins",1
+"S008","Frame Shift Del",3
+"S008","In Frame Del",1
+"S008","Nonsense Mutation",5
+"S008","Splice Site",5
+"S009","Missense Mutation",67
+"S009","Frame Shift Ins",2
+"S009","Frame Shift Del",3
+"S009","In Frame Del",1
+"S009","Nonsense Mutation",7
+"S009","Splice Site",8
+"S010","Missense Mutation",105
+"S010","Frame Shift Ins",5
+"S010","Frame Shift Del",1
+"S010","In Frame Del",3
+"S010","Nonsense Mutation",15
+"S010","In Frame Ins",4
+"S010","Splice Site",7
+"S011","Missense Mutation",53
+"S011","In Frame Del",1
+"S011","Nonsense Mutation",6
+"S011","In Frame Ins",1
+"S011","Splice Site",4
+"S012","Missense Mutation",54
+"S012","Frame Shift Ins",1
+"S012","Frame Shift Del",1
+"S012","In Frame Del",2
+"S012","Nonsense Mutation",5
+"S012","Splice Site",3
+"S013","Missense Mutation",42
+"S013","Frame Shift Del",5
+"S013","In Frame Del",4
+"S013","Nonsense Mutation",5
+"S013","In Frame Ins",1
+"S013","Splice Site",3
+"S014","Missense Mutation",455
+"S014","Frame Shift Ins",14
+"S014","Frame Shift Del",16
+"S014","In Frame Del",8
+"S014","Nonsense Mutation",31
+"S014","Splice Site",24
+"S015","Missense Mutation",70
+"S015","Frame Shift Ins",2
+"S015","Frame Shift Del",1
+"S015","In Frame Del",1
+"S015","Nonsense Mutation",5
+"S015","In Frame Ins",1
+"S015","Splice Site",2
+"S016","Missense Mutation",79
+"S016","Frame Shift Ins",1
+"S016","Frame Shift Del",4
+"S016","Nonsense Mutation",9
+"S016","In Frame Ins",5
+"S016","Splice Site",2
+"S017","Missense Mutation",49
+"S017","Frame Shift Ins",1
+"S017","Frame Shift Del",1
+"S017","In Frame Del",2
+"S017","Nonsense Mutation",7
+"S017","In Frame Ins",1
+"S017","Splice Site",4
+"S018","Missense Mutation",103
+"S018","Frame Shift Ins",4
+"S018","Frame Shift Del",4
+"S018","In Frame Del",7
+"S018","Nonsense Mutation",10
+"S018","Splice Site",6
+"S019","Missense Mutation",97
+"S019","Frame Shift Ins",1
+"S019","Frame Shift Del",2
+"S019","In Frame Del",1
+"S019","Nonsense Mutation",8
+"S019","Splice Site",5
+"S020","Missense Mutation",115
+"S020","Frame Shift Ins",3
+"S020","Frame Shift Del",3
+"S020","In Frame Del",3
+"S020","Nonsense Mutation",9
+"S020","In Frame Ins",4
+"S020","Splice Site",9
+"S021","Missense Mutation",135
+"S021","Frame Shift Ins",4
+"S021","Frame Shift Del",4
+"S021","Nonsense Mutation",10
+"S021","In Frame Ins",1
+"S021","Splice Site",9
+"S022","Missense Mutation",61
+"S022","Frame Shift Ins",2
+"S022","Frame Shift Del",5
+"S022","In Frame Del",2
+"S022","Nonsense Mutation",11
+"S022","In Frame Ins",2
+"S022","Splice Site",5
+"S023","Missense Mutation",139
+"S023","Frame Shift Ins",1
+"S023","Frame Shift Del",11
+"S023","In Frame Del",4
+"S023","Nonsense Mutation",23
+"S023","Splice Site",12
+"S024","Missense Mutation",42
+"S024","Frame Shift Del",3
+"S024","In Frame Del",2
+"S024","Nonsense Mutation",1
+"S024","Splice Site",4
+"S025","Missense Mutation",67
+"S025","Frame Shift Ins",3
+"S025","Frame Shift Del",1
+"S025","In Frame Del",2
+"S025","Nonsense Mutation",5
+"S025","In Frame Ins",2
+"S025","Splice Site",3
+"S026","Missense Mutation",60
+"S026","Frame Shift Ins",3
+"S026","Frame Shift Del",1
+"S026","In Frame Del",2
+"S026","Nonsense Mutation",11
+"S026","Splice Site",11
+"S027","Missense Mutation",49
+"S027","Frame Shift Ins",1
+"S027","Frame Shift Del",3
+"S027","In Frame Del",1
+"S027","Nonsense Mutation",4
+"S027","Splice Site",3
+"S028","Missense Mutation",172
+"S028","Frame Shift Ins",6
+"S028","Frame Shift Del",6
+"S028","In Frame Del",5
+"S028","Nonsense Mutation",22
+"S028","In Frame Ins",4
+"S028","Splice Site",15
+"S029","Missense Mutation",121
+"S029","Frame Shift Ins",5
+"S029","Frame Shift Del",8
+"S029","In Frame Del",3
+"S029","Nonsense Mutation",19
+"S029","In Frame Ins",3
+"S029","Splice Site",13
+"S030","Missense Mutation",52
+"S030","Frame Shift Del",5
+"S030","In Frame Del",1
+"S030","Nonsense Mutation",4
+"S030","Splice Site",6
+"S031","Missense Mutation",43
+"S031","Frame Shift Ins",3
+"S031","Frame Shift Del",4
+"S031","Nonsense Mutation",4
+"S031","In Frame Ins",1
+"S031","Splice Site",1
+"S032","Missense Mutation",53
+"S032","Frame Shift Ins",1
+"S032","Frame Shift Del",3
+"S032","Nonsense Mutation",9
+"S032","In Frame Ins",2
+"S032","Splice Site",5
+"S033","Missense Mutation",98
+"S033","Frame Shift Ins",3
+"S033","Frame Shift Del",6
+"S033","In Frame Del",4
+"S033","Nonsense Mutation",10
+"S033","Splice Site",7
+"S034","Missense Mutation",96
+"S034","Frame Shift Ins",4
+"S034","Frame Shift Del",5
+"S034","In Frame Del",2
+"S034","Nonsense Mutation",10
+"S034","In Frame Ins",1
+"S034","Splice Site",9
+"S035","Missense Mutation",37
+"S035","Frame Shift Ins",2
+"S035","Frame Shift Del",7
+"S035","In Frame Del",2
+"S035","Nonsense Mutation",7
+"S035","In Frame Ins",1
+"S035","Splice Site",2
+"S036","Missense Mutation",67
+"S036","Frame Shift Ins",2
+"S036","Frame Shift Del",2
+"S036","In Frame Del",3
+"S036","Nonsense Mutation",6
+"S036","In Frame Ins",1
+"S036","Splice Site",5
+"S037","Missense Mutation",231
+"S037","Frame Shift Ins",7
+"S037","Frame Shift Del",14
+"S037","In Frame Del",4
+"S037","Nonsense Mutation",22
+"S037","In Frame Ins",3
+"S037","Splice Site",19
+"S038","Missense Mutation",126
+"S038","Frame Shift Ins",5
+"S038","Frame Shift Del",7
+"S038","In Frame Del",5
+"S038","Nonsense Mutation",14
+"S038","In Frame Ins",2
+"S038","Splice Site",16
+"S039","Missense Mutation",110
+"S039","Frame Shift Ins",3
+"S039","Frame Shift Del",14
+"S039","In Frame Del",2
+"S039","Nonsense Mutation",12
+"S039","In Frame Ins",3
+"S039","Splice Site",11
+"S040","Missense Mutation",50
+"S040","Frame Shift Ins",3
+"S040","Nonsense Mutation",3
+"S040","Splice Site",7
+"S041","Missense Mutation",75
+"S041","Frame Shift Ins",2
+"S041","Frame Shift Del",2
+"S041","In Frame Del",2
+"S041","Nonsense Mutation",8
+"S041","Splice Site",5
+"S042","Missense Mutation",41
+"S042","Frame Shift Ins",1
+"S042","Nonsense Mutation",2
+"S042","Splice Site",4
+"S043","Missense Mutation",61
+"S043","Frame Shift Ins",2
+"S043","Frame Shift Del",2
+"S043","In Frame Del",1
+"S043","Nonsense Mutation",9
+"S043","Splice Site",1
+"S044","Missense Mutation",98
+"S044","Frame Shift Ins",3
+"S044","Frame Shift Del",5
+"S044","In Frame Del",2
+"S044","Nonsense Mutation",13
+"S044","In Frame Ins",1
+"S044","Splice Site",7
+"S045","Missense Mutation",81
+"S045","Frame Shift Ins",5
+"S045","Frame Shift Del",4
+"S045","In Frame Del",5
+"S045","Nonsense Mutation",11
+"S045","In Frame Ins",1
+"S045","Splice Site",12
+"S046","Missense Mutation",65
+"S046","Frame Shift Ins",3
+"S046","Frame Shift Del",2
+"S046","In Frame Del",1
+"S046","Nonsense Mutation",9
+"S046","In Frame Ins",1
+"S046","Splice Site",5
+"S047","Missense Mutation",124
+"S047","Frame Shift Ins",4
+"S047","Frame Shift Del",5
+"S047","In Frame Del",2
+"S047","Nonsense Mutation",7
+"S047","In Frame Ins",4
+"S047","Splice Site",11
+"S048","Missense Mutation",70
+"S048","Frame Shift Ins",5
+"S048","Frame Shift Del",1
+"S048","In Frame Del",1
+"S048","Nonsense Mutation",9
+"S048","In Frame Ins",1
+"S048","Splice Site",2
+"S049","Missense Mutation",43
+"S049","Frame Shift Ins",1
+"S049","Frame Shift Del",4
+"S049","Nonsense Mutation",4
+"S049","In Frame Ins",4
+"S049","Splice Site",1
+"S050","Missense Mutation",79
+"S050","Frame Shift Ins",4
+"S050","Frame Shift Del",5
+"S050","Nonsense Mutation",11
+"S050","In Frame Ins",2
+"S050","Splice Site",4
+"S051","Missense Mutation",89
+"S051","Frame Shift Ins",4
+"S051","Frame Shift Del",3
+"S051","In Frame Del",1
+"S051","Nonsense Mutation",9
+"S051","Splice Site",12
+"S052","Missense Mutation",89
+"S052","Frame Shift Ins",1
+"S052","Frame Shift Del",2
+"S052","Nonsense Mutation",12
+"S052","In Frame Ins",1
+"S052","Splice Site",6
+"S053","Missense Mutation",54
+"S053","Frame Shift Del",1
+"S053","Nonsense Mutation",7
+"S053","In Frame Ins",2
+"S053","Splice Site",1
+"S054","Missense Mutation",64
+"S054","Frame Shift Ins",2
+"S054","Frame Shift Del",1
+"S054","In Frame Del",1
+"S054","Nonsense Mutation",9
+"S054","In Frame Ins",1
+"S054","Splice Site",1
+"S055","Missense Mutation",86
+"S055","Frame Shift Del",9
+"S055","In Frame Del",2
+"S055","Nonsense Mutation",14
+"S055","Splice Site",2
+"S056","Missense Mutation",89
+"S056","Frame Shift Ins",1
+"S056","Frame Shift Del",7
+"S056","In Frame Del",3
+"S056","Nonsense Mutation",11
+"S056","Splice Site",7
+"S057","Missense Mutation",79
+"S057","Frame Shift Ins",2
+"S057","Frame Shift Del",4
+"S057","In Frame Del",4
+"S057","Nonsense Mutation",7
+"S057","In Frame Ins",1
+"S057","Splice Site",8
+"S058","Missense Mutation",83
+"S058","Frame Shift Del",2
+"S058","In Frame Del",1
+"S058","Nonsense Mutation",9
+"S058","In Frame Ins",2
+"S058","Splice Site",8
+"S059","Missense Mutation",55
+"S059","Frame Shift Ins",5
+"S059","Frame Shift Del",3
+"S059","In Frame Del",1
+"S059","Nonsense Mutation",9
+"S059","Splice Site",4
+"S060","Missense Mutation",70
+"S060","Frame Shift Del",3
+"S060","In Frame Del",1
+"S060","Nonsense Mutation",10
+"S060","Splice Site",11
+"S061","Missense Mutation",175
+"S061","Frame Shift Ins",3
+"S061","Frame Shift Del",6
+"S061","In Frame Del",3
+"S061","Nonsense Mutation",21
+"S061","In Frame Ins",1
+"S061","Splice Site",12
+"S062","Missense Mutation",60
+"S062","Frame Shift Ins",2
+"S062","Frame Shift Del",3
+"S062","In Frame Del",2
+"S062","Nonsense Mutation",14
+"S062","In Frame Ins",1
+"S062","Splice Site",5
+"S063","Missense Mutation",51
+"S063","Frame Shift Ins",1
+"S063","Frame Shift Del",3
+"S063","In Frame Del",2
+"S063","Nonsense Mutation",4
+"S063","In Frame Ins",1
+"S063","Splice Site",2
+"S064","Missense Mutation",97
+"S064","Frame Shift Ins",1
+"S064","Frame Shift Del",2
+"S064","In Frame Del",5
+"S064","Nonsense Mutation",12
+"S064","In Frame Ins",1
+"S064","Splice Site",7
+"S065","Missense Mutation",60
+"S065","Frame Shift Ins",2
+"S065","Frame Shift Del",6
+"S065","Nonsense Mutation",3
+"S065","In Frame Ins",1
+"S065","Splice Site",4
+"S066","Missense Mutation",84
+"S066","Frame Shift Ins",4
+"S066","Frame Shift Del",6
+"S066","In Frame Del",3
+"S066","Nonsense Mutation",13
+"S066","In Frame Ins",2
+"S066","Splice Site",7
+"S067","Missense Mutation",68
+"S067","Frame Shift Del",8
+"S067","Nonsense Mutation",10
+"S067","In Frame Ins",1
+"S067","Splice Site",2
+"S068","Missense Mutation",43
+"S068","Frame Shift Ins",4
+"S068","Frame Shift Del",3
+"S068","Nonsense Mutation",4
+"S068","Splice Site",4
+"S069","Missense Mutation",38
+"S069","Frame Shift Ins",2
+"S069","Frame Shift Del",1
+"S069","In Frame Del",1
+"S069","Nonsense Mutation",8
+"S069","In Frame Ins",1
+"S069","Splice Site",4
+"S070","Missense Mutation",57
+"S070","Frame Shift Ins",1
+"S070","Frame Shift Del",1
+"S070","In Frame Del",3
+"S070","Nonsense Mutation",4
+"S071","Missense Mutation",62
+"S071","Frame Shift Ins",3
+"S071","Frame Shift Del",5
+"S071","In Frame Del",2
+"S071","Nonsense Mutation",5
+"S071","In Frame Ins",1
+"S071","Splice Site",5
+"S072","Missense Mutation",82
+"S072","Frame Shift Ins",3
+"S072","Frame Shift Del",5
+"S072","In Frame Del",2
+"S072","Nonsense Mutation",10
+"S072","Splice Site",7
+"S073","Missense Mutation",63
+"S073","Frame Shift Ins",1
+"S073","Frame Shift Del",3
+"S073","Nonsense Mutation",5
+"S073","Splice Site",3
+"S074","Missense Mutation",51
+"S074","Frame Shift Del",4
+"S074","In Frame Del",1
+"S074","Nonsense Mutation",10
+"S074","In Frame Ins",2
+"S074","Splice Site",6
+"S075","Missense Mutation",119
+"S075","Frame Shift Ins",5
+"S075","Frame Shift Del",5
+"S075","In Frame Del",4
+"S075","Nonsense Mutation",12
+"S075","In Frame Ins",3
+"S075","Splice Site",5
+"S076","Missense Mutation",81
+"S076","Frame Shift Ins",1
+"S076","Frame Shift Del",1
+"S076","In Frame Del",3
+"S076","Nonsense Mutation",8
+"S076","In Frame Ins",3
+"S076","Splice Site",7
+"S077","Missense Mutation",62
+"S077","Frame Shift Ins",1
+"S077","Frame Shift Del",6
+"S077","In Frame Del",1
+"S077","Nonsense Mutation",4
+"S077","Splice Site",5
+"S078","Missense Mutation",99
+"S078","Frame Shift Ins",2
+"S078","Frame Shift Del",10
+"S078","In Frame Del",4
+"S078","Nonsense Mutation",6
+"S078","In Frame Ins",2
+"S078","Splice Site",5
+"S079","Missense Mutation",32
+"S079","Frame Shift Del",1
+"S079","In Frame Del",1
+"S079","Nonsense Mutation",7
+"S079","Splice Site",1
+"S080","Missense Mutation",70
+"S080","Frame Shift Ins",3
+"S080","Frame Shift Del",3
+"S080","In Frame Del",5
+"S080","Nonsense Mutation",15
+"S080","In Frame Ins",4
+"S080","Splice Site",7
+"S081","Missense Mutation",68
+"S081","Frame Shift Ins",2
+"S081","Frame Shift Del",1
+"S081","In Frame Del",5
+"S081","Nonsense Mutation",7
+"S081","In Frame Ins",2
+"S081","Splice Site",4
+"S082","Missense Mutation",144
+"S082","Frame Shift Ins",4
+"S082","Frame Shift Del",12
+"S082","In Frame Del",7
+"S082","Nonsense Mutation",14
+"S082","In Frame Ins",1
+"S082","Splice Site",19
+"S083","Missense Mutation",73
+"S083","Frame Shift Ins",1
+"S083","Frame Shift Del",6
+"S083","Nonsense Mutation",12
+"S083","In Frame Ins",1
+"S083","Splice Site",4
+"S084","Missense Mutation",69
+"S084","Frame Shift Ins",3
+"S084","Frame Shift Del",4
+"S084","In Frame Del",4
+"S084","Nonsense Mutation",7
+"S084","In Frame Ins",1
+"S084","Splice Site",4
+"S085","Missense Mutation",62
+"S085","Frame Shift Ins",2
+"S085","Frame Shift Del",5
+"S085","In Frame Del",1
+"S085","Nonsense Mutation",8
+"S085","Splice Site",3
+"S086","Missense Mutation",75
+"S086","Frame Shift Del",3
+"S086","In Frame Del",1
+"S086","Nonsense Mutation",6
+"S086","In Frame Ins",1
+"S086","Splice Site",6
+"S087","Missense Mutation",63
+"S087","Frame Shift Del",2
+"S087","In Frame Del",2
+"S087","Nonsense Mutation",6
+"S087","Splice Site",5
+"S088","Missense Mutation",89
+"S088","Frame Shift Ins",5
+"S088","Frame Shift Del",9
+"S088","In Frame Del",2
+"S088","Nonsense Mutation",17
+"S088","Splice Site",7
+"S089","Missense Mutation",63
+"S089","Frame Shift Ins",2
+"S089","Frame Shift Del",3
+"S089","In Frame Del",2
+"S089","Nonsense Mutation",6
+"S089","In Frame Ins",1
+"S089","Splice Site",4
+"S090","Missense Mutation",50
+"S090","Frame Shift Del",5
+"S090","In Frame Del",1
+"S090","Nonsense Mutation",7
+"S090","In Frame Ins",2
+"S090","Splice Site",4
+"S091","Missense Mutation",48
+"S091","Frame Shift Ins",2
+"S091","Frame Shift Del",5
+"S091","In Frame Del",1
+"S091","Nonsense Mutation",10
+"S091","In Frame Ins",1
+"S091","Splice Site",2
+"S092","Missense Mutation",69
+"S092","Frame Shift Ins",2
+"S092","Frame Shift Del",6
+"S092","Nonsense Mutation",6
+"S092","In Frame Ins",2
+"S092","Splice Site",8
+"S093","Missense Mutation",127
+"S093","Frame Shift Ins",3
+"S093","Frame Shift Del",6
+"S093","In Frame Del",1
+"S093","Nonsense Mutation",13
+"S093","In Frame Ins",4
+"S093","Splice Site",7
+"S094","Missense Mutation",169
+"S094","Frame Shift Ins",5
+"S094","Frame Shift Del",5
+"S094","In Frame Del",4
+"S094","Nonsense Mutation",15
+"S094","Splice Site",12
+"S095","Missense Mutation",118
+"S095","Frame Shift Ins",2
+"S095","Frame Shift Del",5
+"S095","In Frame Del",4
+"S095","Nonsense Mutation",19
+"S095","In Frame Ins",1
+"S095","Splice Site",8
+"S096","Missense Mutation",65
+"S096","Frame Shift Ins",4
+"S096","Frame Shift Del",5
+"S096","In Frame Del",1
+"S096","Nonsense Mutation",8
+"S096","Splice Site",7
+"S097","Missense Mutation",94
+"S097","Frame Shift Ins",5
+"S097","Frame Shift Del",4
+"S097","In Frame Del",4
+"S097","Nonsense Mutation",7
+"S097","In Frame Ins",1
+"S097","Splice Site",5
+"S098","Missense Mutation",130
+"S098","Frame Shift Ins",3
+"S098","Frame Shift Del",4
+"S098","In Frame Del",6
+"S098","Nonsense Mutation",16
+"S098","In Frame Ins",4
+"S098","Splice Site",11
+"S099","Missense Mutation",88
+"S099","Frame Shift Ins",2
+"S099","Frame Shift Del",6
+"S099","In Frame Del",2
+"S099","Nonsense Mutation",14
+"S099","In Frame Ins",1
+"S099","Splice Site",4
+"S100","Missense Mutation",45
+"S100","Frame Shift Ins",1
+"S100","Frame Shift Del",1
+"S100","In Frame Del",1
+"S100","Nonsense Mutation",7
+"S100","Splice Site",3
+"S101","Missense Mutation",35
+"S101","Frame Shift Ins",2
+"S101","Frame Shift Del",3
+"S101","In Frame Del",1
+"S101","Nonsense Mutation",6
+"S101","In Frame Ins",1
+"S101","Splice Site",3
+"S102","Missense Mutation",39
+"S102","Frame Shift Del",2
+"S102","Nonsense Mutation",8
+"S102","In Frame Ins",2
+"S102","Splice Site",2
+"S103","Missense Mutation",71
+"S103","Frame Shift Ins",3
+"S103","Frame Shift Del",1
+"S103","In Frame Del",3
+"S103","Nonsense Mutation",1
+"S103","Splice Site",3
+"S104","Missense Mutation",77
+"S104","Frame Shift Ins",1
+"S104","Frame Shift Del",3
+"S104","In Frame Del",3
+"S104","Nonsense Mutation",6
+"S104","Splice Site",6
+"S105","Missense Mutation",67
+"S105","Frame Shift Ins",2
+"S105","Frame Shift Del",2
+"S105","In Frame Del",1
+"S105","Nonsense Mutation",4
+"S105","Splice Site",6
+"S106","Missense Mutation",83
+"S106","Frame Shift Ins",1
+"S106","Frame Shift Del",5
+"S106","In Frame Del",3
+"S106","Nonsense Mutation",7
+"S106","In Frame Ins",2
+"S106","Splice Site",10
+"S107","Missense Mutation",87
+"S107","Frame Shift Ins",2
+"S107","Frame Shift Del",5
+"S107","In Frame Del",4
+"S107","Nonsense Mutation",14
+"S107","In Frame Ins",1
+"S107","Splice Site",4
+"S108","Missense Mutation",72
+"S108","Frame Shift Ins",3
+"S108","Frame Shift Del",6
+"S108","In Frame Del",2
+"S108","Nonsense Mutation",8
+"S108","In Frame Ins",3
+"S108","Splice Site",7
+"S109","Missense Mutation",110
+"S109","Frame Shift Ins",3
+"S109","Frame Shift Del",7
+"S109","In Frame Del",2
+"S109","Nonsense Mutation",18
+"S109","Splice Site",6
+"S110","Missense Mutation",69
+"S110","Frame Shift Ins",3
+"S110","Frame Shift Del",7
+"S110","In Frame Del",1
+"S110","Nonsense Mutation",12
+"S110","In Frame Ins",1
+"S110","Splice Site",7
+"S111","Missense Mutation",64
+"S111","Frame Shift Del",7
+"S111","In Frame Del",2
+"S111","Nonsense Mutation",7
+"S111","In Frame Ins",3
+"S111","Splice Site",7
+"S112","Missense Mutation",88
+"S112","Frame Shift Ins",2
+"S112","Frame Shift Del",3
+"S112","In Frame Del",1
+"S112","Nonsense Mutation",13
+"S112","In Frame Ins",1
+"S112","Splice Site",2
+"S113","Missense Mutation",44
+"S113","Frame Shift Ins",3
+"S113","Frame Shift Del",4
+"S113","In Frame Del",2
+"S113","Nonsense Mutation",4
+"S113","Splice Site",7
+"S114","Missense Mutation",43
+"S114","Frame Shift Ins",4
+"S114","Nonsense Mutation",6
+"S114","Splice Site",3
+"S115","Missense Mutation",49
+"S115","Frame Shift Ins",3
+"S115","Frame Shift Del",2
+"S115","In Frame Del",2
+"S115","Nonsense Mutation",3
+"S115","Splice Site",3
+"S116","Missense Mutation",84
+"S116","Frame Shift Ins",1
+"S116","Frame Shift Del",5
+"S116","In Frame Del",1
+"S116","Nonsense Mutation",11
+"S116","Splice Site",5
+"S117","Missense Mutation",20
+"S117","In Frame Del",1
+"S117","Nonsense Mutation",2
+"S117","Splice Site",2
+"S118","Missense Mutation",24
+"S118","Frame Shift Ins",2
+"S118","Frame Shift Del",3
+"S118","In Frame Del",2
+"S118","Nonsense Mutation",3
+"S119","Missense Mutation",13
+"S119","Nonsense Mutation",2
+"S119","Splice Site",3
+"S120","Missense Mutation",18
+"S120","Frame Shift Del",1
+"S120","In Frame Del",1
+"S120","Nonsense Mutation",1
+"S120","Splice Site",2

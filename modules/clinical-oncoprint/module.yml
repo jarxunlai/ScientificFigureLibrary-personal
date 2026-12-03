@@ -1,0 +1,96 @@
+application: "- 适用于肿瘤基因组队列全景展示（Nature Communications 风格），使用纯 ggplot2 + patchwork 在无需 ComplexHeatmap/maftools 依赖下复刻顶部 TMB 堆叠柱图、通路分组突变矩阵（含异型双命中内嵌矩形与加粗通路汇总行）、右侧突变频率与样本数堆叠条图、底部 8 条临床/IHC 注释轨及右侧多区块图例。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；4 个运行期 CSV 表：genes.csv（46 行×3 列）；samples.csv（120 行×9 列）；tmb.csv（744 行×3 列）；variants.csv（451 行×3 列）
+description: 肿瘤队列中各信号通路及其驱动基因的体细胞突变谱、样本肿瘤突变负荷（TMB）与临床病理/免疫组化特征如何联合呈现并揭示共现或富集模式？ 适用于肿瘤基因组队列全景展示（Nature Communications 风格），使用纯 ggplot2 + patchwork 在无需 ComplexHeatmap/maftools 依赖下复刻顶部 TMB 堆叠柱图、通路分组突变矩阵（含异型双命中内嵌矩形与加粗通路汇总行）、右侧突变频率与样本数堆叠条图、底部 8 条临床/IHC 注释轨及右侧多区块图例。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/genes.csv
+  - data/samples.csv
+  - data/tmb.csv
+  - data/variants.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/genes.csv
+  - data/samples.csv
+  - data/tmb.csv
+  - data/variants.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: clinical-oncoprint
+packages:
+  - dplyr
+  - ggplot2
+  - patchwork
+  - ragg
+  - tidyr
+plotFamily: oncoprint
+preview:
+  bytes: 431203
+  mediaType: image/png
+  path: preview.png
+  sha256: 25fae2c395cef17fc7e9839c57fb2dc2a1bcaec7629f629f95896d69862a3cc2
+provenance:
+  - note: Prepared from reviewed Local Published entry clinical-oncoprint; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/genes.csv
+  - data/samples.csv
+  - data/tmb.csv
+  - data/variants.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 肿瘤队列中各信号通路及其驱动基因的体细胞突变谱、样本肿瘤突变负荷（TMB）与临床病理/免疫组化特征如何联合呈现并揭示共现或富集模式？
+tags:
+  - clinical
+  - clinical-oncoprint
+  - dplyr
+  - ggplot2
+  - oncoprint
+  - patchwork
+  - r-plot
+  - ragg
+  - synthetic-example
+  - tidyr
+thumbnail:
+  bytes: 59440
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 1ec4d1a2fb10f1f7dc4de96f53165aeda4f50dcccd61db1418dc7987d096f4d5
+title: 通路分组临床免疫组化突变瀑布图（OncoPrint）
+titleEn: Pathway-Grouped Clinical OncoPrint with TMB and IHC Annotation Tracks

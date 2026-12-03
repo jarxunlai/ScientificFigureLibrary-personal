@@ -1,0 +1,29 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/chord_links.csv
+    format: csv
+    rows: 753
+    columns:
+      - treatment
+      - direction
+      - focal_cell
+      - partner_cell
+      - partner_ord
+      - chord_id
+      - signal_flow
+      - weight
+  - path: data/focal_cells.csv
+    format: csv
+    rows: 5
+    columns:
+      - focal_cell
+      - col_index
+      - focal_hex
+  - path: data/treatments.csv
+    format: csv
+    rows: 3
+    columns:
+      - treatment
+      - block_index
+      - treat_hex

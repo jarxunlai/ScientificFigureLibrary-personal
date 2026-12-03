@@ -1,0 +1,89 @@
+application: "- 适用于表格型机器学习模型（如 XGBoost、LightGBM、随机森林）的全局可解释性展示，同时呈现特征重要度排序、平均绝对 SHAP 数值、单样本归因分布及特征高低值的方向性效应。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；1 个运行期 CSV 表：shap_values.csv（1280 行×4 列）
+description: 在连续临床生物标志物风险预测模型中，各特征对输出预测的全局平均绝对贡献（mean(|SHAP|)）有多大，且高/低特征值分别将预测推向正向还是负向？ 适用于表格型机器学习模型（如 XGBoost、LightGBM、随机森林）的全局可解释性展示，同时呈现特征重要度排序、平均绝对 SHAP 数值、单样本归因分布及特征高低值的方向性效应。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/shap_values.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/shap_values.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: shap-global-importance
+packages:
+  - dplyr
+  - ggbeeswarm
+  - ggplot2
+  - ragg
+  - viridisLite
+plotFamily: model_explainability
+preview:
+  bytes: 455579
+  mediaType: image/png
+  path: preview.png
+  sha256: 8a6d2f1a59d55eb98010ae62a66745fe841653adeddc3576e69fa6b4e38a0ae9
+provenance:
+  - note: Prepared from reviewed Local Published entry shap-global-importance; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/shap_values.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在连续临床生物标志物风险预测模型中，各特征对输出预测的全局平均绝对贡献（mean(|SHAP|)）有多大，且高/低特征值分别将预测推向正向还是负向？
+tags:
+  - dplyr
+  - ggbeeswarm
+  - ggplot2
+  - global
+  - importance
+  - model_explainability
+  - r-plot
+  - ragg
+  - shap
+  - shap-global-importance
+  - synthetic-example
+  - viridislite
+thumbnail:
+  bytes: 28934
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 26b1ef5f88a5603e7e32ca2b90f3417c3fc52379bd3e0140599b6fe93b464d1d
+title: 全局 SHAP 特征重要性蜂群与均值条组合图
+titleEn: Global SHAP Feature Importance Beeswarm and Mean-Bar Plot

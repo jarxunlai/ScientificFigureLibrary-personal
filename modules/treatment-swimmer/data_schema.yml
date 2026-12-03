@@ -1,0 +1,29 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/events.csv
+    format: csv
+    rows: 123
+    columns:
+      - patient
+      - month
+      - event_group
+      - event
+  - path: data/patients.csv
+    format: csv
+    rows: 36
+    columns:
+      - patient
+      - previous_platinum
+      - endocrine_agent
+      - cdk_agent
+      - brca2_zygosity
+      - treatment_line
+  - path: data/segments.csv
+    format: csv
+    rows: 119
+    columns:
+      - patient
+      - treatment
+      - start
+      - end

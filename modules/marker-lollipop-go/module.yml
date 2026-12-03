@@ -1,0 +1,85 @@
+application: "- 用于单细胞图谱的亚群摘要。可逐行并读细胞类型的标记基因数量和一个代表性 GO 条目，也可横向比较各行的数量或显著性。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；1 个运行期 CSV 表：marker_go.csv（17 行×5 列）
+description: 各细胞状态能识别到多少标记基因，其代表性 GO 主题和富集显著性如何对应？ 用于单细胞图谱的亚群摘要。可逐行并读细胞类型的标记基因数量和一个代表性 GO 条目，也可横向比较各行的数量或显著性。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/marker_go.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/marker_go.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: marker-lollipop-go
+packages:
+  - ggplot2
+  - patchwork
+  - ragg
+plotFamily: composite_enrichment
+preview:
+  bytes: 300083
+  mediaType: image/png
+  path: preview.png
+  sha256: 8e8fd6dd61a64de043d734dcea6f2ab25af62fb338a3e74da5d6a530a3920a04
+provenance:
+  - note: Prepared from reviewed Local Published entry marker-lollipop-go; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/marker_go.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 各细胞状态能识别到多少标记基因，其代表性 GO 主题和富集显著性如何对应？
+tags:
+  - composite_enrichment
+  - ggplot2
+  - go
+  - lollipop
+  - marker
+  - marker-lollipop-go
+  - patchwork
+  - r-plot
+  - ragg
+  - synthetic-example
+thumbnail:
+  bytes: 43579
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 9595904f4def93ec7859dbd9d33bbaa35a1411eeb5f3baa4c7b61fe07885083a
+title: 单细胞标记基因计数与 GO 富集对照图
+titleEn: Cell-Type Marker Counts and GO Enrichment

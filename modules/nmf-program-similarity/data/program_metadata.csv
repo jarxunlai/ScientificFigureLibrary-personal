@@ -1,0 +1,301 @@
+program_id,program_idx,mp_id,mp_name,group_id,group_name,sublineage
+P001,1,MP1,G2/M,1,Cell cycle,NA
+P002,2,MP1,G2/M,1,Cell cycle,NA
+P003,3,MP1,G2/M,1,Cell cycle,NA
+P004,4,MP1,G2/M,1,Cell cycle,NA
+P005,5,MP1,G2/M,1,Cell cycle,NA
+P006,6,MP1,G2/M,1,Cell cycle,NA
+P007,7,MP1,G2/M,1,Cell cycle,NA
+P008,8,MP1,G2/M,1,Cell cycle,NA
+P009,9,MP1,G2/M,1,Cell cycle,NA
+P010,10,MP1,G2/M,1,Cell cycle,NA
+P011,11,MP1,G2/M,1,Cell cycle,NA
+P012,12,MP1,G2/M,1,Cell cycle,NA
+P013,13,MP1,G2/M,1,Cell cycle,NA
+P014,14,MP1,G2/M,1,Cell cycle,NA
+P015,15,MP1,G2/M,1,Cell cycle,NA
+P016,16,MP1,G2/M,1,Cell cycle,NA
+P017,17,MP1,G2/M,1,Cell cycle,NA
+P018,18,MP1,G2/M,1,Cell cycle,NA
+P019,19,MP1,G2/M,1,Cell cycle,NA
+P020,20,MP1,G2/M,1,Cell cycle,NA
+P021,21,MP1,G2/M,1,Cell cycle,NA
+P022,22,MP1,G2/M,1,Cell cycle,NA
+P023,23,MP1,G2/M,1,Cell cycle,NA
+P024,24,MP1,G2/M,1,Cell cycle,NA
+P025,25,MP1,G2/M,1,Cell cycle,NA
+P026,26,MP1,G2/M,1,Cell cycle,NA
+P027,27,MP1,G2/M,1,Cell cycle,NA
+P028,28,MP1,G2/M,1,Cell cycle,NA
+P029,29,MP1,G2/M,1,Cell cycle,NA
+P030,30,MP1,G2/M,1,Cell cycle,NA
+P031,31,MP1,G2/M,1,Cell cycle,NA
+P032,32,MP1,G2/M,1,Cell cycle,NA
+P033,33,MP1,G2/M,1,Cell cycle,NA
+P034,34,MP1,G2/M,1,Cell cycle,NA
+P035,35,MP1,G2/M,1,Cell cycle,NA
+P036,36,MP1,G2/M,1,Cell cycle,NA
+P037,37,MP1,G2/M,1,Cell cycle,NA
+P038,38,MP1,G2/M,1,Cell cycle,NA
+P039,39,MP1,G2/M,1,Cell cycle,NA
+P040,40,MP1,G2/M,1,Cell cycle,NA
+P041,41,MP1,G2/M,1,Cell cycle,NA
+P042,42,MP1,G2/M,1,Cell cycle,NA
+P043,43,MP1,G2/M,1,Cell cycle,NA
+P044,44,MP1,G2/M,1,Cell cycle,NA
+P045,45,MP1,G2/M,1,Cell cycle,NA
+P046,46,MP1,G2/M,1,Cell cycle,NA
+P047,47,MP1,G2/M,1,Cell cycle,NA
+P048,48,MP1,G2/M,1,Cell cycle,NA
+P049,49,MP1,G2/M,1,Cell cycle,NA
+P050,50,MP1,G2/M,1,Cell cycle,NA
+P051,51,MP1,G2/M,1,Cell cycle,NA
+P052,52,MP1,G2/M,1,Cell cycle,NA
+P053,53,MP1,G2/M,1,Cell cycle,NA
+P054,54,MP1,G2/M,1,Cell cycle,NA
+P055,55,MP1,G2/M,1,Cell cycle,NA
+P056,56,MP1,G2/M,1,Cell cycle,NA
+P057,57,MP1,G2/M,1,Cell cycle,NA
+P058,58,MP1,G2/M,1,Cell cycle,NA
+P059,59,MP1,G2/M,1,Cell cycle,NA
+P060,60,MP1,G2/M,1,Cell cycle,NA
+P061,61,MP1,G2/M,1,Cell cycle,NA
+P062,62,MP1,G2/M,1,Cell cycle,NA
+P063,63,MP1,G2/M,1,Cell cycle,NA
+P064,64,MP1,G2/M,1,Cell cycle,NA
+P065,65,MP2,G1/S,1,Cell cycle,NA
+P066,66,MP2,G1/S,1,Cell cycle,NA
+P067,67,MP2,G1/S,1,Cell cycle,NA
+P068,68,MP2,G1/S,1,Cell cycle,NA
+P069,69,MP2,G1/S,1,Cell cycle,NA
+P070,70,MP2,G1/S,1,Cell cycle,NA
+P071,71,MP2,G1/S,1,Cell cycle,NA
+P072,72,MP2,G1/S,1,Cell cycle,NA
+P073,73,MP2,G1/S,1,Cell cycle,NA
+P074,74,MP2,G1/S,1,Cell cycle,NA
+P075,75,MP2,G1/S,1,Cell cycle,NA
+P076,76,MP2,G1/S,1,Cell cycle,NA
+P077,77,MP2,G1/S,1,Cell cycle,NA
+P078,78,MP2,G1/S,1,Cell cycle,NA
+P079,79,MP2,G1/S,1,Cell cycle,NA
+P080,80,MP2,G1/S,1,Cell cycle,NA
+P081,81,MP2,G1/S,1,Cell cycle,NA
+P082,82,MP2,G1/S,1,Cell cycle,NA
+P083,83,MP2,G1/S,1,Cell cycle,NA
+P084,84,MP2,G1/S,1,Cell cycle,NA
+P085,85,MP2,G1/S,1,Cell cycle,NA
+P086,86,MP2,G1/S,1,Cell cycle,NA
+P087,87,MP2,G1/S,1,Cell cycle,NA
+P088,88,MP2,G1/S,1,Cell cycle,NA
+P089,89,MP2,G1/S,1,Cell cycle,NA
+P090,90,MP2,G1/S,1,Cell cycle,NA
+P091,91,MP2,G1/S,1,Cell cycle,NA
+P092,92,MP2,G1/S,1,Cell cycle,NA
+P093,93,MP2,G1/S,1,Cell cycle,NA
+P094,94,MP2,G1/S,1,Cell cycle,NA
+P095,95,MP3,HMG rich,1,Cell cycle,NA
+P096,96,MP3,HMG rich,1,Cell cycle,NA
+P097,97,MP3,HMG rich,1,Cell cycle,NA
+P098,98,MP3,HMG rich,1,Cell cycle,NA
+P099,99,MP3,HMG rich,1,Cell cycle,NA
+P100,100,MP4,Chromatin,1,Cell cycle,NA
+P101,101,MP4,Chromatin,1,Cell cycle,NA
+P102,102,MP4,Chromatin,1,Cell cycle,NA
+P103,103,MP4,Chromatin,1,Cell cycle,NA
+P104,104,MP4,Chromatin,1,Cell cycle,NA
+P105,105,MP5,Stress,2,Stress or hypoxia,NA
+P106,106,MP5,Stress,2,Stress or hypoxia,NA
+P107,107,MP5,Stress,2,Stress or hypoxia,NA
+P108,108,MP5,Stress,2,Stress or hypoxia,NA
+P109,109,MP5,Stress,2,Stress or hypoxia,NA
+P110,110,MP5,Stress,2,Stress or hypoxia,NA
+P111,111,MP5,Stress,2,Stress or hypoxia,NA
+P112,112,MP5,Stress,2,Stress or hypoxia,NA
+P113,113,MP5,Stress,2,Stress or hypoxia,NA
+P114,114,MP5,Stress,2,Stress or hypoxia,NA
+P115,115,MP5,Stress,2,Stress or hypoxia,NA
+P116,116,MP5,Stress,2,Stress or hypoxia,NA
+P117,117,MP5,Stress,2,Stress or hypoxia,NA
+P118,118,MP5,Stress,2,Stress or hypoxia,NA
+P119,119,MP5,Stress,2,Stress or hypoxia,NA
+P120,120,MP5,Stress,2,Stress or hypoxia,NA
+P121,121,MP5,Stress,2,Stress or hypoxia,NA
+P122,122,MP5,Stress,2,Stress or hypoxia,NA
+P123,123,MP5,Stress,2,Stress or hypoxia,NA
+P124,124,MP5,Stress,2,Stress or hypoxia,NA
+P125,125,MP5,Stress,2,Stress or hypoxia,NA
+P126,126,MP5,Stress,2,Stress or hypoxia,NA
+P127,127,MP5,Stress,2,Stress or hypoxia,NA
+P128,128,MP5,Stress,2,Stress or hypoxia,NA
+P129,129,MP5,Stress,2,Stress or hypoxia,NA
+P130,130,MP5,Stress,2,Stress or hypoxia,NA
+P131,131,MP5,Stress,2,Stress or hypoxia,NA
+P132,132,MP5,Stress,2,Stress or hypoxia,NA
+P133,133,MP5,Stress,2,Stress or hypoxia,NA
+P134,134,MP5,Stress,2,Stress or hypoxia,NA
+P135,135,MP6,Hypoxia,2,Stress or hypoxia,NA
+P136,136,MP6,Hypoxia,2,Stress or hypoxia,NA
+P137,137,MP6,Hypoxia,2,Stress or hypoxia,NA
+P138,138,MP6,Hypoxia,2,Stress or hypoxia,NA
+P139,139,MP6,Hypoxia,2,Stress or hypoxia,NA
+P140,140,MP6,Hypoxia,2,Stress or hypoxia,NA
+P141,141,MP6,Hypoxia,2,Stress or hypoxia,NA
+P142,142,MP6,Hypoxia,2,Stress or hypoxia,NA
+P143,143,MP6,Hypoxia,2,Stress or hypoxia,NA
+P144,144,MP6,Hypoxia,2,Stress or hypoxia,NA
+P145,145,MP6,Hypoxia,2,Stress or hypoxia,NA
+P146,146,MP6,Hypoxia,2,Stress or hypoxia,NA
+P147,147,MP6,Hypoxia,2,Stress or hypoxia,NA
+P148,148,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P149,149,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P150,150,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P151,151,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P152,152,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P153,153,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P154,154,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P155,155,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P156,156,MP7,Stress (in vitro),2,Stress or hypoxia,NA
+P157,157,MP8,Proteasomal deg.,3,Protein reg.,NA
+P158,158,MP8,Proteasomal deg.,3,Protein reg.,NA
+P159,159,MP8,Proteasomal deg.,3,Protein reg.,NA
+P160,160,MP8,Proteasomal deg.,3,Protein reg.,NA
+P161,161,MP8,Proteasomal deg.,3,Protein reg.,NA
+P162,162,MP8,Proteasomal deg.,3,Protein reg.,NA
+P163,163,MP8,Proteasomal deg.,3,Protein reg.,NA
+P164,164,MP8,Proteasomal deg.,3,Protein reg.,NA
+P165,165,MP8,Proteasomal deg.,3,Protein reg.,NA
+P166,166,MP8,Proteasomal deg.,3,Protein reg.,NA
+P167,167,MP8,Proteasomal deg.,3,Protein reg.,NA
+P168,168,MP8,Proteasomal deg.,3,Protein reg.,NA
+P169,169,MP8,Proteasomal deg.,3,Protein reg.,NA
+P170,170,MP8,Proteasomal deg.,3,Protein reg.,NA
+P171,171,MP8,Proteasomal deg.,3,Protein reg.,NA
+P172,172,MP8,Proteasomal deg.,3,Protein reg.,NA
+P173,173,MP8,Proteasomal deg.,3,Protein reg.,NA
+P174,174,MP8,Proteasomal deg.,3,Protein reg.,NA
+P175,175,MP9,Unfolded prot. response,3,Protein reg.,NA
+P176,176,MP9,Unfolded prot. response,3,Protein reg.,NA
+P177,177,MP9,Unfolded prot. response,3,Protein reg.,NA
+P178,178,MP9,Unfolded prot. response,3,Protein reg.,NA
+P179,179,MP10,Protein maturation,3,Protein reg.,NA
+P180,180,MP10,Protein maturation,3,Protein reg.,NA
+P181,181,MP10,Protein maturation,3,Protein reg.,NA
+P182,182,MP11,Translation init.,3,Protein reg.,NA
+P183,183,MP11,Translation init.,3,Protein reg.,NA
+P184,184,MP11,Translation init.,3,Protein reg.,NA
+P185,185,MP12,EMT I,4,Mesenchymal,NA
+P186,186,MP12,EMT I,4,Mesenchymal,NA
+P187,187,MP12,EMT I,4,Mesenchymal,NA
+P188,188,MP12,EMT I,4,Mesenchymal,NA
+P189,189,MP12,EMT I,4,Mesenchymal,NA
+P190,190,MP12,EMT I,4,Mesenchymal,NA
+P191,191,MP13,EMT II,4,Mesenchymal,NA
+P192,192,MP13,EMT II,4,Mesenchymal,NA
+P193,193,MP13,EMT II,4,Mesenchymal,NA
+P194,194,MP13,EMT II,4,Mesenchymal,NA
+P195,195,MP13,EMT II,4,Mesenchymal,NA
+P196,196,MP13,EMT II,4,Mesenchymal,NA
+P197,197,MP14,EMT III,4,Mesenchymal,NA
+P198,198,MP14,EMT III,4,Mesenchymal,NA
+P199,199,MP14,EMT III,4,Mesenchymal,NA
+P200,200,MP14,EMT III,4,Mesenchymal,NA
+P201,201,MP14,EMT III,4,Mesenchymal,NA
+P202,202,MP15,EMT IV,4,Mesenchymal,NA
+P203,203,MP15,EMT IV,4,Mesenchymal,NA
+P204,204,MP15,EMT IV,4,Mesenchymal,NA
+P205,205,MP16,MES (glioma),4,Mesenchymal,NA
+P206,206,MP16,MES (glioma),4,Mesenchymal,NA
+P207,207,MP16,MES (glioma),4,Mesenchymal,NA
+P208,208,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P209,209,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P210,210,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P211,211,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P212,212,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P213,213,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P214,214,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P215,215,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P216,216,MP17,Interferon and MHC II (I),5,Interferon and MHC II,NA
+P217,217,MP18,Interferon and MHC II (II),5,Interferon and MHC II,NA
+P218,218,MP18,Interferon and MHC II (II),5,Interferon and MHC II,NA
+P219,219,MP18,Interferon and MHC II (II),5,Interferon and MHC II,NA
+P220,220,MP18,Interferon and MHC II (II),5,Interferon and MHC II,NA
+P221,221,MP18,Interferon and MHC II (II),5,Interferon and MHC II,NA
+P222,222,MP19,EpiSen,6,Senescence,NA
+P223,223,MP19,EpiSen,6,Senescence,NA
+P224,224,MP19,EpiSen,6,Senescence,NA
+P225,225,MP19,EpiSen,6,Senescence,NA
+P226,226,MP19,EpiSen,6,Senescence,NA
+P227,227,MP19,EpiSen,6,Senescence,NA
+P228,228,MP19,EpiSen,6,Senescence,NA
+P229,229,MP19,EpiSen,6,Senescence,NA
+P230,230,MP19,EpiSen,6,Senescence,NA
+P231,231,MP19,EpiSen,6,Senescence,NA
+P232,232,MP19,EpiSen,6,Senescence,NA
+P233,233,MP19,EpiSen,6,Senescence,NA
+P234,234,MP20,MYC,7,Oncogenic,NA
+P235,235,MP20,MYC,7,Oncogenic,NA
+P236,236,MP20,MYC,7,Oncogenic,NA
+P237,237,MP20,MYC,7,Oncogenic,NA
+P238,238,MP20,MYC,7,Oncogenic,NA
+P239,239,MP20,MYC,7,Oncogenic,NA
+P240,240,MP20,MYC,7,Oncogenic,NA
+P241,241,MP20,MYC,7,Oncogenic,NA
+P242,242,MP20,MYC,7,Oncogenic,NA
+P243,243,MP21,Respiration,8,Respiration,NA
+P244,244,MP21,Respiration,8,Respiration,NA
+P245,245,MP21,Respiration,8,Respiration,NA
+P246,246,MP21,Respiration,8,Respiration,NA
+P247,247,MP21,Respiration,8,Respiration,NA
+P248,248,MP21,Respiration,8,Respiration,NA
+P249,249,MP21,Respiration,8,Respiration,NA
+P250,250,MP21,Respiration,8,Respiration,NA
+P251,251,MP22,Secreted I,9,Secreted,NA
+P252,252,MP22,Secreted I,9,Secreted,NA
+P253,253,MP22,Secreted I,9,Secreted,NA
+P254,254,MP22,Secreted I,9,Secreted,NA
+P255,255,MP23,Secreted II,9,Secreted,NA
+P256,256,MP23,Secreted II,9,Secreted,NA
+P257,257,MP23,Secreted II,9,Secreted,NA
+P258,258,MP24,Cilia,10,Cilia,NA
+P259,259,MP24,Cilia,10,Cilia,NA
+P260,260,MP24,Cilia,10,Cilia,NA
+P261,261,MP24,Cilia,10,Cilia,NA
+P262,262,MP24,Cilia,10,Cilia,NA
+P263,263,MP25,Astrocytes,11,Lineage related,Neural
+P264,264,MP25,Astrocytes,11,Lineage related,Neural
+P265,265,MP25,Astrocytes,11,Lineage related,Neural
+P266,266,MP25,Astrocytes,11,Lineage related,Neural
+P267,267,MP26,NPC (glioma),11,Lineage related,Neural
+P268,268,MP26,NPC (glioma),11,Lineage related,Neural
+P269,269,MP26,NPC (glioma),11,Lineage related,Neural
+P270,270,MP27,Oligo. progenitor,11,Lineage related,Neural
+P271,271,MP27,Oligo. progenitor,11,Lineage related,Neural
+P272,272,MP27,Oligo. progenitor,11,Lineage related,Neural
+P273,273,MP28,Oligo. normal,11,Lineage related,Neural
+P274,274,MP28,Oligo. normal,11,Lineage related,Neural
+P275,275,MP28,Oligo. normal,11,Lineage related,Neural
+P276,276,MP29,NPC and OPC,11,Lineage related,Neural
+P277,277,MP29,NPC and OPC,11,Lineage related,Neural
+P278,278,MP30,PDAC classical,11,Lineage related,Other
+P279,279,MP30,PDAC classical,11,Lineage related,Other
+P280,280,MP30,PDAC classical,11,Lineage related,Other
+P281,281,MP30,PDAC classical,11,Lineage related,Other
+P282,282,MP31,Alveolar,11,Lineage related,Other
+P283,283,MP31,Alveolar,11,Lineage related,Other
+P284,284,MP31,Alveolar,11,Lineage related,Other
+P285,285,MP32,Skin pigmentation,11,Lineage related,Other
+P286,286,MP32,Skin pigmentation,11,Lineage related,Other
+P287,287,MP32,Skin pigmentation,11,Lineage related,Other
+P288,288,MP33,RBCs,11,Lineage related,Haemat.
+P289,289,MP33,RBCs,11,Lineage related,Haemat.
+P290,290,MP33,RBCs,11,Lineage related,Haemat.
+P291,291,MP34,Platelet activation,11,Lineage related,Haemat.
+P292,292,MP34,Platelet activation,11,Lineage related,Haemat.
+P293,293,MP34,Platelet activation,11,Lineage related,Haemat.
+P294,294,MP35,Haemato. related I,11,Lineage related,Haemat.
+P295,295,MP35,Haemato. related I,11,Lineage related,Haemat.
+P296,296,MP35,Haemato. related I,11,Lineage related,Haemat.
+P297,297,MP36,Immunoglobulins,11,Lineage related,Haemat.
+P298,298,MP36,Immunoglobulins,11,Lineage related,Haemat.
+P299,299,MP37,Haemato. related II,11,Lineage related,Haemat.
+P300,300,MP37,Haemato. related II,11,Lineage related,Haemat.

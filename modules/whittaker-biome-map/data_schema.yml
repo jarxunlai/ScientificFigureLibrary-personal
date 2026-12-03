@@ -1,0 +1,27 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/biome-vertices.csv
+    format: csv
+    rows: 95
+    columns:
+      - biome
+      - temperature
+      - precipitation
+  - path: data/sampling-sites.csv
+    format: csv
+    rows: 126
+    columns:
+      - site_id
+      - hemisphere
+      - longitude
+      - latitude
+      - temperature
+      - precipitation
+  - path: data/world-vertices.csv
+    format: csv
+    rows: 99338
+    columns:
+      - polygon
+      - longitude
+      - latitude

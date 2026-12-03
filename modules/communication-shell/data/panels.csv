@@ -1,0 +1,5 @@
+panel_id,panel_tag,sender,condition,panel_title,col_slot,row_slot
+epi_nt,C,Epi,NT,Interaction strength from Epi in NT,1,1
+epi_pt,,Epi,PT,Interaction strength from Epi in PT,1,2
+fib_pt,F,Fib,PT,Interaction strength from Fib in PT,2,1
+fib_mt,,Fib,MT,Interaction strength from Fib in MT,2,2

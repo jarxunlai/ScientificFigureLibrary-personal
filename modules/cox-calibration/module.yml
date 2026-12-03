@@ -1,0 +1,81 @@
+application: "- 并排展示有右删失的随访数据中，模型在指定时间点的训练集表观校准和留出集校准。按预测概率分组后，可用误差条查看各组观察概率的估计精度，并用 1:1 线判断高估或低估的方向。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；1 个运行期 CSV 表：calibration.csv（10 行×8 列）
+description: 用训练集拟合的 Cox 模型所预测的 100 天生存概率，在训练批次和独立验证批次中与各自观察到的概率相符吗？ 并排展示有右删失的随访数据中，模型在指定时间点的训练集表观校准和留出集校准。按预测概率分组后，可用误差条查看各组观察概率的估计精度，并用 1:1 线判断高估或低估的方向。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/calibration.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/calibration.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: cox-calibration
+packages:
+  - ggplot2
+  - ragg
+plotFamily: calibration
+preview:
+  bytes: 104623
+  mediaType: image/png
+  path: preview.png
+  sha256: 5f1fc5c578cc5790a34bf0dadc96abbe75c975793a444e8fa479f3d3044e0a45
+provenance:
+  - note: Prepared from reviewed Local Published entry cox-calibration; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/calibration.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 用训练集拟合的 Cox 模型所预测的 100 天生存概率，在训练批次和独立验证批次中与各自观察到的概率相符吗？
+tags:
+  - calibration
+  - cox
+  - cox-calibration
+  - ggplot2
+  - r-plot
+  - ragg
+  - synthetic-example
+thumbnail:
+  bytes: 17528
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 17c078b0231602118c480c1186beecd94f32f6152600f44178c2ea44b03c5131
+title: Cox 模型固定时间点校准曲线
+titleEn: Fixed-Horizon Calibration of a Cox Model

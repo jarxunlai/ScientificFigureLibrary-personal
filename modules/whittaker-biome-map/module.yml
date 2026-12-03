@@ -1,0 +1,91 @@
+application: "- 适用于跨半球的生态采样设计，以及比较两组站点在地理覆盖和气候梯度上的异同。地图呈现站点位置，温度—降水面板显示同一批站点相对九类示意群系的位置。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；3 个运行期 CSV 表：biome-vertices.csv（95 行×3 列）；sampling-sites.csv（126 行×6 列）；world-vertices.csv（99338 行×3 列）
+description: 南北半球的采样站点分布在哪里，在年均温与年降水构成的气候空间中覆盖哪些主要生物群系？ 适用于跨半球的生态采样设计，以及比较两组站点在地理覆盖和气候梯度上的异同。地图呈现站点位置，温度—降水面板显示同一批站点相对九类示意群系的位置。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/biome-vertices.csv
+  - data/sampling-sites.csv
+  - data/world-vertices.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/biome-vertices.csv
+  - data/sampling-sites.csv
+  - data/world-vertices.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: whittaker-biome-map
+packages:
+  - ggplot2
+  - patchwork
+  - ragg
+plotFamily: map_ecology
+preview:
+  bytes: 728452
+  mediaType: image/png
+  path: preview.png
+  sha256: 75da5003f0757891f08ae1573628ef993a447f247d5dc54da8751ee71c38cac7
+provenance:
+  - note: Prepared from reviewed Local Published entry whittaker-biome-map; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/biome-vertices.csv
+  - data/sampling-sites.csv
+  - data/world-vertices.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 南北半球的采样站点分布在哪里，在年均温与年降水构成的气候空间中覆盖哪些主要生物群系？
+tags:
+  - biome
+  - ggplot2
+  - map
+  - map_ecology
+  - patchwork
+  - r-plot
+  - ragg
+  - synthetic-example
+  - whittaker
+  - whittaker-biome-map
+thumbnail:
+  bytes: 33932
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 616bc155ed45f6572c2db2cdef1c360f2c04cf606a353324644526f43aad1934
+title: 全球采样地图与 Whittaker 生物群系图
+titleEn: Global Sampling Map and Whittaker Biome Diagram

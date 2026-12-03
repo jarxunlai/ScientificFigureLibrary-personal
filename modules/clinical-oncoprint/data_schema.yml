@@ -1,0 +1,37 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/genes.csv
+    format: csv
+    rows: 46
+    columns:
+      - gene
+      - pathway
+      - pathway_order
+  - path: data/samples.csv
+    format: csv
+    rows: 120
+    columns:
+      - sample
+      - biopsy_type
+      - sox11_ihc
+      - tp53_ihc
+      - ki67_counts
+      - primary_regimen
+      - age
+      - clinical_stage
+      - biological_sex
+  - path: data/tmb.csv
+    format: csv
+    rows: 744
+    columns:
+      - sample
+      - variant
+      - count
+  - path: data/variants.csv
+    format: csv
+    rows: 451
+    columns:
+      - sample
+      - gene
+      - variant

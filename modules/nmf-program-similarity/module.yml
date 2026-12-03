@@ -1,0 +1,104 @@
+application: "- 适用于单细胞转录组泛癌或跨组织异质性分析，集中呈现对称程序相似性矩阵、嵌套虚线聚类边界（元程序、谱系子类与功能超类）、编号引线标注及右侧多栏功能注释索引表。"
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example-data.R
+  - code/organized.R
+dataProfile: 合成示例输入；6 个运行期 CSV 表：group_blocks.csv（13 行×6 列）；jaccard_similarity_matrix.csv（300 行×301 列）；mp_annotations.csv（56 行×4 列）；mp_blocks.csv（37 行×8 列）；program_metadata.csv（300 行×7 列）；sublineage_blocks.csv（3 行×3 列）
+description: 在跨样本大规模非负矩阵分解（NMF）识别出的数百至数千个基因程序中，如何通过成对 Jaccard 相似性聚类揭示保守元程序（Meta-programs）、功能超类层级结构及其系统功能注释？ 适用于单细胞转录组泛癌或跨组织异质性分析，集中呈现对称程序相似性矩阵、嵌套虚线聚类边界（元程序、谱系子类与功能超类）、编号引线标注及右侧多栏功能注释索引表。
+files:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/group_blocks.csv
+  - data/jaccard_similarity_matrix.csv
+  - data/mp_annotations.csv
+  - data/mp_blocks.csv
+  - data/program_metadata.csv
+  - data/sublineage_blocks.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/group_blocks.csv
+  - data/jaccard_similarity_matrix.csv
+  - data/mp_annotations.csv
+  - data/mp_blocks.csv
+  - data/program_metadata.csv
+  - data/sublineage_blocks.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: nmf-program-similarity
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+  - readr
+  - viridisLite
+plotFamily: heatmap
+preview:
+  bytes: 460029
+  mediaType: image/png
+  path: preview.png
+  sha256: eac763c01d82c09b2bbd8bcac1f827d039570d86f3aab49fab3db321dec43e1d
+provenance:
+  - note: Prepared from reviewed Local Published entry nmf-program-similarity; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example CSV inputs are independently generated synthetic fixtures for portable plotting-layer verification and do not represent original experimental or patient data.
+    type: synthetic_data
+  - note: Only clean public module files declared in this manifest are distributed; third-party reference images, original tutorial code, PDFs, receipts, and machine-local paths are excluded.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/example-data.R
+  - code/organized.R
+  - data/group_blocks.csv
+  - data/jaccard_similarity_matrix.csv
+  - data/mp_annotations.csv
+  - data/mp_blocks.csv
+  - data/program_metadata.csv
+  - data/sublineage_blocks.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 在跨样本大规模非负矩阵分解（NMF）识别出的数百至数千个基因程序中，如何通过成对 Jaccard 相似性聚类揭示保守元程序（Meta-programs）、功能超类层级结构及其系统功能注释？
+tags:
+  - dplyr
+  - ggplot2
+  - heatmap
+  - nmf
+  - nmf-program-similarity
+  - program
+  - r-plot
+  - ragg
+  - readr
+  - similarity
+  - synthetic-example
+  - viridislite
+thumbnail:
+  bytes: 27139
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 7187ed299b558f857af0c4889921dbe67532985235acfdcf20fe49a7e2562652
+title: NMF 转录程序 Jaccard 相似性热图与元程序功能注释目录
+titleEn: NMF Transcriptional Program Jaccard Similarity Heatmap with Meta-Program Directory

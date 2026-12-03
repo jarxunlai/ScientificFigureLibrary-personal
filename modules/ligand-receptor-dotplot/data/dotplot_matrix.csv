@@ -1,0 +1,133 @@
+cell_pair,lr_pair,col_idx,row_idx,pvalue,neg_log10p,scaled_exp
+Arg1_Mac.Th17,Il17 receptor AC_Il17a,1,1,0.5407,0.267,0.389
+Arg1_Mac.Th17,Egfr_Tgfb1,1,2,0.5649,0.248,0.573
+Arg1_Mac.Th17,Ccl24_Ccr2,1,3,1e-5,4.9,1.15
+Arg1_Mac.Th17,Ccl2_Ccr10,1,4,0.4753,0.323,1.85
+Arg1_Mac.Th17,Ccl2_Ccr2,1,5,1e-5,4.95,1.86
+Arg1_Mac.Th17,Ccr2_Ccl7,1,6,0.778,0.109,0.61
+Arg1_Mac.Th17,Tgfb1_aVb6 complex,1,7,0.7674,0.115,0.335
+Arg1_Mac.Th17,Tgfb3_Tgfbeta receptor1,1,8,0.7499,0.125,-0.527
+Arg1_Mac.Th17,Ccr2_Ccl8,1,9,0.5346,0.272,-0.391
+Arg1_Mac.Th17,Cxcr6_Cxcl16,1,10,0.6637,0.178,-0.562
+Arg1_Mac.Th17,Il18 receptor_Il18,1,11,0.4819,0.317,-0.434
+Cxcr2_Neu.Th17,Il17 receptor AC_Il17a,2,1,0.4786,0.32,0.643
+Cxcr2_Neu.Th17,Egfr_Tgfb1,2,2,0.4989,0.302,0.189
+Cxcr2_Neu.Th17,Ccl24_Ccr2,2,3,0.5794,0.237,0.301
+Cxcr2_Neu.Th17,Ccl2_Ccr10,2,4,0.6561,0.183,0.693
+Cxcr2_Neu.Th17,Ccl2_Ccr2,2,5,1e-5,4.85,0.72
+Cxcr2_Neu.Th17,Ccr2_Ccl7,2,6,0.5284,0.277,0.471
+Cxcr2_Neu.Th17,Tgfb1_aVb6 complex,2,7,0.5152,0.288,0.632
+Cxcr2_Neu.Th17,Tgfb3_Tgfbeta receptor1,2,8,0.7834,0.106,-0.742
+Cxcr2_Neu.Th17,Ccr2_Ccl8,2,9,0.7852,0.105,-0.154
+Cxcr2_Neu.Th17,Cxcr6_Cxcl16,2,10,0.547,0.262,-0.896
+Cxcr2_Neu.Th17,Il18 receptor_Il18,2,11,0.4529,0.344,-0.481
+Ly6c2_Mono.Th17,Il17 receptor AC_Il17a,3,1,0.6683,0.175,0.547
+Ly6c2_Mono.Th17,Egfr_Tgfb1,3,2,0.5675,0.246,0.312
+Ly6c2_Mono.Th17,Ccl24_Ccr2,3,3,0.6699,0.174,0.516
+Ly6c2_Mono.Th17,Ccl2_Ccr10,3,4,0.6683,0.175,0.411
+Ly6c2_Mono.Th17,Ccl2_Ccr2,3,5,1e-5,4.85,0.22
+Ly6c2_Mono.Th17,Ccr2_Ccl7,3,6,0.4477,0.349,0.39
+Ly6c2_Mono.Th17,Tgfb1_aVb6 complex,3,7,0.4688,0.329,0.589
+Ly6c2_Mono.Th17,Tgfb3_Tgfbeta receptor1,3,8,0.6592,0.181,-0.432
+Ly6c2_Mono.Th17,Ccr2_Ccl8,3,9,0.5445,0.264,-0.68
+Ly6c2_Mono.Th17,Cxcr6_Cxcl16,3,10,0.4989,0.302,-0.899
+Ly6c2_Mono.Th17,Il18 receptor_Il18,3,11,0.6902,0.161,-0.29
+TECs.Th17,Il17 receptor AC_Il17a,4,1,0.6823,0.166,0.42
+TECs.Th17,Egfr_Tgfb1,4,2,0.7925,0.101,0.491
+TECs.Th17,Ccl24_Ccr2,4,3,0.6412,0.193,0.343
+TECs.Th17,Ccl2_Ccr10,4,4,0.5768,0.239,-0.108
+TECs.Th17,Ccl2_Ccr2,4,5,0.4508,0.346,-0.33
+TECs.Th17,Ccr2_Ccl7,4,6,0.7943,0.1,-1.295
+TECs.Th17,Tgfb1_aVb6 complex,4,7,0.798,0.098,-1.347
+TECs.Th17,Tgfb3_Tgfbeta receptor1,4,8,0.5407,0.267,-0.27
+TECs.Th17,Ccr2_Ccl8,4,9,0.6516,0.186,-0.544
+TECs.Th17,Cxcr6_Cxcl16,4,10,0.7889,0.103,-0.886
+TECs.Th17,Il18 receptor_Il18,4,11,0.4731,0.325,-0.494
+TECs_injured.Th17,Il17 receptor AC_Il17a,5,1,0.6546,0.184,0.309
+TECs_injured.Th17,Egfr_Tgfb1,5,2,0.03547,1.45,0.78
+TECs_injured.Th17,Ccl24_Ccr2,5,3,0.5702,0.244,0.307
+TECs_injured.Th17,Ccl2_Ccr10,5,4,0.5559,0.255,-0.248
+TECs_injured.Th17,Ccl2_Ccr2,5,5,0.6592,0.181,-0.276
+TECs_injured.Th17,Ccr2_Ccl7,5,6,0.471,0.327,-1.315
+TECs_injured.Th17,Tgfb1_aVb6 complex,5,7,0.7852,0.105,-1.432
+TECs_injured.Th17,Tgfb3_Tgfbeta receptor1,5,8,0.4518,0.345,-0.817
+TECs_injured.Th17,Ccr2_Ccl8,5,9,0.4797,0.319,-0.81
+TECs_injured.Th17,Cxcr6_Cxcl16,5,10,0.7178,0.144,-0.687
+TECs_injured.Th17,Il18 receptor_Il18,5,11,0.5521,0.258,-0.241
+TECs_Profibrotic.Th17,Il17 receptor AC_Il17a,6,1,1e-5,4.9,0.82
+TECs_Profibrotic.Th17,Egfr_Tgfb1,6,2,1e-5,4.85,1.35
+TECs_Profibrotic.Th17,Ccl24_Ccr2,6,3,0.5741,0.241,-0.582
+TECs_Profibrotic.Th17,Ccl2_Ccr10,6,4,0.6368,0.196,-0.778
+TECs_Profibrotic.Th17,Ccl2_Ccr2,6,5,0.5129,0.29,-0.121
+TECs_Profibrotic.Th17,Ccr2_Ccl7,6,6,0.5,0.301,-1.128
+TECs_Profibrotic.Th17,Tgfb1_aVb6 complex,6,7,0.7294,0.137,-1.185
+TECs_Profibrotic.Th17,Tgfb3_Tgfbeta receptor1,6,8,0.7834,0.106,-0.761
+TECs_Profibrotic.Th17,Ccr2_Ccl8,6,9,0.6368,0.196,-0.276
+TECs_Profibrotic.Th17,Cxcr6_Cxcl16,6,10,0.811,0.091,-0.856
+TECs_Profibrotic.Th17,Il18 receptor_Il18,6,11,0.8318,0.08,-0.403
+Th17.Arg1_Mac,Il17 receptor AC_Il17a,7,1,0.5105,0.292,-0.769
+Th17.Arg1_Mac,Egfr_Tgfb1,7,2,0.8241,0.084,-0.602
+Th17.Arg1_Mac,Ccl24_Ccr2,7,3,0.4426,0.354,-0.641
+Th17.Arg1_Mac,Ccl2_Ccr10,7,4,0.7691,0.114,-0.33
+Th17.Arg1_Mac,Ccl2_Ccr2,7,5,0.5781,0.238,-0.121
+Th17.Arg1_Mac,Ccr2_Ccl7,7,6,1e-5,4.9,1.32
+Th17.Arg1_Mac,Tgfb1_aVb6 complex,7,7,0.7211,0.142,-0.54
+Th17.Arg1_Mac,Tgfb3_Tgfbeta receptor1,7,8,0.5728,0.242,1.687
+Th17.Arg1_Mac,Ccr2_Ccl8,7,9,1e-5,4.85,1.15
+Th17.Arg1_Mac,Cxcr6_Cxcl16,7,10,1e-5,4.95,0.88
+Th17.Arg1_Mac,Il18 receptor_Il18,7,11,0.003538,2.45,1.25
+Th17.Cxcr2_Neu,Il17 receptor AC_Il17a,8,1,0.507,0.295,-1.068
+Th17.Cxcr2_Neu,Egfr_Tgfb1,8,2,0.4385,0.358,-0.863
+Th17.Cxcr2_Neu,Ccl24_Ccr2,8,3,0.6561,0.183,-0.575
+Th17.Cxcr2_Neu,Ccl2_Ccr10,8,4,0.471,0.327,-0.381
+Th17.Cxcr2_Neu,Ccl2_Ccr2,8,5,0.5688,0.245,-0.295
+Th17.Cxcr2_Neu,Ccr2_Ccl7,8,6,1e-5,4.85,0.6
+Th17.Cxcr2_Neu,Tgfb1_aVb6 complex,8,7,0.6427,0.192,-0.581
+Th17.Cxcr2_Neu,Tgfb3_Tgfbeta receptor1,8,8,0.6166,0.21,1.692
+Th17.Cxcr2_Neu,Ccr2_Ccl8,8,9,1e-5,4.85,1.05
+Th17.Cxcr2_Neu,Cxcr6_Cxcl16,8,10,1e-5,4.9,0.9
+Th17.Cxcr2_Neu,Il18 receptor_Il18,8,11,0.005613,2.25,0.8
+Th17.Ly6c2_Mono,Il17 receptor AC_Il17a,9,1,0.8298,0.081,-0.638
+Th17.Ly6c2_Mono,Egfr_Tgfb1,9,2,0.8279,0.082,-0.887
+Th17.Ly6c2_Mono,Ccl24_Ccr2,9,3,0.6501,0.187,-0.614
+Th17.Ly6c2_Mono,Ccl2_Ccr10,9,4,0.4764,0.322,-0.216
+Th17.Ly6c2_Mono,Ccl2_Ccr2,9,5,0.5,0.301,-0.076
+Th17.Ly6c2_Mono,Ccr2_Ccl7,9,6,0.492,0.308,-0.086
+Th17.Ly6c2_Mono,Tgfb1_aVb6 complex,9,7,0.7194,0.143,-0.811
+Th17.Ly6c2_Mono,Tgfb3_Tgfbeta receptor1,9,8,0.5702,0.244,-0.651
+Th17.Ly6c2_Mono,Ccr2_Ccl8,9,9,0.5495,0.26,-0.136
+Th17.Ly6c2_Mono,Cxcr6_Cxcl16,9,10,1e-5,4.85,0.18
+Th17.Ly6c2_Mono,Il18 receptor_Il18,9,11,0.002808,2.55,1.88
+Th17.TECs,Il17 receptor AC_Il17a,10,1,0.5105,0.292,-1.007
+Th17.TECs,Egfr_Tgfb1,10,2,0.7379,0.132,-1.049
+Th17.TECs,Ccl24_Ccr2,10,3,0.4819,0.317,-0.48
+Th17.TECs,Ccl2_Ccr10,10,4,0.6668,0.176,-0.649
+Th17.TECs,Ccl2_Ccr2,10,5,0.4989,0.302,-1.401
+Th17.TECs,Ccr2_Ccl7,10,6,0.6839,0.165,-0.021
+Th17.TECs,Tgfb1_aVb6 complex,10,7,0.6998,0.155,-0.177
+Th17.TECs,Tgfb3_Tgfbeta receptor1,10,8,0.7014,0.154,-0.565
+Th17.TECs,Ccr2_Ccl8,10,9,0.8128,0.09,0.151
+Th17.TECs,Cxcr6_Cxcl16,10,10,1e-5,4.9,0.3
+Th17.TECs,Il18 receptor_Il18,10,11,0.8241,0.084,-0.493
+Th17.TECs_injured,Il17 receptor AC_Il17a,11,1,0.5346,0.272,-1.086
+Th17.TECs_injured,Egfr_Tgfb1,11,2,0.7228,0.141,-0.957
+Th17.TECs_injured,Ccl24_Ccr2,11,3,0.6295,0.201,-0.63
+Th17.TECs_injured,Ccl2_Ccr10,11,4,0.7396,0.131,-0.291
+Th17.TECs_injured,Ccl2_Ccr2,11,5,0.8166,0.088,-1.252
+Th17.TECs_injured,Ccr2_Ccl7,11,6,0.7961,0.099,0.209
+Th17.TECs_injured,Tgfb1_aVb6 complex,11,7,0.02817,1.55,0.18
+Th17.TECs_injured,Tgfb3_Tgfbeta receptor1,11,8,0.6067,0.217,-0.41
+Th17.TECs_injured,Ccr2_Ccl8,11,9,0.4592,0.338,-0.136
+Th17.TECs_injured,Cxcr6_Cxcl16,11,10,1e-5,4.95,0.72
+Th17.TECs_injured,Il18 receptor_Il18,11,11,0.5984,0.223,-0.168
+Th17.TECs_Profibrotic,Il17 receptor AC_Il17a,12,1,0.5957,0.225,-1.025
+Th17.TECs_Profibrotic,Egfr_Tgfb1,12,2,0.8185,0.087,-1.056
+Th17.TECs_Profibrotic,Ccl24_Ccr2,12,3,0.7161,0.145,-0.26
+Th17.TECs_Profibrotic,Ccl2_Ccr10,12,4,0.4808,0.318,-0.6
+Th17.TECs_Profibrotic,Ccl2_Ccr2,12,5,0.673,0.172,-1.257
+Th17.TECs_Profibrotic,Ccr2_Ccl7,12,6,0.7674,0.115,0.092
+Th17.TECs_Profibrotic,Tgfb1_aVb6 complex,12,7,1e-5,4.85,0.62
+Th17.TECs_Profibrotic,Tgfb3_Tgfbeta receptor1,12,8,0.002808,2.55,0.15
+Th17.TECs_Profibrotic,Ccr2_Ccl8,12,9,0.6668,0.176,-0.058
+Th17.TECs_Profibrotic,Cxcr6_Cxcl16,12,10,1e-5,4.95,0.84
+Th17.TECs_Profibrotic,Il18 receptor_Il18,12,11,0.4842,0.315,-0.311

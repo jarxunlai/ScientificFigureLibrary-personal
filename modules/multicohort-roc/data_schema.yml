@@ -1,0 +1,13 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/scores.csv
+    format: csv
+    rows: 324
+    columns:
+      - sample_id
+      - outcome
+      - score
+      - baseline_negative
+      - split
+      - region

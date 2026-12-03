@@ -1,0 +1,19 @@
+schema: open-figure-module-inputs.v1
+dataKind: synthetic_example
+files:
+  - path: data/rf_importance.csv
+    format: csv
+    rows: 9
+    columns:
+      - predictor
+      - inc_mse_pct
+      - p_value
+      - sig_label
+  - path: data/rf_predictions.csv
+    format: csv
+    rows: 170
+    columns:
+      - sample_id
+      - split
+      - observed
+      - predicted
