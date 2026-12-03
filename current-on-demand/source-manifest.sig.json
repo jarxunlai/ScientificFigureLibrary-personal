@@ -1,0 +1,7 @@
+{
+  "algorithm": "Ed25519",
+  "keyId": "3d20f50049b44e3d45ceef1c4f4a640656608c0ebbb9c35f9ab4857395785f69",
+  "manifestSha256": "64ed3f76fb9fde20c4c7c0492644c0daf6295868ab0ac52eed7598f5e1f5c536",
+  "schema": "figure-library.provider-source-signature.v1",
+  "signatureBase64": "OltK0ghPZo9jWfDbveEGIeKlnbd1b4Iw7pNR4axoDvPNRQRcprhwWZH+Ekw9mBJESagD5WESUf8XgGbEw1n5DA=="
+}

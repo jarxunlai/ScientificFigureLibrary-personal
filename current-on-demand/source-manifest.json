@@ -1,0 +1,20 @@
+{
+  "authorizedNextKeys": [],
+  "catalog": {
+    "bytes": 1183744,
+    "mediaType": "application/json",
+    "sha256": "bca607d4877315395863fff6815330f629022e8ad5dd8e15304253e052a6513a",
+    "url": "https://raw.githubusercontent.com/jarxunlai/ScientificFigureLibrary-personal/267447690d184d247d330f2ba1ad6ea272b45b4f/snapshots/7/module-catalog.json"
+  },
+  "generatedAt": "2026-12-03T16:09:53.000Z",
+  "previews": {
+    "bytes": 5391093,
+    "mediaType": "application/zip",
+    "sha256": "d0119c4f17997fb797c5450b2722894c8d2df15b61348960fef82bb701fa544c",
+    "url": "https://raw.githubusercontent.com/jarxunlai/ScientificFigureLibrary-personal/267447690d184d247d330f2ba1ad6ea272b45b4f/snapshots/7/module-thumbnails.zip"
+  },
+  "providerId": "io.github.jarxunlai.personal-figures",
+  "schema": "figure-library.provider-source-manifest.v1",
+  "sequence": 7,
+  "tombstones": []
+}
