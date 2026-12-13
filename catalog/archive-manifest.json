@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "bytes": 56290,
+      "bytes": 56265,
       "file": "archives/alluvial-plot.zip",
       "files": [
         "README.md",
@@ -14,11 +14,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "alluvial-plot",
-      "sha256": "88f99c9cf88a59dbfc95bb7f8ac5dd186512835baebe68f6faa7795a2c8f536e",
-      "sourceCommit": "c40c3c71a0038f2c92261d56a13797768190bd99"
+      "sha256": "c80c205b325b6d76a9d062c049a58af3cda8f61eeb180cc6a3a4a69d676b7336",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 62464,
+      "bytes": 62437,
       "file": "archives/bar-jitter-errorbar.zip",
       "files": [
         "README.md",
@@ -31,11 +31,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "bar-jitter-errorbar",
-      "sha256": "b9481499893aa789524ff60565c64f84367e100178cbb6c67ebb0a4087669903",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "30db2d8e132c20b20e54292ec1e052374c759b161d8222a5df96aeafe48392c5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 160198,
+      "bytes": 160167,
       "file": "archives/batch-boxplot-signif.zip",
       "files": [
         "README.md",
@@ -48,11 +48,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "batch-boxplot-signif",
-      "sha256": "3e6350fd89bbbe865bee31f68b075a198eb1c61ab8f40fc0215b734824518025",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a9fac0ee9ecc73799425c022169a8bbde2d22ff94b5c6dcffd56fcd62a40bc6b",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 222509,
+      "bytes": 222661,
       "file": "archives/batch-scatter-fit.zip",
       "files": [
         "README.md",
@@ -65,11 +65,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "batch-scatter-fit",
-      "sha256": "898c27c368221a834d9a434e4033a21f092531382c7db3fa52f00c674928d68e",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "2676395129cd964751e65d7d7c42075893955f7372366f5a7894763edd3db3aa",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 140825,
+      "bytes": 140795,
       "file": "archives/batch-scatter-line.zip",
       "files": [
         "README.md",
@@ -82,11 +82,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "batch-scatter-line",
-      "sha256": "dccc0e0341c1b2e135e1bed1ed86bffe5a3c12b6bda81467c6b33f536f7597a7",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "bf625fc07304983e348758496d19f15905936c046e324dcb54435d6a79fae9a2",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 129786,
+      "bytes": 129871,
       "file": "archives/batch-volcano.zip",
       "files": [
         "README.md",
@@ -99,11 +99,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "batch-volcano",
-      "sha256": "d74cdea2ea5dc8f29c01ef75e8e691fe3ddd552f5ed6cec3fcdee2d08da336b3",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "2a1964565beb861665b4ad388142ff873b8c8858d778ffd765e5f0d373f2ee7e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 54996,
+      "bytes": 54944,
       "file": "archives/bidirectional-bar.zip",
       "files": [
         "README.md",
@@ -116,11 +116,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "bidirectional-bar",
-      "sha256": "fad099c6e3690caf2ea29678268e157e8ec025db584cd464daa37fb0aef04ad6",
-      "sourceCommit": "ca8db9ab2bc29e467d1e67601b3242533cfcedca"
+      "sha256": "5f9d59e94fd7e4d55576d0533f24378014a8a3f3d513dcbc90026045a32aa585",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1127220,
+      "bytes": 1127052,
       "file": "archives/binned-density-correlation-matrix.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -138,11 +138,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "binned-density-correlation-matrix",
-      "sha256": "89cea8e4e69d3a8fff260e8efbe6d0d15c4553fd8786717a440052741d4672a0",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ca3c4aac7adbcc62f3ab0b3d1aebb86af6034adb172e62c784f2ec136b129c8d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 60464,
+      "bytes": 60435,
       "file": "archives/boxplot-heatmap-annot.zip",
       "files": [
         "README.md",
@@ -155,11 +155,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "boxplot-heatmap-annot",
-      "sha256": "9dbc6c4db8e5b54cbf29697c438f2ffd470281101cfb1c440a49937891f377ef",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "c62970c452a5ac7abde2c86bcabb02ea45fc1c6a4d177fb484696d72d58ae269",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 160436,
+      "bytes": 160297,
       "file": "archives/boxplot-jitter.zip",
       "files": [
         "README.md",
@@ -172,11 +172,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "boxplot-jitter",
-      "sha256": "ca7eb0bc6da5406d6ceb1fc0ae7219e9cd3f2be79cf1005b7876b435a47f32a7",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7e21d4cb3e3b062cba93fba41a2ca722a6ad67209f434059f5e9c91b82ab95d3",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 104371,
+      "bytes": 132779,
       "file": "archives/boxplot-paired-lines.zip",
       "files": [
         "README.md",
@@ -189,11 +189,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "boxplot-paired-lines",
-      "sha256": "7e29dd1de1e117651b5c1a8e34c9351d5e67936a677d6da920e3d03a819689af",
-      "sourceCommit": "260ffb3bcf61701f6895f2737a7f6966f3874a9f"
+      "sha256": "6d09b5d7fbf11992c8464f8469b060019f0dba7a029dc8b43b9971ecabad3bca",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 149220,
+      "bytes": 149251,
       "file": "archives/bubble-corr-heatmap.zip",
       "files": [
         "README.md",
@@ -208,11 +208,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "bubble-corr-heatmap",
-      "sha256": "eb3d6b12c460f1ca44ea1087c7f0ced8cc78b416c1afb82950de008452edb734",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "46d8a944475417c91e04659872b9703340243af163cfe5b6a0281e514ad1b4fb",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 295047,
+      "bytes": 295106,
       "file": "archives/bubble-matrix-grouped-counts.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -231,11 +231,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "bubble-matrix-grouped-counts",
-      "sha256": "6b6cd8465ce55a53b3d612b0146c3a9ea3acdf29c67c17f3c7eca1ae4282f743",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "95c9fe80ecb09a94b50c62da2a97b6003058266b9bfe3841039350dc590c981f",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 994082,
+      "bytes": 994126,
       "file": "archives/bubble-regression-enrichment-scatter.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -259,11 +259,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "bubble-regression-enrichment-scatter",
-      "sha256": "06ca5353f63eeab6b3b3483a8313c0fde36a63fe1b5f1919375c44bbfe525be6",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "5e2af1ff63e4a993295077c9d53e53a3792c0a7c1869fc7f38a8f954c43d8959",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 424716,
+      "bytes": 424797,
       "file": "archives/bubble-volcano.zip",
       "files": [
         "README.md",
@@ -279,11 +279,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "bubble-volcano",
-      "sha256": "638c4901bd2e7cb2082538befe1e08ddbf59a5d2d9732ae87943eb34e9602117",
-      "sourceCommit": "1f7a3d857126f57a286a6d697bd474971b80f981"
+      "sha256": "8b396f2414e3ec8f33f79ef21419dea7a4fb1904a792cc9ce3f98d0901e92fb8",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 232020,
+      "bytes": 232151,
       "file": "archives/cancercell-pathway-nes-heatmap.zip",
       "files": [
         "README.md",
@@ -298,11 +298,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "cancercell-pathway-nes-heatmap",
-      "sha256": "23eba636dd73d4d6e027b743616a9027ea9e2b0fddecb38894ddde8e611fc60e",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "54c33147eb9ce89eaddf92f346908582203e60be9bbb776445a049c2be6fd732",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 521996,
+      "bytes": 522085,
       "file": "archives/categorical-circular-heatmap.zip",
       "files": [
         "README.md",
@@ -317,11 +317,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "categorical-circular-heatmap",
-      "sha256": "f5800520f22b5a347412e40d756921d441081b52d204a7dd91d0b832ab68a7bf",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "e603bdcf6757fd2b874b8a470be66e615adc8c589f0e00966448c75e0d556330",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 249730,
+      "bytes": 249772,
       "file": "archives/categorical-scatter-marginal-histogram.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -340,11 +340,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "categorical-scatter-marginal-histogram",
-      "sha256": "a562d21e08cf44a1e7235b30804bf20d3237be6e36d0f5d475944f205b41a630",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "1d5f7f8a146c1169c4c36a5f4068b21527949a6b05a53cb544ef08760e49e5a4",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 424882,
+      "bytes": 425342,
       "file": "archives/cell-fig2h-volcano-go-combo.zip",
       "files": [
         "README.md",
@@ -360,11 +360,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "cell-fig2h-volcano-go-combo",
-      "sha256": "438b5b4e8d92ac964f30ad0a5455c733840dcc03cad31402d1b4824a602d083d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a3036e38e0eb89902e89044c5e1587754dad93f17ae6615f2caf7b1d2b25b4c8",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 2701533,
+      "bytes": 2701573,
       "file": "archives/chord-region-outer-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -384,11 +384,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "chord-region-outer-bars",
-      "sha256": "284156dbdc80a3a2a9d6e3cf9c98b234ff8d555d313d169cde8c0e4c56755b34",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "1f9d95483e1a0b390bf51ef8a10bda53dc5da797e76e082c66c0f4219e390d6c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 421960,
+      "bytes": 421976,
       "file": "archives/circular-expression-heatmap-upset.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -406,11 +406,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-expression-heatmap-upset",
-      "sha256": "7b34f2f244fa87d35dd0f91fbcf0ebd692f14882843a4a3594a5711be4ea5133",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "bcabdfe321fa024b98ea4ba353eb52c203d8af29b875c16a4d04e00037b87a0e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 460011,
+      "bytes": 460355,
       "file": "archives/circular-expression-heatmap-venn.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -427,33 +427,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-expression-heatmap-venn",
-      "sha256": "913a361e5c30d2b4799aa5f31758b8bd1071c58c7cf0d19e322178a9fa77ac79",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a813c45d4d600f20629af60dba544b06706d97b9bee9805f844321ead33274cb",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1473575,
-      "file": "archives/circular-gene-heatmap-venn.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/export.R",
-        "code/organized.R",
-        "data/gene_expression.csv",
-        "data_schema.yml",
-        "description.md",
-        "figures/04_morphogenic_source_rdbu.png",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "circular-gene-heatmap-venn",
-      "sha256": "35bb92d2f74269587b2a2f7870b732db0361ca5ebb841baf389ba750c2c3d8bc",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 808469,
+      "bytes": 808504,
       "file": "archives/circular-grouped-gradient-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -472,11 +450,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-grouped-gradient-bars",
-      "sha256": "94ab777c06f1f1d7e8a675ed5d83b3d5b5041afa0a056509d16953c2be3f5384",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7b86f38aec429d8ba34cdd5e16551ab527f67dcab7faf85039cd81b94df01fa3",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 162199,
+      "bytes": 162328,
       "file": "archives/circular-grouped-line.zip",
       "files": [
         "README.md",
@@ -489,11 +467,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-grouped-line",
-      "sha256": "ed29b70085016c66a92f7012d1c21baa46198ed532da9fedea1c4dc022f32cd2",
-      "sourceCommit": "c16a67a9314ae856d777ed7c955c46024b9db89e"
+      "sha256": "495296f80a1ddcc4f06c7be9646afb87b77ed3c4c2e9f8f17d890f8473d5a068",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 652283,
+      "bytes": 652361,
       "file": "archives/circular-heatmap.zip",
       "files": [
         "README.md",
@@ -508,11 +486,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-heatmap",
-      "sha256": "ec84e1a1bd75939c94fa12d5e3d5d597176849cc8d50acdb07664302b0dd0cea",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "1f218208f90e9541b94e7c3b59d9001956af4c58039ed870a1a9cb0101dcd33e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 848604,
+      "bytes": 848690,
       "file": "archives/circular-interaction-network.zip",
       "files": [
         "README.md",
@@ -527,11 +505,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-interaction-network",
-      "sha256": "87c847b6575deac496ba4c8837ae58afb7252fe1845ecc456bf4b1f50174a852",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "415ab4dbaaf478480b4ad971cffa398b91aa3e2223204e12891dea83d7427b95",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 596955,
+      "bytes": 596996,
       "file": "archives/circular-lollipop-shared-links.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -548,11 +526,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-lollipop-shared-links",
-      "sha256": "11395d39a7d49c611cfc5b668b7935181a72f56f5a1fba35a0946f97c9c77ec4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "72165602c86560327a3c3c8a9b5799971510bf612211f151a795d459cc5dd94d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1254466,
+      "bytes": 1254498,
       "file": "archives/circular-phenotype-bar-line.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -571,11 +549,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-phenotype-bar-line",
-      "sha256": "f1e66420065076636548fa4a6b12e22e72a55f2cb62078008daf0016f9bdbdba",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "eac76633940d46aec8088163525adcf6f28204203c1ff883b2720197c76e877a",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1704372,
+      "bytes": 1704415,
       "file": "archives/circular-ranking-continent-pie.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -595,11 +573,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-ranking-continent-pie",
-      "sha256": "c864ee709d0917711b7d5133eadb0932cf7e1a86753886a2eb7bd07c5c739edc",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "025972f05335838e0ab044660a33ea6f0370e0186ea467a7e3c192a5e1a76543",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 488186,
+      "bytes": 488269,
       "file": "archives/circular-scatter-heatmap.zip",
       "files": [
         "README.md",
@@ -614,11 +592,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "circular-scatter-heatmap",
-      "sha256": "8ccedd8cf8b43881cdf020137721d867291f12034302ca444ef1496a734088cf",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7b0600c490cff9864736c8f65d53991756bf0c6383056c6e4119ada96f70c2ba",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 176276,
+      "bytes": 176287,
       "file": "archives/class-log2fc-bubbles.zip",
       "files": [
         "README.md",
@@ -633,11 +611,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "class-log2fc-bubbles",
-      "sha256": "87bb49691a2476c93b655bf23e608e514caa36e1e06b5b7e7edcccadf78d376f",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "230624dadf37124fce93bd99f206866604b5063d37215121db25150e4c5f6966",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 419531,
+      "bytes": 419625,
       "file": "archives/clinical-oncoprint.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -657,11 +635,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "clinical-oncoprint",
-      "sha256": "dc5c39e0c60baffb8132b10264af12ff1e5915e88ccc2767f5ae684f277e125a",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "aa498a091108b2cefb492ea5acd2ad5a0e7afaf6fca42a3c4b40e2921e771bea",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 192611,
+      "bytes": 192594,
       "file": "archives/cluster-dendrogram.zip",
       "files": [
         "README.md",
@@ -674,11 +652,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "cluster-dendrogram",
-      "sha256": "fa8528c0cc7e73f62afc8812cb570558270095c6667b88cdd59190197e88ce96",
-      "sourceCommit": "21935487292c29d2ed9f1e857a1f29c33ae31d9e"
+      "sha256": "699f94e07197b48e4c43ef03f5c2f50eea18654c4fe37e19966df1e8a7f2c209",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 88542,
+      "bytes": 88515,
       "file": "archives/clustered-heatmap-annot.zip",
       "files": [
         "README.md",
@@ -691,11 +669,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "clustered-heatmap-annot",
-      "sha256": "9dc9fcdf7ab9bd8baa3225a850098a2d228d619c90f99d382f4ea31e53382163",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "8a5b0c1c217e7e8cabd2d1186c9b039b6808c66591bcc945de311b0fef8db832",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 292895,
+      "bytes": 293480,
       "file": "archives/clustergvis-deg-go-kegg-combo.zip",
       "files": [
         "README.md",
@@ -712,11 +690,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "clustergvis-deg-go-kegg-combo",
-      "sha256": "971fd3991dcd599e5460e948a51a40b18c52fb8d979b0abe731b44c097f38ab0",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "276b15851b4313763b7cc772b47b3f5db4c2eb3cc7c984677bcee285b767ef65",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 886577,
+      "bytes": 886612,
       "file": "archives/cohort-circular-multitrack.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -735,11 +713,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "cohort-circular-multitrack",
-      "sha256": "765ff6c74be16063e23446037600cbe7237082bb346bc772d1061d07e5e8bd56",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "90895d6146eada74b2bd53c78a709b403a051ac8a31bfc622c6340cdfd4cf6f5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 178892,
+      "bytes": 178930,
       "file": "archives/colocalization-matrix.zip",
       "files": [
         "README.md",
@@ -754,11 +732,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "colocalization-matrix",
-      "sha256": "bef6f3800a861dec3c533c7cc236e0e1041b00da4d1d315b2b3516c36bb91d87",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "5c7103f2f7590f3849236ed4bfe3f1691780e771c61f40fb7dc0678cd58e6aca",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1761319,
+      "bytes": 1761375,
       "file": "archives/communication-chord.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -777,11 +755,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "communication-chord",
-      "sha256": "bd271a23237c3e39fa780f53484ed2e456a7d1875d7420caf624459318f9099a",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "4199c0c9d9e609a6b65da020fe0b68b25290e9408d0874d50a0d355a707dd516",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 481368,
+      "bytes": 481423,
       "file": "archives/communication-shell.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -800,11 +778,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "communication-shell",
-      "sha256": "b321c2e7e81f399406578e7b1d3e62ff9921248bd2524b1dc3117597b106d874",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "af72b88629b232cb044394f466e48c2e5d02f27886e827d05cb284b6cd8bbf3c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 92016,
+      "bytes": 92151,
       "file": "archives/complex-bubble.zip",
       "files": [
         "README.md",
@@ -817,11 +795,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "complex-bubble",
-      "sha256": "6657de9f76372664d5ded373a6d473f02bff7f061ddde3227505f0c03cb9351f",
-      "sourceCommit": "5b3501b96a6c14099e734180f4ecdafc8ece0438"
+      "sha256": "cffab18976c3d6c863e433aed39f07cbfba2082381d714ce143afe7853cfe6dc",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 257260,
+      "bytes": 257494,
       "file": "archives/complex-heatmap.zip",
       "files": [
         "README.md",
@@ -835,11 +813,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "complex-heatmap",
-      "sha256": "20b7400d237bc5d901476e46abfb2f10ce7b21640601ea93a0463b088b84d8c6",
-      "sourceCommit": "9ec656250fc971abe4662c8d999fcc44afb9a98e"
+      "sha256": "dd69ba0a08c274bd97a1c9f2de46d89eea9e557ce2a994f4987c4a706ee7b66b",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 429421,
+      "bytes": 429493,
       "file": "archives/complex-network.zip",
       "files": [
         "README.md",
@@ -854,11 +832,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "complex-network",
-      "sha256": "43eebfed67f50ddbfd40096fdcc043805b7e8626ba552b9eea30400c68095e13",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "be7bd254370de150872eab086992c444ee470b9aa128594554490e6d6f6b52b4",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 79035,
+      "bytes": 79182,
       "file": "archives/complex-percent-bar.zip",
       "files": [
         "README.md",
@@ -871,11 +849,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "complex-percent-bar",
-      "sha256": "7838ca6dc219b0a7f431f481b39bebe0d84ccebb772ead5917ed72638487d878",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "e8944eeca63a8284ac22dfc2b2893e45e888c517ed14de468acc2a76988205d2",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 314487,
+      "bytes": 314505,
       "file": "archives/complex-violin.zip",
       "files": [
         "README.md",
@@ -891,11 +869,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "complex-violin",
-      "sha256": "a362829c1e24ebe7071822cfa8a7a18410511e78bcb552258a2ecbca9c75cb66",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7ba06d765e1c34887af4f9841450c17a01928e7b963f07642a954a23b0c531bc",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 5071226,
+      "bytes": 5071286,
       "file": "archives/cooccurrence-network-zipi.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -918,91 +896,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "cooccurrence-network-zipi",
-      "sha256": "068896674471c0d5b7dec9e6aff24acb5dbc6ffd049fc75d1cac4f785f90c537",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "38fe51708e59e583debf3ecf3d920f9156c06e5c2183fa303ae469e4d66f933f",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 4998935,
-      "file": "archives/correlation-figure-case-collection.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/case-corr01.R",
-        "code/case-corr02.R",
-        "code/case-corr03.R",
-        "code/case-corr05.R",
-        "code/case-corr06.R",
-        "code/case-corr07.R",
-        "code/export.R",
-        "code/organized.R",
-        "data/case-corr01/rice_traits.csv",
-        "data/case-corr02/cell_factor_correlation.csv",
-        "data/case-corr02/cell_groups.csv",
-        "data/case-corr02/environment_groups.csv",
-        "data/case-corr02/environment_variables.csv",
-        "data/case-corr02/mantel_communities.csv",
-        "data/case-corr02/mantel_environment.csv",
-        "data/case-corr02/mantel_geography.csv",
-        "data/case-corr03/bile_acid_abundance.csv",
-        "data/case-corr05/abundance.csv",
-        "data/case-corr05/groups.csv",
-        "data/case-corr06/genomes.csv",
-        "data/case-corr07/leaf_traits.csv",
-        "data/coordination_triplets.csv",
-        "data/energy_lifetime.csv",
-        "data/paired_ocean.csv",
-        "data_schema.yml",
-        "description.md",
-        "figures/08_case02_complete.png",
-        "figures/08_case02_energy_lifetime.png",
-        "figures/08_case03_complete.png",
-        "figures/08_case03_ocean_panel1.png",
-        "figures/08_case03_ocean_panel2.png",
-        "figures/08_case03_ocean_panel3.png",
-        "figures/08_case03_ocean_panel4.png",
-        "figures/08_case03_paired_ocean.png",
-        "figures/08_case04_complete.png",
-        "figures/08_case04_paired_coordination.png",
-        "figures/08_case05_complete.png",
-        "figures/08_case06_complete.png",
-        "figures/08_case07_complete.png",
-        "figures/08_case08_complete.png",
-        "figures/08_case09_complete.png",
-        "figures/08_case10_complete.png",
-        "figures/08_case11_complete.png",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "correlation-figure-case-collection",
-      "sha256": "be359260d51a155b0574edc31dc9adf3d7b25a055cdbd42d4252145c631bddfa",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 440619,
-      "file": "archives/correlation-marginal-group-summary.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/export.R",
-        "code/organized.R",
-        "data/bile_acid_observations.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "correlation-marginal-group-summary",
-      "sha256": "fc0082979e725ce96292f3e8817f79d0cc7b4f1057eaced1ee468b64c69bdb5b",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 496106,
+      "bytes": 496257,
       "file": "archives/correlation-matrix-marginal-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1019,11 +917,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "correlation-matrix-marginal-bars",
-      "sha256": "030be1e4a75096352cbdb3e1e21693bb8b77fb39fca7973fcf70ce9557624257",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "f4ee5ee6ef9f19be92a798b6eb36556d4127ef67304d4c7833c6c59ed2b8c547",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 629502,
+      "bytes": 629547,
       "file": "archives/correlation-significance-dotplot.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1042,11 +940,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "correlation-significance-dotplot",
-      "sha256": "ce54b7953cd7f5b782480932c379eb185b3c5955c2b3abfea35e6bb7cb137898",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9c1cd9b2cc714a770775735e6b84e4f473c4725cf76369d0725983c74480322d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 271068,
+      "bytes": 271126,
       "file": "archives/correlation-volcano-enrichment.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1065,11 +963,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "correlation-volcano-enrichment",
-      "sha256": "533a2f552c900f4e971f472594bdc9f56d169c6652d7d11d00f6d2363a984eaa",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "24c24bdce9d42258d7fb8f790960a8525fab70e577568d0db9ea937f51e5c092",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 112520,
+      "bytes": 112588,
       "file": "archives/cox-calibration.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1086,11 +984,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "cox-calibration",
-      "sha256": "3abd4352045b463c26cbfa28227e868a67cada434a0a0f72c68f3f5e62fd53c2",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "b9128dc2d3a1c1afeec93576211b046bee985609624e523861dfc14bd81fe7f5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 308853,
+      "bytes": 308877,
       "file": "archives/custom-sankey.zip",
       "files": [
         "README.md",
@@ -1105,11 +1003,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "custom-sankey",
-      "sha256": "7fc234593f46d1c344407df47eebb9307c172b702d63d0f4d16531d99dc5a396",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "c2215c15e3b98315198bfb4f876efc2bf4115a2c451ada20efec15aeade4732c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 362913,
+      "bytes": 363055,
       "file": "archives/deg-heatmap-go-panel.zip",
       "files": [
         "README.md",
@@ -1127,11 +1025,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "deg-heatmap-go-panel",
-      "sha256": "8302897ac001e2831d42d6c78bdb290cb8f8a8a04715cb7fbd1cd7fc637477cd",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "3f140e961bba25bfcfd82555e915eb566eaed904640ee71afc2a5a4b2097167d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 867254,
+      "bytes": 867295,
       "file": "archives/density-contour-conservation-scatter.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1154,11 +1052,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "density-contour-conservation-scatter",
-      "sha256": "1255e380bb13a2be134920f573ccda3b8aea949ee2963ee9dfe0862d97d962f9",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "f3309586b9601902d9270c17d94abfeebade5bfa2129646315bed58114e47dca",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1310794,
+      "bytes": 1310819,
       "file": "archives/dual-cohort-bubble-triangle.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1178,33 +1076,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "dual-cohort-bubble-triangle",
-      "sha256": "a897e421b991b0fc3d5e1a83c48283cebd2a6c2bc0d09ae450a4ade22ae1f5aa",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "13604671559b69878901d24b46ac6c46d08bd5cc3eee19478df105f563a09656",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 228919,
-      "file": "archives/dual-cohort-clustered-triangle.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/export.R",
-        "code/organized.R",
-        "data/GSE165897.csv",
-        "data/In_house.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "dual-cohort-clustered-triangle",
-      "sha256": "f3b4011a538cd34ea88e27ffd34640c4ab47f6fcace2659eaf5d45645a8fe337",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 162936,
+      "bytes": 163150,
       "file": "archives/dual-cohort-triangle-clustermap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1222,11 +1098,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "dual-cohort-triangle-clustermap",
-      "sha256": "8770f5463387e7e26c10fd1cfe894533ed98b69cd6d996537ddb6d4a57d1b01e",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "b83e69855f6756fdbcf4c7184e3c0c3412d7145a190ebfc87400b8d9c77cb753",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 718422,
+      "bytes": 718443,
       "file": "archives/dual-comparison-significance-scatter.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1244,11 +1120,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "dual-comparison-significance-scatter",
-      "sha256": "681e68662ccc289bda9b61ea5e77476a4d15f802df5dde92e0e361baae24085e",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9340e5e040010d28eb04b54865bd25a17cffa19f9e70c1bd1dd6745f90a13cdc",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 105459,
+      "bytes": 105545,
       "file": "archives/dumbbell-plot.zip",
       "files": [
         "README.md",
@@ -1263,11 +1139,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "dumbbell-plot",
-      "sha256": "af95854d0141583c15f45f2c880f03b116ea98a015f31a63df54e351a0f722ed",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "c230428595f5f539a846c4dc48178430a73d20ba7ac87424f3e690458a4ec8a0",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 639129,
+      "bytes": 639155,
       "file": "archives/enhancer-activation-repression-heatmap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1289,11 +1165,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "enhancer-activation-repression-heatmap",
-      "sha256": "aad53b94c4b2d7d7dabf36700f7e968a4f28339334c86ebe273b9a062b3f0115",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "5a85460f32aaa13a61faf0a9a7de9c7e62a3983f844ea90734befe1244342baa",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 149100,
+      "bytes": 149351,
       "file": "archives/enrichment-circle.zip",
       "files": [
         "README.md",
@@ -1307,11 +1183,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "enrichment-circle",
-      "sha256": "5484e55a89fd67fe96e04dfd7932fdfda3fa41b7464e16de7a2becb596c0573b",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "84028ea08245d84545145f22cf58e9c07d678e3850cb1c95446265f179f3a918",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 807828,
+      "bytes": 807895,
       "file": "archives/enrichment-rose.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1328,11 +1204,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "enrichment-rose",
-      "sha256": "d3a657e998465d3e312018534533d9799b6c534d5b94156c4d185d49dc7771b2",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "634fef037c43e94ce0d9586080ddb649d47ce758024d3dd65a6333c90f207b30",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 90654,
+      "bytes": 90680,
       "file": "archives/expression-radar.zip",
       "files": [
         "README.md",
@@ -1347,11 +1223,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "expression-radar",
-      "sha256": "d0cf4772eaa17d4923524e487a258c353c8574a1f135163e25a7c327660fc494",
-      "sourceCommit": "53b1423e0ad01bf0b39c6ce517139756f92fabcb"
+      "sha256": "b0e0d4afd9b562200c8871ca2f4703d2d8fafcca655d85dce89c5f00b464cd94",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 41411,
+      "bytes": 41499,
       "file": "archives/facet-bidirectional-bar.zip",
       "files": [
         "README.md",
@@ -1364,11 +1240,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "facet-bidirectional-bar",
-      "sha256": "3a4de8c7820604455dc529a42e189de4eab695c88c2f6d167d0ef66e50c96cef",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "37991bf9bbc56190de96335881b745114071f381d31f16b36aadb94941e9d998",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 92052,
+      "bytes": 92290,
       "file": "archives/facet-forest.zip",
       "files": [
         "README.md",
@@ -1383,11 +1259,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "facet-forest",
-      "sha256": "7db2c4630a483a3709c9383feacdb87563277aca1a403e39b84789141a6b2459",
-      "sourceCommit": "1997f43284aea274f90f51daf08a8ed4830c2219"
+      "sha256": "787e6fca1ce1e3d7b2343ab4fcf24ef7082f07b6640f3e8262d019952d7ecf6e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 538395,
+      "bytes": 538437,
       "file": "archives/faceted-scatterpie.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1408,11 +1284,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "faceted-scatterpie",
-      "sha256": "1389cfa7472c391cd309b4ebbbc185afd7d6ae347094fa92f382c7d312bc40a5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "4300095ee277c3d1e28ece3a5df62fa75072f156f64b9e8e342db63806aabf0b",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 536723,
+      "bytes": 536758,
       "file": "archives/fold-change-concordance-scatter.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1429,11 +1305,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "fold-change-concordance-scatter",
-      "sha256": "712f591d827e571987f061244198b2773323725c03144720ebf96894bfd05ec4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "224a6beae35580e39495abab4ad11dac8a0e42fc049d42c1d0625daefa390a6d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 913916,
+      "bytes": 913951,
       "file": "archives/fold-change-quadrant-scatter.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1451,11 +1327,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "fold-change-quadrant-scatter",
-      "sha256": "20bcf44c5bd3c56fe30021f26b230a2e4352baea569d80e1894c93644dbbcdf2",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "809dd5142b8cd21db067c9cb307a92837dc27de1e017d554fc1090323d50a349",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 142346,
+      "bytes": 142379,
       "file": "archives/fold-change-significance-heatmap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1472,11 +1348,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "fold-change-significance-heatmap",
-      "sha256": "a6b2aff1912e7566d406bb6449ee26e4cfbb0ae31940d15d581e1548edbd6300",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "67a7be538d3bf9d29fc10f37c38f30ee0648d3a99b59ae1a264ff79ea99ef544",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 197699,
+      "bytes": 197792,
       "file": "archives/forest-effect-dotplot.zip",
       "files": [
         "README.md",
@@ -1491,11 +1367,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "forest-effect-dotplot",
-      "sha256": "54160574e09c0088201dbf5f16e25622f386d9c35c9d8549c18c16a91783786a",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ec15301d3e56e5d24f289fa4e2447bbfd71095e8289637ed08333ab969c95a07",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 163445,
+      "bytes": 163543,
       "file": "archives/fusion-heatmap-bar.zip",
       "files": [
         "README.md",
@@ -1510,11 +1386,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "fusion-heatmap-bar",
-      "sha256": "e2b0d338a4b45f28bce832357638d1f53c52011f599e7b51056c6ade2a8d95b3",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "71e398a3639f25b20198f421e17a990add45858b300695a34f5ccc277be8efb9",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 145350,
+      "bytes": 145461,
       "file": "archives/gantt-survival-bars.zip",
       "files": [
         "README.md",
@@ -1529,11 +1405,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "gantt-survival-bars",
-      "sha256": "b13376733f0171a814ad6a34b961db8c3ca464f9ada5b6f052e7f03f36a194b8",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "d3d5c6a7e58aa59c10f92d4eb1b4be2bee1b6c90d6860fe84c00bbec39023956",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 436697,
+      "bytes": 436759,
       "file": "archives/genomic-coverage-tracks.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1555,11 +1431,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "genomic-coverage-tracks",
-      "sha256": "bb4171eb099dd383169232ef170db3d8e2082d15f1eda2e344972322a7f5ae52",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "df096d7ac0a74f89137d636ca119d8fa27acf5eddbeeab909b2fde4e97643ec3",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 170117,
+      "bytes": 170191,
       "file": "archives/ggsankeyfier-layout-color-combo.zip",
       "files": [
         "README.md",
@@ -1578,11 +1454,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggsankeyfier-layout-color-combo",
-      "sha256": "da1bdfd8824d6a91fd23a904c07d01ed053e8cdb0b6be68109a7efbc56cb0301",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a53a1afa7652e145d210985927d0fef60cc39cca43351d91aedc58f77cf5f2ff",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 256784,
+      "bytes": 256904,
       "file": "archives/ggtree-ch10-abundance-boxplot.zip",
       "files": [
         "README.md",
@@ -1595,11 +1471,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggtree-ch10-abundance-boxplot",
-      "sha256": "47114fae115602038665087f0461629c243b438216bcc1eedac6640dac54bdf2",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "8e19fbc45fa89bfc3c0dfaf74ac61070e165372b930e6da5d66b754e710e7018",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 318600,
+      "bytes": 318694,
       "file": "archives/ggtree-ch10-cauris-resistance.zip",
       "files": [
         "README.md",
@@ -1612,11 +1488,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggtree-ch10-cauris-resistance",
-      "sha256": "6585a05fcb3233ff47f94022b6f7bf049d04d266c9493427e079472495e1d076",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "634b94e74aae0bd3ae21654f975dcdf0c0c08a58e0f651be6bb4782d09ee3703",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 195122,
+      "bytes": 195245,
       "file": "archives/ggtree-ch13-bootstrap-points.zip",
       "files": [
         "README.md",
@@ -1630,11 +1506,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggtree-ch13-bootstrap-points",
-      "sha256": "8a9af67862cf59a0e282d39ec623a89895fabdbaa86da325eedb30e65e1d8adf",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a50e329ae59b0a821aa6a1709afccedeee02453d7396be71c39e2f4b0a0dc07f",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 383700,
+      "bytes": 383811,
       "file": "archives/ggtree-ch13-ctldcp-circular.zip",
       "files": [
         "README.md",
@@ -1648,11 +1524,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggtree-ch13-ctldcp-circular",
-      "sha256": "426910e0cb05eec9fc393f8e7dfec63b5346ad14ba9a64b44a51f554de0e3ee4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9f6b452caf62754f1615a113582ccf4ae9807327383f1fc1036417e94c7c5548",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 114812,
+      "bytes": 114913,
       "file": "archives/ggtree-ch13-genome-locus.zip",
       "files": [
         "README.md",
@@ -1667,11 +1543,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggtree-ch13-genome-locus",
-      "sha256": "46ea6b384fd45fce7f2c18d6912d9c03323d24bc8ebe7bfc785b26746742d6d9",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9b7167473dc6b127ef2c468e2d9ac12ab8980ecd6e974c700985aefabf3acab1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 940630,
+      "bytes": 940742,
       "file": "archives/ggtree-ch13-hpv58-distance.zip",
       "files": [
         "README.md",
@@ -1686,11 +1562,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ggtree-ch13-hpv58-distance",
-      "sha256": "2ff39eae708e9f648e6a54334bec062a79c1b6d3ada5fdee3389772469c5a7aa",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "dc9b6473ae766771b2e1c699429c2bc3e3cccb67c85c989baffc195e14b42e8e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 227871,
+      "bytes": 227870,
       "file": "archives/go-bubble-advanced.zip",
       "files": [
         "README.md",
@@ -1703,11 +1579,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "go-bubble-advanced",
-      "sha256": "dc8ef7e7453f3dd135503085d26d7dfcc187f5aa9d7aaab6b04551a38b330668",
-      "sourceCommit": "d06ef2146736fcb5cc200f6e37614c4d5a8ed4c9"
+      "sha256": "0c939e309a73947d3cc53d4697f7c796bf3b98ae974b8ddd12f45f5866491e42",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 304548,
+      "bytes": 304857,
       "file": "archives/go-enrichment-comet-combined.zip",
       "files": [
         "README.md",
@@ -1722,30 +1598,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "go-enrichment-comet-combined",
-      "sha256": "2cfb1d09332376d2724a2ed6913f3100dc4dcca9cd4a7b603fab3fe1b1972dc6",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "b6ae2983a0e4224e05d72a79524111c220a0e0d0fab7f1027159257d48c5422a",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 279830,
-      "file": "archives/go-enrichment-comet-facet.zip",
-      "files": [
-        "README.md",
-        "code/example.R",
-        "code/organized.R",
-        "data/enrichment_comet.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "go-enrichment-comet-facet",
-      "sha256": "aad3f2358a1be34114e9ad2ed3e50b78a42b14f72790dd4700a3ebcf62f8da49",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 72960,
+      "bytes": 72916,
       "file": "archives/gradient-bar.zip",
       "files": [
         "README.md",
@@ -1758,11 +1615,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "gradient-bar",
-      "sha256": "fba707c222f42cdd39472f820e3812f255840065ce0f31556624bffbb5b56752",
-      "sourceCommit": "d8aa405def82bc740e0811e184b52d8fa06fd3c2"
+      "sha256": "1f27753e8b11b35d7f76d6e78d967e84e888e617da96522c902987572fcfc04d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 381325,
+      "bytes": 381363,
       "file": "archives/gradient-volcano.zip",
       "files": [
         "README.md",
@@ -1777,11 +1634,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "gradient-volcano",
-      "sha256": "8a6ee38443790cccf9e4c5ca0e729dac650bf68d98d8df56da85e510993742ce",
-      "sourceCommit": "6b35c0c3d77a4070353dd7b50d262caa2613f0b0"
+      "sha256": "99d857cd0312f236ca405b99caf97cc0a7c08e7473a3294fbf73da47f6fa7855",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 103826,
+      "bytes": 103907,
       "file": "archives/grouped-dumbbell.zip",
       "files": [
         "README.md",
@@ -1794,11 +1651,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "grouped-dumbbell",
-      "sha256": "37075483af39d3a3440013355e60d6bf38be2ec8be88b975e98447be75330d40",
-      "sourceCommit": "e3390eb0bffc9d0cfa0fefac189e9f49c2928414"
+      "sha256": "2cda07a05ccfd97d41ebdb84cf480091dea78cbe9e41be11068b893192370fd1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 758729,
+      "bytes": 758825,
       "file": "archives/grouped-jitter-volcano.zip",
       "files": [
         "README.md",
@@ -1813,11 +1670,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "grouped-jitter-volcano",
-      "sha256": "9273a0bfd91bc287b3b8cb464930e1c7c7510d0c5e7509d6b52e662ff1ec32e0",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9805aef4ec241c296c7567b8c194ea31819901bdac76e2eab772d6e751788bf9",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1216629,
+      "bytes": 1216661,
       "file": "archives/grouped-scatter-log-linear-fit.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1840,11 +1697,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "grouped-scatter-log-linear-fit",
-      "sha256": "3f550661c8e20ca82bd9dd1dcddf2c811b0c4989f8f0f016c92837e8cf424ce5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "4971a6c297aa22723994dbb8ab298dbe65a1b5a8d8ba69b96ff7bbdb4d26eb7d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 209875,
+      "bytes": 209904,
       "file": "archives/grouped-scatter-two-axis-errors.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -1861,11 +1718,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "grouped-scatter-two-axis-errors",
-      "sha256": "fc4cb94c597bd7e99d5f512794d21b11246e41ff8df4b97dcd907667fa89b7f6",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "68deb27c5a9cedad1e1e62d629af01c9c9fee31b11cbe4fa9326556d437549ce",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 80934,
+      "bytes": 80904,
       "file": "archives/grouped-violin-signif.zip",
       "files": [
         "README.md",
@@ -1878,11 +1735,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "grouped-violin-signif",
-      "sha256": "cc49d270ef2cdf768b116710f63d1b494776ba953926d39182ceddf632a1e2d8",
-      "sourceCommit": "1295a03914d72f651900c8be6902f12309a444e2"
+      "sha256": "791f821e4b8d116e040903312a9a5074c66678d312a6935ee9b5115e16f82fcd",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 185948,
+      "bytes": 203381,
       "file": "archives/half-boxplot-jitter.zip",
       "files": [
         "README.md",
@@ -1895,11 +1752,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "half-boxplot-jitter",
-      "sha256": "58eae591ca38bc4544510acf630fe6c3d1ac7b363911341cfed17d4c4e35271c",
-      "sourceCommit": "2f1627ae4420447eb5afeb9d1e1552bc735a5c87"
+      "sha256": "c9d9f262449aeca0206c31496906977bdb14ca2ae82de477b153368f36683199",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 217844,
+      "bytes": 217968,
       "file": "archives/hallmark-gsea-nes-ranked-scatter.zip",
       "files": [
         "README.md",
@@ -1914,11 +1771,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "hallmark-gsea-nes-ranked-scatter",
-      "sha256": "796ae4817303802eac3c216b4c1b7522ddfda5f35e7e5d9429b9d71a7922452d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "e52ac0679fdf64eafb8a89fe81e45d00e01af6286665d47489e2810e3355346e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 425351,
+      "bytes": 425313,
       "file": "archives/heatmap-gradient-links.zip",
       "files": [
         "README.md",
@@ -1931,11 +1788,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "heatmap-gradient-links",
-      "sha256": "d0a372d8d8435ed988932248e246b35bbf36bb7e0adca5e8aee5e5fe49457df4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "1cec1308ade7c1ace3978768cb1213353483d28c5636c9c3f5a25dec0b7be2a2",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 172604,
+      "bytes": 172692,
       "file": "archives/heatmap-local-zoom.zip",
       "files": [
         "README.md",
@@ -1948,11 +1805,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "heatmap-local-zoom",
-      "sha256": "222e941931ab24b3790ff9a7a2d87a1c1d1454b3ea214d4da69e97e26b5b5bef",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "cd767fd6c5c36f2cf8e8526779e038986f8111c82e6c0139a4420b8a6c29b05b",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 546901,
+      "bytes": 546976,
       "file": "archives/hierarchical-sunburst-tree.zip",
       "files": [
         "README.md",
@@ -1967,11 +1824,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "hierarchical-sunburst-tree",
-      "sha256": "181e8692a900875672b94c9d2d376c89747634913825b287759f10e2d008e723",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "48533a6eba0b738ef11940564e52ab0d620b688b3ecb2cf35a93d161d2a28601",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 547684,
+      "bytes": 548555,
       "file": "archives/hlca-scib-integration-benchmark-matrix.zip",
       "files": [
         "README.md",
@@ -1986,11 +1843,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "hlca-scib-integration-benchmark-matrix",
-      "sha256": "6adc94720ee299ad1e58c9ba8250f1b17ebfab294b8530d8d866a578b98f1f13",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "eb5e8a8f371aa17907617489a9ae3c6e5047f973751ef64f3dd2356f252fd37e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 727526,
+      "bytes": 727572,
       "file": "archives/hyperbolic-volcano-highlights.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2011,11 +1868,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "hyperbolic-volcano-highlights",
-      "sha256": "b8ce5f3645ff828a6a080f262b220cd8469709bca582aa1a9ae28b0ecae0817d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ae825176b315092296966666aae847be26bfe5581d3f14a6a8d90fc8688f86b5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 154984,
+      "bytes": 155023,
       "file": "archives/interaction-network.zip",
       "files": [
         "README.md",
@@ -2028,33 +1885,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "interaction-network",
-      "sha256": "c3d921adb8a127882721667616e1e31e039b122f14a5460e4a2b47533bb3c09a",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "18b3af11f5269e4f33fd7b6bb8a5ce628b3fd72411f2867fdff251d8b774cf60",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 276449,
-      "file": "archives/inverted-correlation-dendrogram.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/export.R",
-        "code/organized.R",
-        "data/bile_acid_observations.csv",
-        "data/variable_groups.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "inverted-correlation-dendrogram",
-      "sha256": "512b6459a3856494f94892b2158e2f731de522b0b575e61e79feac39be387da2",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 271100,
+      "bytes": 271254,
       "file": "archives/inverted-triangle-dendrogram.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2072,11 +1907,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "inverted-triangle-dendrogram",
-      "sha256": "36fada69401fe44712c478f41ca1f727abbce27bd23a0f98655fb12a61e41d7f",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7afc76d1dd41e188dca01cdf5e920b410524bcc8daf2dd9bce5a3dd37d7672a1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 832078,
+      "bytes": 832126,
       "file": "archives/inward-circular-abundance-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2093,33 +1928,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "inward-circular-abundance-bars",
-      "sha256": "9935c4c57128807558f4e69d337d79b07a86254278b1a905e603690a610c42f5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "8b248f74fb9429f7d29f5ba8c6048ec01eb9abf5fa53371d2feea87e65bbee42",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1201327,
-      "file": "archives/kde-density-correlation-matrix.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/export.R",
-        "code/organized.R",
-        "data/nucleosome_features.csv",
-        "data_schema.yml",
-        "description.md",
-        "figures/12_density_matrix_red.png",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "kde-density-correlation-matrix",
-      "sha256": "bb64d4da97951a8655823bbb8305f6d09fbd0a280af766f0e31e6b94d977ef5c",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 213473,
+      "bytes": 213508,
       "file": "archives/kegg-bar.zip",
       "files": [
         "README.md",
@@ -2134,49 +1947,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "kegg-bar",
-      "sha256": "0bfb8c5c81e06247ffb8b448bd9d6c8b3524fa53d0bbc67718edd71bb24e83af",
-      "sourceCommit": "0d1478300df863072619a8680574b5bafe877fcb"
+      "sha256": "15b8d905e3143688ce4f83e7b1846a1076497f7447d030278108f5b0d42df016",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 182962,
-      "file": "archives/kegg-variant-blue-inside-label.zip",
-      "files": [
-        "README.md",
-        "code/example.R",
-        "code/organized.R",
-        "data/kegg_top15.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "kegg-variant-blue-inside-label",
-      "sha256": "66f909c3b9f9a45bc3215a931cca68f550d12b3d0a65fe7971e6f9b55e2e34f7",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 184391,
-      "file": "archives/kegg-variant-bw-text-classic.zip",
-      "files": [
-        "README.md",
-        "code/example.R",
-        "code/organized.R",
-        "data/kegg_top15.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "kegg-variant-bw-text-classic",
-      "sha256": "d3e0611d94e3f2bedb8592411673f9cb723e1783cd9eff7072f3b143a5c8cfac",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 178915,
+      "bytes": 179779,
       "file": "archives/kegg-variant-inside-label-bar.zip",
       "files": [
         "README.md",
@@ -2191,11 +1966,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "kegg-variant-inside-label-bar",
-      "sha256": "86a65556c326cff84e1ad497ef0e01bcfd1dc2e052f6c4f247c39c5ada6309c1",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "147f3b42475217d82afe5a655e4ffd81fbcb652366fda76310a01bb90d501d4a",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 151534,
+      "bytes": 151593,
       "file": "archives/km-risk-table.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2212,11 +1987,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "km-risk-table",
-      "sha256": "7580e79f68e8d04e23a65b7acde0e3e640d4e6f84ca995f07555f6eb5a309eeb",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "8b3cdb04819b9b8a36b8e15ca089b53394db6f5c247db92bb11928ecc33e5883",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 54604,
+      "bytes": 54638,
       "file": "archives/ks-density-histogram.zip",
       "files": [
         "README.md",
@@ -2229,11 +2004,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ks-density-histogram",
-      "sha256": "35b1b67059c17e7bf5d01aed9a33277136ebcfa46c3822a797cc0acf44d6830c",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ee4f46325931796e337b1b3984c4794fd7cca6658e389672352195cc64a291e1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 4151764,
+      "bytes": 4151805,
       "file": "archives/labelled-subtype-umap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2251,11 +2026,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "labelled-subtype-umap",
-      "sha256": "c061105313aaa549162f30cba1f9f1ee94349f10c309d7974b10aa22a01335fd",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a546d8eb353b7f8d87f853c072299349152f8cb17093f6ee0e808118fdd85152",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 463971,
+      "bytes": 464039,
       "file": "archives/ligand-receptor-dotplot.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2273,11 +2048,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ligand-receptor-dotplot",
-      "sha256": "637c0464a49bf84fbc03f819641055c3511216a8466a6066d15b621465d38f41",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "761777f7ff7bb7fd45714fec07c5585d4cc64cc2eee560d167e4e2e4cb1edacb",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1216493,
+      "bytes": 1216507,
       "file": "archives/local-magnification-scatter.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2304,11 +2079,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "local-magnification-scatter",
-      "sha256": "9f5c1a3dc3301cdfea90c90f933b1d6580628679ce249f66df563f73f66b40f1",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "e5131c1f5c902ea62611b48739b8f31369a22668415289618474ab966fffb35a",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 344720,
+      "bytes": 344676,
       "file": "archives/manhattan-plot.zip",
       "files": [
         "README.md",
@@ -2321,11 +2096,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "manhattan-plot",
-      "sha256": "fbe6d85778572711514fe41c397bcf88762aaf71a97006728ffd7a307eea4f27",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "09f4a41fe0c84ae9da4028141c4428ec2312fdcda3724a502fa3792b96ca45fd",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 317854,
+      "bytes": 317919,
       "file": "archives/marker-lollipop-go.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2342,11 +2117,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "marker-lollipop-go",
-      "sha256": "fa97e9fb2806e17842212ae1d933e9f79778c05ff9b3e9fd333798c3878a512e",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "4e54f55ce286a1b4f55adb5255e9e8bb726fdc4fea5279e074fdba7a5d0cf378",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 354567,
+      "bytes": 354624,
       "file": "archives/multi-pathway-gsea.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2365,11 +2140,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "multi-pathway-gsea",
-      "sha256": "f07569765237865be2d39c6dd3584889b1c98f979fc9648d8051fef9440646a6",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "865277ba91c47ca1116b032a5b4583e545663e87f785c2e15f8c6681f0e9b61c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 227320,
+      "bytes": 227385,
       "file": "archives/multicohort-roc.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2386,11 +2161,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "multicohort-roc",
-      "sha256": "6a3eaf114310304d2ae4574cb299609c96f338294b001b908b0e20c43cedb4b8",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "8580e76cbe237f1b45da5cac7d1dab13c4f8cf9c072cc978d9ae21d5ca742bd6",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1029708,
+      "bytes": 1030030,
       "file": "archives/multidimensional-correlation-suite.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2418,11 +2193,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "multidimensional-correlation-suite",
-      "sha256": "9b77689796eaab6a27d9822b4af0d70678c014767e4a89aef5eec2a57682ffe1",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "3da04a8b697985a6cd9ae2b6f1ded555525582b0f28fadfa9b06fdf8792fcdbc",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1393309,
+      "bytes": 1393349,
       "file": "archives/multigroup-volcano-layouts.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2444,40 +2219,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "multigroup-volcano-layouts",
-      "sha256": "5e4198461e02cf19c4b487a2d0725caaa3fb37bed296d98446abad754b783bb9",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "858017941cddbf5fc18dcfe9835bc99f8c66d0f760c0b89053664a0f5cec02d5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 768873,
-      "file": "archives/multiscale-correlation-heatmap.zip",
-      "files": [
-        "LICENSE-CODE.txt",
-        "LICENSE-CONTENT.txt",
-        "README.md",
-        "code/export.R",
-        "code/organized.R",
-        "data/cell_factor_correlation.csv",
-        "data/cell_groups.csv",
-        "data/environment_groups.csv",
-        "data/environment_variables.csv",
-        "data/mantel_communities.csv",
-        "data/mantel_environment.csv",
-        "data/mantel_geography.csv",
-        "data_schema.yml",
-        "description.md",
-        "figures/02b_cell_factor_clustered_heatmap.png",
-        "figures/02c_mantel_environment_network.png",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "multiscale-correlation-heatmap",
-      "sha256": "a58d65cf4d94a690b0ecfce8f8a18c8c1f1c8c8d637d7a5b0c07302a571dabfd",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 496101,
+      "bytes": 496191,
       "file": "archives/nature-2022-fig2a-gcc-overview.zip",
       "files": [
         "README.md",
@@ -2494,11 +2240,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-2022-fig2a-gcc-overview",
-      "sha256": "29d862824191ae94b22e8472dde1284deb75c5a9fa457d1ad13b6e79c0370f19",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ed0d189d8fa8e54cf668e9fb7448ccfb1f287ff179baac166615d275d930f57f",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 617848,
+      "bytes": 617955,
       "file": "archives/nature-2022-fig2b-gcf-novelty.zip",
       "files": [
         "README.md",
@@ -2513,11 +2259,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-2022-fig2b-gcf-novelty",
-      "sha256": "7c309f1b6554fac3a54a633630c35e17a8e7b577c9d9424a4903ecf4e251b3e8",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "51aa6a80da2b1e8e490f6f3420bdcafd1e73044c96b7a0284f1c9c038726e293",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1746349,
+      "bytes": 1746436,
       "file": "archives/nature-2022-fig2c-phylogenomic-bgc.zip",
       "files": [
         "README.md",
@@ -2537,11 +2283,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-2022-fig2c-phylogenomic-bgc",
-      "sha256": "001000db7c219e73a68695f663a9c6db282057ec07054010bfdc1c7004e4ac18",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "d04a46270c5cde2c6ca196fd4d267fa1283774f943a4668db10240861635e27f",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 200922,
+      "bytes": 201263,
       "file": "archives/nature-deg-grouped-barplot.zip",
       "files": [
         "README.md",
@@ -2556,11 +2302,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-deg-grouped-barplot",
-      "sha256": "a98aa6b58a9db6f80aaa07e9af7bbf59f800f4de5b6f7a00710aca425a7dfad4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9d7ba1aabd6a4487bd1ba450f8b98a5de7ce360659ebdd94ce319e8e079d8380",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 709152,
+      "bytes": 709350,
       "file": "archives/nature-evoflux-fig1bc.zip",
       "files": [
         "README.md",
@@ -2576,11 +2322,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-evoflux-fig1bc",
-      "sha256": "e6772443c6c779e82a3b792e01ee4028d72da4b5242f48f49c9eb17825d632b1",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9ea842c345ed2189dedb456ace364b8786f03b8253638f884a006c36dd147046",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 87263,
+      "bytes": 87446,
       "file": "archives/nature-fig4a-galnac-upset.zip",
       "files": [
         "README.md",
@@ -2595,11 +2341,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-fig4a-galnac-upset",
-      "sha256": "ec40b92014bd0892ec53dc9215a64da516a7458079e64c71b798d4a6ed43f9b6",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "f259a630f2e15a7789dfd3c30b21ca90fe5cd0a0587ab0faf683939cb0e8bcc1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 157480,
+      "bytes": 157578,
       "file": "archives/nature-metabolome-style-pca.zip",
       "files": [
         "README.md",
@@ -2614,11 +2360,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-metabolome-style-pca",
-      "sha256": "e4467f0f866612ac263bc8d2f8d7d69b58fa1683a40b154dfb1adb1248e5faa6",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7ad124fe8bdcc45ff90b19aefbd8882650b563cd6518a3e38f8472455ef757d5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 127064,
+      "bytes": 127164,
       "file": "archives/nature-spatial-niche-stacked-bar.zip",
       "files": [
         "README.md",
@@ -2633,11 +2379,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nature-spatial-niche-stacked-bar",
-      "sha256": "2619f65ff9f4dec3a4588ac9523a964cfea3fc697511dd8926fae5f8c2d3eb3f",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9c9f179c14243272d9a593b7e60893ff2814f2ee0ec70e692f9e9e5511810c22",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 102674,
+      "bytes": 102798,
       "file": "archives/nc-backtoback-lollipop.zip",
       "files": [
         "README.md",
@@ -2652,11 +2398,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nc-backtoback-lollipop",
-      "sha256": "09fd1f27c6808559c8f58f24c9241c9acafe3cff175fa31f268e00e03a32d18f",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a8707b39ea525e1cf7aa30ce392e8778e8d7641ffb6eb96a5bf0c110622e980c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 252820,
+      "bytes": 253152,
       "file": "archives/ncb-fig2d-hox-ridge-heatmap.zip",
       "files": [
         "README.md",
@@ -2671,11 +2417,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ncb-fig2d-hox-ridge-heatmap",
-      "sha256": "b13552be7bb764e4eeebb5412d6cbd787b5862b11f8707c32636c38927c20b74",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "f605dd0dafc98005ce00d4e8b2c00ef479d6e90289ad67ecfae7aabff670c9e3",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1903702,
+      "bytes": 1903743,
       "file": "archives/neighbourhood-abundance-beeswarm.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2698,11 +2444,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "neighbourhood-abundance-beeswarm",
-      "sha256": "a6eb32822afd8c2bc965b16b7ebca7105db8592c8e0e814f8d1e1d5dcca82d48",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7d0265f6b70d16f4761c5326562de4d15d048fb0dd948ec3dfe80fa0cc8bd373",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 93194,
+      "bytes": 93170,
       "file": "archives/nine-quadrant-scatter.zip",
       "files": [
         "README.md",
@@ -2715,11 +2461,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nine-quadrant-scatter",
-      "sha256": "cf73fed92219a8ed233dbcaa09d79aaf3598a94aab275f812bfff3479a1a632d",
-      "sourceCommit": "3fa92e9ef255d6739f713804be1ba94d206341cd"
+      "sha256": "039877c201b415a04693e088089b36eed4d778c531887d38a33fd93d068cfcea",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 461929,
+      "bytes": 461971,
       "file": "archives/nmf-program-similarity.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2741,11 +2487,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "nmf-program-similarity",
-      "sha256": "9c6089cd829bce7bb56355221b033a059641aa68ba9c4f6d0407cbe4fab7d27d",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "96d719b7619175a57fc8a3c9e98f93c604e90e6a6e183bee50335db064b8ad69",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 246761,
+      "bytes": 246878,
       "file": "archives/open-radial-multitrack-annotation.zip",
       "files": [
         "README.md",
@@ -2759,11 +2505,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "open-radial-multitrack-annotation",
-      "sha256": "1a3b6b7f4f6586927ebddfa488415aa60a7b70bd298d0292cb5ba1a13e4ea509",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "44a0869de3fee51f5dcdbc5467e04c4d853cf57fec850c21b7241c3fda251c27",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 82644,
+      "bytes": 82603,
       "file": "archives/overlap-histogram.zip",
       "files": [
         "README.md",
@@ -2776,28 +2522,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "overlap-histogram",
-      "sha256": "8ee70024ea1de0709d6c3629927f10b1bc0275465dd21fb25310f133ce6446e6",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "4dbc06fe5675e49fe6a8556a4eba873c0e907b6c3da767ede59349e113631419",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 81682,
-      "file": "archives/paired-box-scatter-lines.zip",
-      "files": [
-        "README.md",
-        "code/organized.R",
-        "description.md",
-        "docs/doc-description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "paired-box-scatter-lines",
-      "sha256": "33cb4382f822799afae3851e0f6cefea20eb3131f162a4d15614f339b952882a",
-      "sourceCommit": "611ac4ec9064be8cf0721358d566ecc3143074ff"
-    },
-    {
-      "bytes": 876327,
+      "bytes": 876354,
       "file": "archives/paired-scatter-rotated-histograms.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2820,11 +2549,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "paired-scatter-rotated-histograms",
-      "sha256": "0fdbe850723f466fe63534bc3402b0e6721948d8fd1da4aa3d021f8dc7a0a442",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "af8443c728dfcb935e43504de1f54b8c924f502dc562247273b46c12d478c1ee",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 70408,
+      "bytes": 70495,
       "file": "archives/pancancer-boxplot.zip",
       "files": [
         "README.md",
@@ -2837,11 +2566,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "pancancer-boxplot",
-      "sha256": "33a9357e642d658cfafab6c412d7e04b1a09b38d1d25adf3043089f01a49467b",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "28be179342356ec7dd6f3f897e883066ea602b6917037230114868bbbfffb407",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 119966,
+      "bytes": 120041,
       "file": "archives/pca-3d-scatter.zip",
       "files": [
         "README.md",
@@ -2854,11 +2583,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "pca-3d-scatter",
-      "sha256": "084385a1a8c143d152f5ec1aedacac5d803f1628e23ae1246dc18a8bd8fb95f5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7a57526bbc8a22992670c2837a430b6b6e182e4077be9181d8df5540fc96dd86",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 114422,
+      "bytes": 114435,
       "file": "archives/pca-scatter.zip",
       "files": [
         "README.md",
@@ -2871,11 +2600,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "pca-scatter",
-      "sha256": "6bad82d4ae4d5bd304ef388265ec1527f10db23042537dde460b7913668c208e",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "616dd5714a620f87ad93d69878e1f56a6f5047d328fbe8607db0640320f2bfaf",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 90748,
+      "bytes": 90802,
       "file": "archives/percent-bar-errorbars.zip",
       "files": [
         "README.md",
@@ -2888,11 +2617,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "percent-bar-errorbars",
-      "sha256": "96dd7b3b3de6d52b1a6682f32802d8697e26b5a81f83e0eb8139751456fe9963",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "a03d31f2bad0a44cf3a3e73bc84705a8b5e2e5d3ee5cef00c18362aa2782f9d5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 513258,
+      "bytes": 513307,
       "file": "archives/polar-antioxidant-error-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2909,11 +2638,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "polar-antioxidant-error-bars",
-      "sha256": "e772fdd24bfe2a68a20d575c667705c2055260ce20b16b715e75b0ea73556da2",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "0f783c85825a746dca905eb22eb10c62a2fd7ee5cb76c6afd59686f6808f5dc2",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1023667,
+      "bytes": 1023700,
       "file": "archives/polar-trait-error-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2931,11 +2660,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "polar-trait-error-bars",
-      "sha256": "1f04d2cc07c0157973312733a43e5050ab5903a3a9923582be4d0700d66462a7",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7e5e476be948a4106f8c362bff3bfc039ecf3ceb30419cd6bd857b2b4457b496",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 780806,
+      "bytes": 780859,
       "file": "archives/pseudotime-go-heatmap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2954,11 +2683,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "pseudotime-go-heatmap",
-      "sha256": "2aa33f79c2b0459fcd88e19edc360e49f7a25b1a8fb35c498b8f6a3c611701a7",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "28071525bd6606de2f77440b05106ddce62fc142e1b7f050a46811f5b0270bbc",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1135400,
+      "bytes": 1135463,
       "file": "archives/radial-regulon-count-network.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -2976,11 +2705,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "radial-regulon-count-network",
-      "sha256": "2ba27dabf1de7210ca5576735885460a8c915ff205550a88e15b8b7c1125fd26",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "0580ac743403ef810ef248b674827127d33ea7bd9ac452ab870c8921b6a73929",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 70948,
+      "bytes": 70941,
       "file": "archives/raincloud-plot.zip",
       "files": [
         "README.md",
@@ -2993,11 +2722,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "raincloud-plot",
-      "sha256": "0cc63e4a7ea03d8ccc17a67effe64c5df6787bd14171b55d29a8505338e190f7",
-      "sourceCommit": "35e45ded294a9ad24e8179d960093d0e99aa5a3b"
+      "sha256": "83b06d606884da769819dbecacf3076f74394e6ffdb467b880a2f949591b017e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 79599,
+      "bytes": 79679,
       "file": "archives/raindrop-plot.zip",
       "files": [
         "README.md",
@@ -3010,11 +2739,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "raindrop-plot",
-      "sha256": "fdb3f04b4ed1f6ab6eb5050ef28d0d8253a8438923ad2bc08afe5da86f283c6b",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "047c54518eaab551591327a9909dfdda85ee140dcd65128a2a51d7aedbbc7212",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 361172,
+      "bytes": 361195,
       "file": "archives/ranked-paired-scatter-density.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3033,11 +2762,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ranked-paired-scatter-density",
-      "sha256": "3a8b9c74d01053445dc1ada3edaaacb4360a79a46b929a27cdbedcda94709d59",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "5961d352f6c41b9ae54e7b27eb2520df871305163a7afad771705ade17653136",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 262301,
+      "bytes": 262442,
       "file": "archives/rat-cardiovascular-marker-go-dotplot-panel-a.zip",
       "files": [
         "README.md",
@@ -3054,11 +2783,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "rat-cardiovascular-marker-go-dotplot-panel-a",
-      "sha256": "850d52efe4d0dad6d0dd5df73e4740d2080792568dfb9eb30bfd2d932fd83e72",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "3acd069e723f6f628c3ac3c508b2087912aeeeccc80f770dac42738e237847d8",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 481550,
+      "bytes": 481616,
       "file": "archives/rda-triplot.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3082,11 +2811,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "rda-triplot",
-      "sha256": "a887e43d8260f6545e913e73b9bc8377cb08788dd5bb7de5123d4561444599f8",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "1208e7ff4e8fe67df66f982afc39339cf882af865cf6b317b71a2b6eedc949d3",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 107576,
+      "bytes": 107656,
       "file": "archives/restricted-cubic-spline.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3104,11 +2833,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "restricted-cubic-spline",
-      "sha256": "8f9913fbd02463bfa4aee83a290a8f54ba2ffe667c87d2a333759da493edb847",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "cd36ed547d8bce778b20a6635051e9d23f1361e985a688cb580df72f24929951",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 325196,
+      "bytes": 325267,
       "file": "archives/rf-permutation-importance.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3126,11 +2855,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "rf-permutation-importance",
-      "sha256": "4f275b953357df76191bdfb5f50701f254dbf3fbc917861d0fb7feef1aaebee1",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "c3be125c7cd16c0bb9fc9351024fcb765d5c1e89474d3dade35dda4ba2d2319e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 494990,
+      "bytes": 495023,
       "file": "archives/saturation-mutagenesis-energy-heatmap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3147,11 +2876,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "saturation-mutagenesis-energy-heatmap",
-      "sha256": "4144237c38214bb471be7fa719a67439e86a9d2b78fc0d334768efa1931b76ab",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ca2362eec573e9b5c03c0458845e60eace495b1d60f0658ce9baa5ce8787f2ad",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 100572,
+      "bytes": 100968,
       "file": "archives/sc-celltype-grouped-dodge-count.zip",
       "files": [
         "README.md",
@@ -3166,30 +2895,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-celltype-grouped-dodge-count",
-      "sha256": "50fd332eb589d9479b73bfe64713618f238ac034b405af88d10188ef8baa81a7",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "570031ee1608f6287e75a99a8452f6ed0250add6d04c902a46c50e9f755685b5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 81267,
-      "file": "archives/sc-celltype-grouped-horizontal-bar.zip",
-      "files": [
-        "README.md",
-        "code/example.R",
-        "code/organized.R",
-        "data/example-counts-csv.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "sc-celltype-grouped-horizontal-bar",
-      "sha256": "07dcfad5078213947b28ca1f633239853260a7ad196365c70eac6b139ed031d4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 56932,
+      "bytes": 57692,
       "file": "archives/sc-celltype-grouped-stacked-bar.zip",
       "files": [
         "README.md",
@@ -3204,11 +2914,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-celltype-grouped-stacked-bar",
-      "sha256": "9b4b1bbde9c986a99b49d31a74109ef55bed79c10cb26a7e0c32d101e612b45d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "82d25fe53dcc9a938c940a7b308dcfef077b30ee9d57f0bc23697a862d5e2282",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 271007,
+      "bytes": 271141,
       "file": "archives/sc-celltype-nightingale-rose.zip",
       "files": [
         "README.md",
@@ -3223,30 +2933,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-celltype-nightingale-rose",
-      "sha256": "8fc9c6c0864d97a3c1500af95b9bb89a9fa925cd945f22fcd630968f11a7e729",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "e896e3c21c7790baff40d62694ba95ca63460e6e1a91211b6fbab6b08d441593",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 103260,
-      "file": "archives/sc-celltype-sample-dodge-count.zip",
-      "files": [
-        "README.md",
-        "code/example.R",
-        "code/organized.R",
-        "data/example-counts-csv.csv",
-        "data_schema.yml",
-        "description.md",
-        "module.yml",
-        "preview.png",
-        "provenance.md",
-        "thumbnail.jpg"
-      ],
-      "moduleId": "sc-celltype-sample-dodge-count",
-      "sha256": "1691d8ffc22f12da09e8b0afe9d7f7e7d8371930e5fd311b1d1163c79f5428a3",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
-    },
-    {
-      "bytes": 137347,
+      "bytes": 137401,
       "file": "archives/sc-celltype-sample-stacked-proportion.zip",
       "files": [
         "README.md",
@@ -3261,11 +2952,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-celltype-sample-stacked-proportion",
-      "sha256": "3d1c8a39810f3d06289f82320328eb3f9084d05a1f32be4b9edcbf6789b7e8a5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "1f22c7706bbc43bd81c0614ec13cba124b2ac14e728f4510a03c8b24c19b9c92",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 187133,
+      "bytes": 187415,
       "file": "archives/sc-celltype-sankey.zip",
       "files": [
         "README.md",
@@ -3280,11 +2971,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-celltype-sankey",
-      "sha256": "28a11b2a478c3d4dd9b45e631fe84dc86ed5667048a372e95569d62e3b1adced",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ec70d2087215d7dc13002b2f8c7af599448db7b797448e5caa67bcde5733f126",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 108180,
+      "bytes": 108315,
       "file": "archives/sc-celltype-stacked-area.zip",
       "files": [
         "README.md",
@@ -3299,11 +2990,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-celltype-stacked-area",
-      "sha256": "d0b5fe88ce6678a5e191aad738482ab40a9e3860bafe937dadbb0733929c7f51",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7a791d92f5e9724a901f11cfcb28183b337d631956cda9aeaad610a4b2c90d94",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 303460,
+      "bytes": 303887,
       "file": "archives/sc-marker-dotplot-highlight-boxes.zip",
       "files": [
         "README.md",
@@ -3318,11 +3009,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "sc-marker-dotplot-highlight-boxes",
-      "sha256": "5de0c0ebffabb421d9b2028ec3bcc4608ea1128dc29980f637f8a22da2ae71f1",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "926b459ecef01ebc906e088996d5018b60bc7b78e579a0b4fed11d651c849ac9",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 121901,
+      "bytes": 121933,
       "file": "archives/scatter-bidirectional-errorbars.zip",
       "files": [
         "README.md",
@@ -3335,11 +3026,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "scatter-bidirectional-errorbars",
-      "sha256": "39e79e04aa2b18f27d3800a7ebfb93ff102fda98a452b93a6f116ee189a91e89",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "bf5e436d2c2a65667f54767deb7b371cbe3cdae9404d0af0cdc5bf273b7d4034",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 263859,
+      "bytes": 263830,
       "file": "archives/scatter-contour.zip",
       "files": [
         "README.md",
@@ -3352,11 +3043,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "scatter-contour",
-      "sha256": "667917699991b1ecf3b0c8fdf956cc18478b8349733a6335f9d4daed1b433a7b",
-      "sourceCommit": "05aab1186ea5d0c3a9a5d134d7f6b74570dd2c31"
+      "sha256": "d7df06e94c44f19283c8ae665be0c10e8d2b6d90c51696d7fbede1977b66698e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 154769,
+      "bytes": 154728,
       "file": "archives/scatter-hist-annot.zip",
       "files": [
         "README.md",
@@ -3369,11 +3060,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "scatter-hist-annot",
-      "sha256": "719ffdee9634b22b6669d2ad146e372233ec0a2870780efba24d92f4864827b5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "35daf60908666f8a023dec8a05f06e7db7b15f7b393930d27349dab3a1b146f3",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 236460,
+      "bytes": 236504,
       "file": "archives/scatter-marginal-residual.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3390,11 +3081,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "scatter-marginal-residual",
-      "sha256": "219478f9c7d7e6985154288545116adf0d73906a4fe5075fa286c2c929584f03",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "29851a8e3a347a1ebe09c5eef288a800fb8d9525a77d2795954d10f496cf7d16",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 102683,
+      "bytes": 102759,
       "file": "archives/scatterpie.zip",
       "files": [
         "README.md",
@@ -3409,11 +3100,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "scatterpie",
-      "sha256": "ea8439ad7d43617d9778c18827c58e5499b884b8146ee944440bb8eaee45c60b",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "facd0df1ee746682de12bddb57af516497a04b912c5bc0838a35ea5507d3d86e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 434689,
+      "bytes": 435078,
       "file": "archives/science-mantel-corrplot.zip",
       "files": [
         "README.md",
@@ -3429,11 +3120,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "science-mantel-corrplot",
-      "sha256": "452999eb3d42ecd2f006ee226a771b87cfeb5d9e7e192b11fb4ef2450441158d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "b5d096be5de2a3d2ca2987ddb400ae918cabc9652346b7f1f8cc8434d6691dcb",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 483019,
+      "bytes": 483079,
       "file": "archives/shap-global-importance.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3450,11 +3141,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "shap-global-importance",
-      "sha256": "16eff2bc17083c2a9464082e653646ac93e0955f61f621e69da1f4b837c1d480",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "b84ede720b463063d123c6c5c6508a66a6d5fc23f416fb9c9c500e59454cc2bd",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 202187,
+      "bytes": 202420,
       "file": "archives/shaped-scatter.zip",
       "files": [
         "README.md",
@@ -3468,11 +3159,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "shaped-scatter",
-      "sha256": "2ead6d24c843fc9324578eadb3e4077fe1517fa618740119d3530b8aee6b64df",
-      "sourceCommit": "e5d104fc475a36062aeb9ff56d7612a195171d98"
+      "sha256": "1a0aa7193a56d2b12b3e9e412017a4179971c88a219d072d235ebd984451c96c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 274424,
+      "bytes": 274507,
       "file": "archives/shaped-volcano.zip",
       "files": [
         "README.md",
@@ -3485,11 +3176,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "shaped-volcano",
-      "sha256": "9546883d19eb40d38e7e1f3bf60642c04e06bf0af6a515b84022e79a2dfadf4c",
-      "sourceCommit": "a08bda90822ab2fa7bfa66985b6065ec3728ba72"
+      "sha256": "f352b7155327c4fdd828081a1be918d8978a103641e479181c02eddedf268112",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 451026,
+      "bytes": 451351,
       "file": "archives/single-cell-enrichment-bar-pathway-genes.zip",
       "files": [
         "README.md",
@@ -3504,11 +3195,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "single-cell-enrichment-bar-pathway-genes",
-      "sha256": "b16f3941703eeb7570ce3f655b57be65b5a4c356f1c268a485da4156e568312d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "15eb7a41b5ab536bed763842b9c4f9cdf42bf54d840d9b8d6843ef9b4bebc81c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 398329,
+      "bytes": 398344,
       "file": "archives/smooth-scatter-curve-patterns.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3529,11 +3220,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "smooth-scatter-curve-patterns",
-      "sha256": "a724d7a57f40489622e444aa0e908bc4e8d5e57039e6fdb6cdd1ec51cd407945",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "b9b7a3b2ad070135ab4c355f2458fdab3f8156831e932c769586d6f1154ebb4d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 94060,
+      "bytes": 94163,
       "file": "archives/stacked-bar-line-heatmap.zip",
       "files": [
         "README.md",
@@ -3546,11 +3237,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "stacked-bar-line-heatmap",
-      "sha256": "c1d60021bb0393c9f43071f69df4c91fe59575f7d9dc3762d12e2c6fc7006af5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "ae1c924b2bb37600f3b2f92ea7221cac372b4bf0c7522fa8b1dcb58db97ddd56",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 462289,
+      "bytes": 462339,
       "file": "archives/stacked-dots-inset-pie.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3569,11 +3260,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "stacked-dots-inset-pie",
-      "sha256": "607601dcfc2fdd8bd2187a77323211710f37a492d168f0088af04ab56d7181d0",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "865955038b96b0a97e10d3c6e84117580bae0bc5f8fbe87a9c0d990f28db5cd7",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 92810,
+      "bytes": 92858,
       "file": "archives/stacked-percent-bar.zip",
       "files": [
         "README.md",
@@ -3586,11 +3277,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "stacked-percent-bar",
-      "sha256": "c9578b53cc90b50c3da086619bebfa12af0f7fd3fec5b5c7c294ed1e26344bd5",
-      "sourceCommit": "7c0e6bd3054cf3be05e03fcc53d6349c0c978447"
+      "sha256": "5627aa66c4c7f119e73d78165ff0d37122b848800e21c187ec52c494678b3a55",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 52891,
+      "bytes": 52933,
       "file": "archives/styled-boxplot.zip",
       "files": [
         "README.md",
@@ -3603,11 +3294,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "styled-boxplot",
-      "sha256": "0141e6cb3b0b5c60207ab00bd37041bcc8121439edb63fbcc5432370102aad9b",
-      "sourceCommit": "540fee347217a5bdf2bf2fa4fba737a06b341d29"
+      "sha256": "5da5f8f43d5482d766d6b7386e99078ddaf5701bd8ba83fdaa7adc8dd28ddf42",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 480719,
+      "bytes": 480766,
       "file": "archives/table-integrated-forest.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3628,11 +3319,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "table-integrated-forest",
-      "sha256": "0e2a0b010b44fd9f858740767dfe8f5937af1b45ff254cf4843e1385c0cc380a",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "d1e1760638cf65a161f0e9a55fc8a420c5af5a37c788e3bce3d36af7c595f197",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 855848,
+      "bytes": 855909,
       "file": "archives/taxonomy-differential-manhattan-bubbles.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3653,11 +3344,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "taxonomy-differential-manhattan-bubbles",
-      "sha256": "25bb5d17ff90c6596f4d654a30f9d2af610af81761cd4786f4bff6ba5802f24d",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "701638f520cf5fca882a133a4a54ed6fdf7f2ed159b126c9d9a4ae8c34ee55a9",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 2295623,
+      "bytes": 2295681,
       "file": "archives/ternary-state-density.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3686,11 +3377,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "ternary-state-density",
-      "sha256": "015f239980cf437b0374fb3ec77aa82c65f0b1ca220f4fc7e2a414055a9cea27",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "0f499892b045c7eb8ceae35aed45f290741e4ad2d7bac3bbd96a3c563ed2a88b",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 124003,
+      "bytes": 124131,
       "file": "archives/tf-motif-enrichment-heatmap.zip",
       "files": [
         "README.md",
@@ -3707,11 +3398,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "tf-motif-enrichment-heatmap",
-      "sha256": "46024ac3090dba2bb594888daaea28d2d0020ae7a16a3dc42aaab98a95e8a89b",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "85f3d8efd7b09174d3d0c451436257709b0c30834f34c2ed6c057cdd6e876466",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 95743,
+      "bytes": 95824,
       "file": "archives/three-line-table.zip",
       "files": [
         "README.md",
@@ -3724,11 +3415,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "three-line-table",
-      "sha256": "59be8b8b77d4fcd612b420a405376b4062fb2335adfa99687ae198b970ace9a7",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "db5e7435c0529d18770f57601518bca7a608a9c9775d6342c359ac773ed29a16",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 81461,
+      "bytes": 81494,
       "file": "archives/tile-heatmap.zip",
       "files": [
         "README.md",
@@ -3741,11 +3432,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "tile-heatmap",
-      "sha256": "0578bd77170b63f2ffcaf4930824fab6e2453f95ec366bc14dc6a5d8fdd0ac36",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "b0a76e3298d138172280e2088c5e01817d2bb9226538fe3d25dbd04643cfb1d5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 237574,
+      "bytes": 237630,
       "file": "archives/trait-correlation-matrix-trends.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3762,11 +3453,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "trait-correlation-matrix-trends",
-      "sha256": "97d5c2ca3bf298a1a087e2468b67e0b8b4fda25a5332b5e235b1aea1e3ea7907",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9c7d0796a5dae58316bd84fafa12cffcd11df92603f581d810c4ae5b464fb3f4",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 257523,
+      "bytes": 257575,
       "file": "archives/trait-matrix-correlation-network.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3783,11 +3474,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "trait-matrix-correlation-network",
-      "sha256": "0f4a220049480456bdcc5396c1a629eaaa4cdc053e2848086fede1456f0c6c29",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "f606e8dbb710804d27c11bc20506fef444071ffca8c41287b0f4c793b825ffd5",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 246976,
+      "bytes": 247009,
       "file": "archives/trajectory-expression-dot-heatmap.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3804,11 +3495,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "trajectory-expression-dot-heatmap",
-      "sha256": "eb1a4d4d6b3202740d590bd5e76d756c0b8a4cdee29e6ced5e0eb71907b3307f",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "8f17fea20dece1364b17b8e35760db78b1e8acf5292c16c30de451ab49dc6a13",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 292337,
+      "bytes": 292400,
       "file": "archives/treatment-swimmer.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3827,11 +3518,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "treatment-swimmer",
-      "sha256": "3c00f0bfa2941f3b2c9e7a05a358943f8a0be214b1b77af8bf459fe7cdc845df",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "e00b7c9213ea1e1002961dc9cebf257989ebc79ea1cf9dd65f1c953a16c9b401",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 6244787,
+      "bytes": 6244834,
       "file": "archives/umap-circular-multitrack.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -3851,11 +3542,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-circular-multitrack",
-      "sha256": "68e82e0ac7b3745080a588d552f17622ef54fbb374f3b9418838f337f67ed285",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "7a4fe9a66760b68bf8e22dc6e0e1b2d329ea6ea5afa1483ee2f7f248aa90929a",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1248746,
+      "bytes": 1248772,
       "file": "archives/umap-style-density-heatmap.zip",
       "files": [
         "README.md",
@@ -3870,11 +3561,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-density-heatmap",
-      "sha256": "bdb57a0a3f6d39c02748d2049674ccc1fb09d34cd809d5900ab4695783cbb901",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "91fb441a7b24da0b6fc4a20c9c194d8f5bf788bdbfa2aa555e66521533dd4602",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 962922,
+      "bytes": 962987,
       "file": "archives/umap-style-ellipse-labels.zip",
       "files": [
         "README.md",
@@ -3889,11 +3580,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-ellipse-labels",
-      "sha256": "876324dcb811c4c0f3f62347b204a119abbf762984252fb1eb0d8a8bdb57dc6a",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "97ddd44ae933461273dd884a8752decd5e34d4102c45ed2c497382bc47bd1fbe",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 328243,
+      "bytes": 328542,
       "file": "archives/umap-style-plot1cell-circlize.zip",
       "files": [
         "README.md",
@@ -3908,11 +3599,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-plot1cell-circlize",
-      "sha256": "1b98f7edebfd218c4a7f5f4a4ba3d4a5a8db45b12e5a40b5d79d8be8ef9e00d4",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "89aabc20c4784652b37d4086a6083e38cbee11632e9bb07a27048304ee0d2ff1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 849589,
+      "bytes": 849711,
       "file": "archives/umap-style-scp-numbered-legend.zip",
       "files": [
         "README.md",
@@ -3927,11 +3618,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-scp-numbered-legend",
-      "sha256": "b631270b1b29c2b6116c37b1c990a8ac5433572f80ade1c5b545590adfdfffe0",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "f0954cf4328b1f3b29099d93abdc24d0cabbe9f5163896be70808d906ad1c18f",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 878824,
+      "bytes": 878948,
       "file": "archives/umap-style-scp-square-axes.zip",
       "files": [
         "README.md",
@@ -3946,11 +3637,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-scp-square-axes",
-      "sha256": "969cf761fd312d35f9bed11271d76d65ced40143259471d44ad9cfd509af3b4e",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "005792bca7714e0610650c11d2cead5c5b2fb9beccd7dd7693e3597ff011b967",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1535462,
+      "bytes": 1535614,
       "file": "archives/umap-style-scpubr-stroke.zip",
       "files": [
         "README.md",
@@ -3965,11 +3656,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-scpubr-stroke",
-      "sha256": "24892224b5aac5d43d75b9d4b41d90a9de52864a5e784056886d493e9f7a93ed",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "18dce704b53d37c0628106071e3e249430dae93ad41dd6c0fd42f9c37c89291e",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 845079,
+      "bytes": 845402,
       "file": "archives/umap-style-scrnatoolvis-insitu.zip",
       "files": [
         "README.md",
@@ -3984,11 +3675,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-style-scrnatoolvis-insitu",
-      "sha256": "7573541dc1831a45f3219486fdc65ccf6bd58a08442bab05c2b7f2f0b7891231",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "155f0edbc34b6d1e40d301f06ed304c1a9f3aa4ca28e765ef829f4b9bd4cbfd1",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 317528,
+      "bytes": 317806,
       "file": "archives/umap-unchull-main-type-circles.zip",
       "files": [
         "README.md",
@@ -4003,11 +3694,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "umap-unchull-main-type-circles",
-      "sha256": "9d16a34df146882ca2c1e8ce9b73b56dfcb9304d0406d39a84fe0a6777db33d5",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "d0cce8a330dd793ef876e71799e37bd9046606a9733b9634a9122ae499377285",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 140393,
+      "bytes": 140639,
       "file": "archives/upset-plot.zip",
       "files": [
         "README.md",
@@ -4022,11 +3713,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "upset-plot",
-      "sha256": "5b27a508fd64935674ea9390a52ebd27833152cff77b5c19d278132d5d42bf10",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "b4b91794e15ee2814a272548c99c8f00f99092c54f0594ccac92fc9c0a990d7d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 29334,
+      "bytes": 29303,
       "file": "archives/venn-diagram.zip",
       "files": [
         "README.md",
@@ -4039,11 +3730,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "venn-diagram",
-      "sha256": "7c8d937aa11204951b0328248ceb25117420d9490484b5ccc995b0b6a2f706e8",
-      "sourceCommit": "2e76a1b46f78fa774484362010c7845906affa1c"
+      "sha256": "00a5539bd1f5238ab8db82abe5fca22ce961e16fdfd467896b33a7f6fb313d07",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 1685365,
+      "bytes": 1685417,
       "file": "archives/volcano-enrichment-network-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -4072,11 +3763,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "volcano-enrichment-network-bars",
-      "sha256": "9f89966b734f96f671886b8718acfff04e16b8ada6f9a8210b69ea23fb45f8d3",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "474bc3c6b04a23cc4bfb310a9d2e4635f70ec1debfeebe42e355575da991c50c",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 705077,
+      "bytes": 705121,
       "file": "archives/volcano-geneset-rug.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -4096,11 +3787,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "volcano-geneset-rug",
-      "sha256": "cca75217f98b66619299e4f58a69365f8a1588d45439f72cefdc7c3a1efe6ba8",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "9f9cf1f05fabad2976b5cd93c76d8635b33dd710314a9d7935c78ca7912b097d",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 2033951,
+      "bytes": 2033994,
       "file": "archives/volcano-inset-enrichment-bars.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -4125,11 +3816,11 @@
         "thumbnail.jpg"
       ],
       "moduleId": "volcano-inset-enrichment-bars",
-      "sha256": "f93ee568b95e546a3befc057afee61cd45e1f96e0970e30608bd06fdd74d0eda",
-      "sourceCommit": "75ea41af82bf0d7488d266b08876fe4f04de1ab8"
+      "sha256": "1efa706b0c7455474fddeed391db7e3e52fd503a065377eae0e4d36119b58a99",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 2010013,
+      "bytes": 2010073,
       "file": "archives/whittaker-biome-map.zip",
       "files": [
         "LICENSE-CODE.txt",
@@ -4148,8 +3839,8 @@
         "thumbnail.jpg"
       ],
       "moduleId": "whittaker-biome-map",
-      "sha256": "141aac0775f6cd144c2846482113d5d184c1422c13c86bca086d89e76a467806",
-      "sourceCommit": "f6c1cf50b4220ba2c7f4e0c6d69610bf6f4082d5"
+      "sha256": "aa998106a00d577e36235f27dfc523a69c85e1ae9f93e56f55d3a358e17f5e50",
+      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     }
   ],
   "generatedAt": "2000-01-01T00:00:00.000Z",
