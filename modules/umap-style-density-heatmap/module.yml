@@ -1,23 +1,23 @@
 application: Show density hotspots and cluster boundaries in a single-cell embedding.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic cell-level coordinates with cell, UMAP_1, UMAP_2, celltype, and group columns.
-description: A dark-background density UMAP with white cluster ellipses and direct labels.
+description: magma 密度热力图 + 白色虚线边界与标签。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_umap.csv
+  - data/example_umap.csv
 language: R
 licenses:
   code: MIT
@@ -25,50 +25,59 @@ licenses:
   documentation: CC BY 4.0
 moduleId: umap-style-density-heatmap
 packages:
-- dplyr
-- ggplot2
-- ggrepel
-- viridis
-plotFamily: umap_density
+  - dplyr
+  - ggplot2
+  - ggrepel
+  - viridis
+plotFamily: embedding_distribution
 preview:
   bytes: 720388
   mediaType: image/png
   path: preview.png
   sha256: 9ca320bc35cef06b3631d474388c3a987a6623108f4bd31bdfeb88c46d10d60a
 provenance:
-- note: Prepared from the reviewed Local Published entry umap-style-density-heatmap; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry umap-style-density-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 细胞在 UMAP 上的密度热点与簇边界如何？
 tags:
-- density
-- heatmap
-- style
-- umap
-- umap-style-density-heatmap
-- umap_density
+  - R
+  - UMAP
+  - density
+  - distribution
+  - embedding
+  - ggplot2
+  - heatmap
+  - magma
+  - single-cell
+  - style
+  - umap
+  - umap-style-density-heatmap
+  - umap_density
+  - 单细胞
+  - 密度
 thumbnail:
   bytes: 72526
   mediaType: image/jpeg

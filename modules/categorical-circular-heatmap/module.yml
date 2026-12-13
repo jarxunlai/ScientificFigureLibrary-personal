@@ -1,45 +1,11 @@
-schema: figure-library.personal-module.v1
-moduleId: categorical-circular-heatmap
-title: 分类变量环形热图
-titleEn: categorical circular heatmap
-description: 将多类二值证据按基因排列为环形轨道，外圈柱形展示汇总值。
 application: |-
   - 可用于将多类二值证据按基因排列为环形轨道，外圈柱形展示汇总值，但需要先确认自己的数据结构和统计量定义与该编码一致。
   - 当前展示的是授权示例或包内数据；套用于新的研究时须核对输入含义、缺失处理及上游统计。
-scientificQuestion: 将多类二值证据按基因排列为环形轨道，外圈柱形展示汇总值。
-dataProfile: 156 行、8 列最小表；第七个二值轨道明确为演示轨道，不是真实文献证据。
-plotFamily: circos
-language: R
-tags:
-  - R
-  - circlize
-  - circos
-  - personal-gallery
-packages:
-  - circlize
-  - dplyr
-  - forcats
-  - ggplot2
-  - readr
-  - readxl
-  - stringr
-  - tibble
-  - tidyr
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles:
-  - data/input.csv
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - data/input.csv
-  - data_schema.yml
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 156 行、8 列最小表；第七个二值轨道明确为演示轨道，不是真实文献证据。
+description: 将多类二值证据按基因排列为环形轨道，外圈柱形展示汇总值。
 files:
   - README.md
   - code/organized.R
@@ -51,31 +17,63 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 500851
-  sha256: e65bcedb35aab8e0461b68d61fdd6455183652a4c850ce164926710bdebad7d1
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 30736
-  sha256: 90cba5460d3c313bd460716896468e66bb32b609c2af714a6746eaa4d2530b53
-  mediaType: image/jpeg
+inputFiles:
+  - data/input.csv
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: categorical-circular-heatmap
+packages:
+  - circlize
+  - dplyr
+  - forcats
+  - ggplot2
+  - readr
+  - readxl
+  - stringr
+  - tibble
+  - tidyr
+plotFamily: circular
+preview:
+  bytes: 500851
+  mediaType: image/png
+  path: preview.png
+  sha256: e65bcedb35aab8e0461b68d61fdd6455183652a4c850ce164926710bdebad7d1
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry categorical-circular-heatmap; internal Library state is not
-      distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: clean_room_transformation
-    note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and
-      machine-local state are excluded.
+  - note: Prepared from the reviewed Local Published entry categorical-circular-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - data/input.csv
+  - data_schema.yml
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 将多类二值证据按基因排列为环形轨道，外圈柱形展示汇总值。
+tags:
+  - R
+  - circlize
+  - circos
+  - circular
+  - personal-gallery
+thumbnail:
+  bytes: 30736
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 90cba5460d3c313bd460716896468e66bb32b609c2af714a6746eaa4d2530b53
+title: 分类变量环形热图
+titleEn: Categorical circular heatmap

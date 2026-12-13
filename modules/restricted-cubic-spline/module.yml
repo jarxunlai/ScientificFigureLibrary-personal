@@ -31,7 +31,7 @@ moduleId: restricted-cubic-spline
 packages:
   - ggplot2
   - ragg
-plotFamily: regression
+plotFamily: survival
 preview:
   bytes: 87991
   mediaType: image/png
@@ -68,6 +68,7 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 调整试片制备工艺后，连续暴露评分与随访失效率的关联有多陡，在哪些评分范围内估计更精确？
 tags:
+  - clinical-prognosis
   - cubic
   - ggplot2
   - r-plot
@@ -76,6 +77,7 @@ tags:
   - restricted
   - restricted-cubic-spline
   - spline
+  - survival
   - synthetic-example
 thumbnail:
   bytes: 20131

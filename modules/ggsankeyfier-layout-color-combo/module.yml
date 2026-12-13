@@ -1,106 +1,97 @@
-{
-  "schema": "figure-library.personal-module.v1",
-  "moduleId": "ggsankeyfier-layout-color-combo",
-  "title": "ggsankeyfier 桑基图布局、配色与组合",
-  "titleEn": "ggsankeyfier Sankey layout, color, and combo",
-  "description": "A portable R module demonstrating Sankey layout, color transitions, multi-stage flows, and pathway-bubble alignment with synthetic data.",
-  "application": "Use as a readable starting point for Sankey layout, node ordering, color mapping, and aligned pathway enrichment bubbles.",
-  "dataProfile": "Five small synthetic CSV tables describe cell-class flows, habitat flows, multi-stage land-cover paths, metabolite-pathway links, and pathway enrichment bubbles.",
-  "plotFamily": "sankey",
-  "language": "R",
-  "tags": [
-    "ggsankeyfier",
-    "sankey",
-    "synthetic-data"
-  ],
-  "packages": [
-    "RColorBrewer",
-    "dplyr",
-    "ggplot2",
-    "ggsankeyfier",
-    "patchwork",
-    "readr",
-    "tidyr"
-  ],
-  "codeFiles": [
-    "code/example.R",
-    "code/organized.R"
-  ],
-  "inputFiles": [
-    "data/brain_subclass_predict.csv",
-    "data/global_landcover_habitat.csv",
-    "data/intertidal_habitat.csv",
-    "data/metabolite_pathway_links.csv",
-    "data/pathway_enrichment.csv"
-  ],
-  "canonicalCode": "code/organized.R",
-  "requiredFiles": [
-    "README.md",
-    "code/example.R",
-    "code/organized.R",
-    "data/brain_subclass_predict.csv",
-    "data/global_landcover_habitat.csv",
-    "data/intertidal_habitat.csv",
-    "data/metabolite_pathway_links.csv",
-    "data/pathway_enrichment.csv",
-    "data_schema.yml",
-    "description.md",
-    "module.yml",
-    "preview.png",
-    "thumbnail.jpg"
-  ],
-  "files": [
-    "README.md",
-    "code/example.R",
-    "code/organized.R",
-    "data/brain_subclass_predict.csv",
-    "data/global_landcover_habitat.csv",
-    "data/intertidal_habitat.csv",
-    "data/metabolite_pathway_links.csv",
-    "data/pathway_enrichment.csv",
-    "data_schema.yml",
-    "description.md",
-    "module.yml",
-    "preview.png",
-    "provenance.md",
-    "thumbnail.jpg"
-  ],
-  "preview": {
-    "path": "preview.png",
-    "bytes": 160005,
-    "sha256": "bc7fe9d1d43542abb30a640b8b0f6d43b0919786e5a9eb3df669f7eb80e6a87e",
-    "mediaType": "image/png"
-  },
-  "thumbnail": {
-    "path": "thumbnail.jpg",
-    "bytes": 23609,
-    "sha256": "725bc06ab64f887b96b79e207f2a77b5784460146c18611a993668bc4bfc7977",
-    "mediaType": "image/jpeg"
-  },
-  "licenses": {
-    "code": "MIT",
-    "content": "CC BY 4.0",
-    "documentation": "CC BY 4.0"
-  },
-  "publisher": {
-    "reviewStatus": "approved",
-    "executionStatus": "passed",
-    "executionScope": "synthetic_data",
-    "evidence": [
-      "README.md",
-      "data_schema.yml",
-      "preview.png"
-    ]
-  },
-  "provenance": [
-    {
-      "type": "visual_reference",
-      "source": "https://mp.weixin.qq.com/s/PidcbXZv4h56V26IxmkTuA",
-      "note": "The source page supplied visual and API clues but not a complete runnable script or original tables."
-    },
-    {
-      "type": "clean_room_transformation",
-      "note": "Only the listed cleaned script, synthetic CSV inputs, documentation, and generated previews are distributed."
-    }
-  ]
-}
+application: Use as a readable starting point for Sankey layout, node ordering, color mapping, and aligned pathway enrichment bubbles.
+canonicalCode: code/organized.R
+codeFiles:
+  - code/example.R
+  - code/organized.R
+dataProfile: Five small synthetic CSV tables describe cell-class flows, habitat flows, multi-stage land-cover paths, metabolite-pathway links, and pathway enrichment bubbles.
+description: 用 ggsankeyfier 绘制基础两列桑基、渐变色桑基、四列多层级桑基，以及代谢物-通路桑基与富集气泡的对齐组合。代码为线性脚本，无自写绘图函数。
+files:
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/brain_subclass_predict.csv
+  - data/global_landcover_habitat.csv
+  - data/intertidal_habitat.csv
+  - data/metabolite_pathway_links.csv
+  - data/pathway_enrichment.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
+inputFiles:
+  - data/brain_subclass_predict.csv
+  - data/global_landcover_habitat.csv
+  - data/intertidal_habitat.csv
+  - data/metabolite_pathway_links.csv
+  - data/pathway_enrichment.csv
+language: R
+licenses:
+  code: MIT
+  content: CC BY 4.0
+  documentation: CC BY 4.0
+moduleId: ggsankeyfier-layout-color-combo
+packages:
+  - RColorBrewer
+  - dplyr
+  - ggplot2
+  - ggsankeyfier
+  - patchwork
+  - readr
+  - tidyr
+plotFamily: flow_combo
+preview:
+  bytes: 160005
+  mediaType: image/png
+  path: preview.png
+  sha256: bc7fe9d1d43542abb30a640b8b0f6d43b0919786e5a9eb3df669f7eb80e6a87e
+provenance:
+  - note: The source page supplied visual and API clues but not a complete runnable script or original tables.
+    source: https://mp.weixin.qq.com/s/PidcbXZv4h56V26IxmkTuA
+    type: visual_reference
+  - note: Only the listed cleaned script, synthetic CSV inputs, documentation, and generated previews are distributed.
+    type: clean_room_transformation
+publisher:
+  evidence:
+    - README.md
+    - data_schema.yml
+    - preview.png
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/brain_subclass_predict.csv
+  - data/global_landcover_habitat.csv
+  - data/intertidal_habitat.csv
+  - data/metabolite_pathway_links.csv
+  - data/pathway_enrichment.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 如何用 ggsankeyfier 把多阶段流量与通路富集气泡对齐在同一张组合图中。
+tags:
+  - R
+  - bubble
+  - combo
+  - flow
+  - ggplot2
+  - ggsankeyfier
+  - metabolite
+  - multi-omics
+  - pathway
+  - sankey
+  - synthetic-data
+thumbnail:
+  bytes: 23609
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 725bc06ab64f887b96b79e207f2a77b5784460146c18611a993668bc4bfc7977
+title: ggsankeyfier桑基图布局配色与组合
+titleEn: ggsankeyfier Sankey layout, color, and combo

@@ -1,40 +1,11 @@
-schema: figure-library.personal-module.v1
-moduleId: forest-effect-dotplot
-title: 增温效应森林点距图
-titleEn: forest effect dotplot
-description: 按微生物类群展示增温效应大小、区间和显著性。效应值由脚本随机生成。
 application: |-
   -已有各类群效应估计和区间时，用翻转点距图比较正负效应。
   -不适合真正的 meta-analysis 森林图。
-scientificQuestion: 不同微生物类群对增温的效应是正还是负？
-dataProfile: rownames.csv 提供 28 个类群名。
-plotFamily: forest
-language: R
-tags:
-  - R
-  - effect-size
-  - forest
-  - ggplot2
-  - microbiome
-  - warming
-packages:
-  - ggplot2
-  - ragg
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles:
-  - data/rownames.csv
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - data/rownames.csv
-  - data_schema.yml
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: rownames.csv 提供 28 个类群名。
+description: 按微生物类群展示增温效应大小、区间和显著性。效应值由脚本随机生成。
 files:
   - README.md
   - code/organized.R
@@ -46,33 +17,62 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 182751
-  sha256: cb59b0c11de68c66eab1d5cf125eb9330efe5b2209cd86891403350670172550
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 27340
-  sha256: 6675c5066e2bc04a07629693c352c546d11126c0596bcaa5799707d3de4369a0
-  mediaType: image/jpeg
+inputFiles:
+  - data/rownames.csv
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
+moduleId: forest-effect-dotplot
+packages:
+  - ggplot2
+  - ragg
+plotFamily: forest
+preview:
+  bytes: 182751
+  mediaType: image/png
+  path: preview.png
+  sha256: cb59b0c11de68c66eab1d5cf125eb9330efe5b2209cd86891403350670172550
+provenance:
+  - note: Prepared from the reviewed Local Published entry forest-effect-dotplot; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship. Only the declared public files are included.
+    type: authorized_adaptation
 publisher:
-  reviewStatus: approved
-  executionStatus: passed
-  executionScope: example_data
   evidence:
     - README.md
     - preview.png
-provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry forest-effect-dotplot; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: authorized_adaptation
-    note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship.
-      Only the declared public files are included.
+  executionScope: example_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - data/rownames.csv
+  - data_schema.yml
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 不同微生物类群对增温的效应是正还是负？
+tags:
+  - R
+  - clinical-prognosis
+  - effect-size
+  - forest
+  - ggplot2
+  - microbiome
+  - microbiome-ecology
+  - warming
+thumbnail:
+  bytes: 27340
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 6675c5066e2bc04a07629693c352c546d11126c0596bcaa5799707d3de4369a0
+title: 增温效应森林点距图
+titleEn: Forest effect dotplot

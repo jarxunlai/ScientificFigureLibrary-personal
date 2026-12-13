@@ -1,23 +1,23 @@
 application: Display spatial expression trends along an anterior-posterior axis for HOX groups.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: A synthetic gene-by-position CSV with one expression value for each AP layer.
-description: A four-panel HOX expression module combining ridgelines and an average-expression heatmap.
+description: 复刻 Nature Cell Biology 2026 Fig. 2d：CS9 猕猴胚胎 31 个 HOX 基因沿 A–P 轴的山脊图 + 行 z-score 热图。2×2 为 HOXA/B/C/D。绘图层使用。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/panel-d.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/panel-d.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/panel-d.csv
+  - data/panel-d.csv
 language: R
 licenses:
   code: MIT
@@ -25,53 +25,64 @@ licenses:
   documentation: CC BY 4.0
 moduleId: ncb-fig2d-hox-ridge-heatmap
 packages:
-- cowplot
-- ggplot2
-- ggridges
-- patchwork
-- ragg
-- scales
-plotFamily: ridgeline_heatmap
+  - cowplot
+  - ggplot2
+  - ggridges
+  - patchwork
+  - ragg
+  - scales
+plotFamily: distribution_heatmap
 preview:
   bytes: 200293
   mediaType: image/png
   path: preview.png
   sha256: 4ab3e7ece10689e7f9754dada6e389a7bd6e38341fe2abcc87c7238b8106ff51
 provenance:
-- note: Prepared from the reviewed Local Published entry ncb-fig2d-hox-ridge-heatmap; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry ncb-fig2d-hox-ridge-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/panel-d.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/panel-d.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: CS9 猕猴胚胎沿前后轴是否已出现 HOX 组合式 positional code，而不是单纯的越往后表达越高？
 tags:
-- fig2d
-- heatmap
-- hox
-- ncb
-- ncb-fig2d-hox-ridge-heatmap
-- ridge
-- ridgeline_heatmap
+  - A-P
+  - Fig.2d
+  - HOX
+  - Nature Cell Biology
+  - R
+  - distribution
+  - fig2d
+  - ggplot2
+  - ggridges
+  - heatmap
+  - hox
+  - ncb
+  - ncb-fig2d-hox-ridge-heatmap
+  - ridge
+  - ridgeline
+  - ridgeline_heatmap
+  - spatial transcriptomics
+  - spatial-transcriptomics
 thumbnail:
   bytes: 58849
   mediaType: image/jpeg

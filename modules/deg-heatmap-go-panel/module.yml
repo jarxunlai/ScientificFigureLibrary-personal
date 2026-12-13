@@ -1,29 +1,29 @@
 application: Present tissue annotations, differential states, module blocks, and pathway bars in one panel.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/generate-example-data.R
-- code/organized.R
-dataProfile: 'Three synthetic CSV inputs: cell annotations, gene-by-cell regulation states, and GO terms.'
-description: A composite DEG-state heatmap and GO enrichment panel driven by bundled synthetic inputs.
+  - code/example.R
+  - code/generate-example-data.R
+  - code/organized.R
+dataProfile: "Three synthetic CSV inputs: cell annotations, gene-by-cell regulation states, and GO terms."
+description: 在同一组合视图中联动展示多比较组差异表达状态热图与上下调基因的 GO 功能富集条形图，便于直观对照核心差异基因簇及其富集生物学过程。
 files:
-- README.md
-- code/example.R
-- code/generate-example-data.R
-- code/organized.R
-- data/input_cell_annotation.csv
-- data/input_deg_heatmap.csv
-- data/input_go_enrichment.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/generate-example-data.R
+  - code/organized.R
+  - data/input_cell_annotation.csv
+  - data/input_deg_heatmap.csv
+  - data/input_go_enrichment.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/input_cell_annotation.csv
-- data/input_deg_heatmap.csv
-- data/input_go_enrichment.csv
+  - data/input_cell_annotation.csv
+  - data/input_deg_heatmap.csv
+  - data/input_go_enrichment.csv
 language: R
 licenses:
   code: MIT
@@ -31,55 +31,58 @@ licenses:
   documentation: CC BY 4.0
 moduleId: deg-heatmap-go-panel
 packages:
-- dplyr
-- ggplot2
-- grid
-- patchwork
-- readr
-- scales
-plotFamily: deg_heatmap_go_combo
+  - dplyr
+  - ggplot2
+  - grid
+  - patchwork
+  - readr
+  - scales
+plotFamily: heatmap_enrichment
 preview:
   bytes: 175498
   mediaType: image/png
   path: preview.png
   sha256: b1ca8558b242a5112b26a461985c38c2cd128a2bf7cd2a4929ce72c494f8b0d7
 provenance:
-- note: Prepared from the reviewed Local Published entry deg-heatmap-go-panel; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry deg-heatmap-go-panel; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/generate-example-data.R
-- code/organized.R
-- data/input_cell_annotation.csv
-- data/input_deg_heatmap.csv
-- data/input_go_enrichment.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/generate-example-data.R
+  - code/organized.R
+  - data/input_cell_annotation.csv
+  - data/input_deg_heatmap.csv
+  - data/input_go_enrichment.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
 tags:
-- deg
-- deg-heatmap-go-panel
-- deg_heatmap_go_combo
-- go
-- heatmap
-- panel
+  - combo
+  - deg
+  - deg-heatmap-go-panel
+  - deg_heatmap_go_combo
+  - enrichment
+  - go
+  - heatmap
+  - panel
+  - single-cell
+  - transcriptomics
 thumbnail:
   bytes: 67461
   mediaType: image/jpeg

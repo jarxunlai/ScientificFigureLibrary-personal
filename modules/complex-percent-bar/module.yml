@@ -1,38 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: complex-percent-bar
-title: 复杂百分比柱状图
-titleEn: complex percent bar
-description: 用百分比堆积柱展示模拟分组计数。preview 由 organized.R 渲染；数据为脚本内硬编码计数，不是论文结果。
 application: |-
   展示分组百分比构成。
 
   - 作为该图类型的 R 代码与布局参考。
   - 在确认前不作为论文结果或上游分析复现。
-scientificQuestion: 组内百分比构成如何对比？
-dataProfile: 脚本内硬编码的 3 组 Q1/Q4 计数，无外部文件。
-plotFamily: bar
-language: R
-tags:
-  - R
-  - bar
-  - ggplot2
-  - personal-gallery
-packages:
-  - cowplot
-  - dplyr
-  - ggplot2
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 脚本内硬编码的 3 组 Q1/Q4 计数，无外部文件。
+description: 组内百分比构成如何对比？ 展示分组百分比构成。 复杂百分比柱状图标准科研版式布局（基于 ggplot2/dplyr/cowplot 实现），包含完整坐标轴、分组色板与统计图层编码。
 files:
   - README.md
   - code/organized.R
@@ -42,30 +17,54 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 82306
-  sha256: 9fae038cfa2f72c4b2f2bc525bb10801b63bab5712482b7888cbc694adf361d8
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 12843
-  sha256: 7c23e1e8f1185bac66a2175d13bbfff982d080eff45fcea1d65f56bb922e1747
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: complex-percent-bar
+packages:
+  - cowplot
+  - dplyr
+  - ggplot2
+plotFamily: proportion
+preview:
+  bytes: 82306
+  mediaType: image/png
+  path: preview.png
+  sha256: 9fae038cfa2f72c4b2f2bc525bb10801b63bab5712482b7888cbc694adf361d8
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry complex-percent-bar; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: authorized_adaptation
-    note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship.
-      Only the declared public files are included.
+  - note: Prepared from the reviewed Local Published entry complex-percent-bar; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship. Only the declared public files are included.
+    type: authorized_adaptation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 组内百分比构成如何对比？
+tags:
+  - R
+  - bar
+  - ggplot2
+  - personal-gallery
+  - proportion
+thumbnail:
+  bytes: 12843
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 7c23e1e8f1185bac66a2175d13bbfff982d080eff45fcea1d65f56bb922e1747
+title: 复杂百分比柱状图
+titleEn: Complex percent bar

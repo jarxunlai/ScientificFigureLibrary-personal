@@ -1,23 +1,23 @@
 application: Keep a dense embedding readable with compact numeric labels and counts.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic cell-level UMAP coordinates and cell-type labels.
-description: A numbered UMAP with a side legend that reports cell counts for each cluster.
+description: 簇编号 + 右侧带细胞数的图例。原文 SCP::CellDimPlot；整理版用 ggplot 复刻信息密度。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_umap.csv
+  - data/example_umap.csv
 language: R
 licenses:
   code: MIT
@@ -25,49 +25,56 @@ licenses:
   documentation: CC BY 4.0
 moduleId: umap-style-scp-numbered-legend
 packages:
-- dplyr
-- ggplot2
-plotFamily: umap_numbered_legend
+  - dplyr
+  - ggplot2
+plotFamily: embedding
 preview:
   bytes: 353976
   mediaType: image/png
   path: preview.png
   sha256: cf03dbd40a9d41cf6b0fc5bab7cb93da1cb0e97960f68cb3af92e3c566d8555d
 provenance:
-- note: Prepared from the reviewed Local Published entry umap-style-scp-numbered-legend; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry umap-style-scp-numbered-legend; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 各细胞类型的 UMAP 位置与细胞数是什么？
 tags:
-- legend
-- numbered
-- scp
-- style
-- umap
-- umap-style-scp-numbered-legend
-- umap_numbered_legend
+  - R
+  - SCP
+  - UMAP
+  - embedding
+  - ggplot2
+  - legend
+  - numbered
+  - scp
+  - single-cell
+  - style
+  - umap
+  - umap-style-scp-numbered-legend
+  - umap_numbered_legend
+  - 单细胞
 thumbnail:
   bytes: 47403
   mediaType: image/jpeg

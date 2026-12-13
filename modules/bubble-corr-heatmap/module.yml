@@ -1,43 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: bubble-corr-heatmap
-title: 气泡图加相关性热图
-titleEn: bubble corr heatmap
-description: 气泡图加相关性热图。preview 由 organized.R 渲染；示例表 exprSet.csv。
 application: |-
   展示变量间相关强度与热图对照。
 
   - 作为该图类型的 R 代码与布局参考。
   - 在确认前不作为论文结果或上游分析复现。
-scientificQuestion: 变量间相关如何用气泡与热图同时读出？
-dataProfile: 示例示例表 data/exprSet.csv。
-plotFamily: bubble
-language: R
-tags:
-  - R
-  - bubble
-  - correlation
-  - ggplot2
-  - personal-gallery
-packages:
-  - Hmisc
-  - dplyr
-  - ggplot2
-  - tidyr
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles:
-  - data/exprSet.csv
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - data/exprSet.csv
-  - data_schema.yml
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 示例示例表 data/exprSet.csv。
+description: 气泡图加相关性热图。示例表 exprSet.csv。
 files:
   - README.md
   - code/organized.R
@@ -49,30 +19,58 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 126865
-  sha256: 12d6cc8decda30031f49d0b8136735b3fdd145eae694ba10a87797c327fa9047
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 13756
-  sha256: ec4ab49855abd4dfb9696875464fdb79db05d52753dc23cb00d789f86c043218
-  mediaType: image/jpeg
+inputFiles:
+  - data/exprSet.csv
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: bubble-corr-heatmap
+packages:
+  - Hmisc
+  - dplyr
+  - ggplot2
+  - tidyr
+plotFamily: bubble
+preview:
+  bytes: 126865
+  mediaType: image/png
+  path: preview.png
+  sha256: 12d6cc8decda30031f49d0b8136735b3fdd145eae694ba10a87797c327fa9047
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry bubble-corr-heatmap; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: clean_room_transformation
-    note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and
-      machine-local state are excluded.
+  - note: Prepared from the reviewed Local Published entry bubble-corr-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - data/exprSet.csv
+  - data_schema.yml
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 变量间相关如何用气泡与热图同时读出？
+tags:
+  - R
+  - bubble
+  - correlation
+  - ggplot2
+  - personal-gallery
+thumbnail:
+  bytes: 13756
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: ec4ab49855abd4dfb9696875464fdb79db05d52753dc23cb00d789f86c043218
+title: 气泡图加相关性热图
+titleEn: Bubble corr heatmap

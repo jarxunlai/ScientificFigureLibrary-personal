@@ -30,7 +30,7 @@ packages:
   - dplyr
   - ggplot2
   - ragg
-plotFamily: polar_enrichment
+plotFamily: proportion_enrichment
 preview:
   bytes: 812015
   mediaType: image/png
@@ -71,10 +71,12 @@ tags:
   - enrichment-rose
   - ggplot2
   - polar_enrichment
+  - proportion
   - r-plot
   - ragg
   - rose
   - synthetic-example
+  - transcriptomics
 thumbnail:
   bytes: 23440
   mediaType: image/jpeg

@@ -88,6 +88,7 @@ tags:
   - readr
   - scales
   - synthetic-example
+  - transcriptomics
 thumbnail:
   bytes: 43983
   mediaType: image/jpeg

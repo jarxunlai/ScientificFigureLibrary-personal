@@ -32,7 +32,7 @@ packages:
   - ggplot2
   - ragg
   - viridisLite
-plotFamily: model_explainability
+plotFamily: bubble_bar
 preview:
   bytes: 455579
   mediaType: image/png
@@ -68,6 +68,8 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 在连续临床生物标志物风险预测模型中，各特征对输出预测的全局平均绝对贡献（mean(|SHAP|)）有多大，且高/低特征值分别将预测推向正向还是负向？
 tags:
+  - bar
+  - bubble
   - dplyr
   - ggbeeswarm
   - ggplot2

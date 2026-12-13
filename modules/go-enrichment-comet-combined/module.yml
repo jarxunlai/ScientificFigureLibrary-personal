@@ -1,23 +1,23 @@
 application: Compare enrichment strength and contributing-gene counts for several cell clusters on a shared axis.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: A fully synthetic long table with Cluster, Description, Count, pvalue, and -log10(p) fields.
-description: A portable overlay comet plot for pathway enrichment rows across multiple cell clusters.
+description: 用渐变彗星尾长与线宽编码 -log10(pvalue)、圆形彗星头内数字标注基因数 Count，在同一脚本内同时提供多细胞亚群同轴叠加对比版（overlay）与按细胞亚群独立分面版（facet_wrap）。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/enrichment_comet.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/enrichment_comet.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/enrichment_comet.csv
+  - data/enrichment_comet.csv
 language: R
 licenses:
   code: MIT
@@ -25,55 +25,69 @@ licenses:
   documentation: CC BY 4.0
 moduleId: go-enrichment-comet-combined
 packages:
-- dplyr
-- ggforce
-- ggplot2
-- ragg
-- readr
-plotFamily: enrichment_comet_overlay
+  - dplyr
+  - ggforce
+  - ggplot2
+  - ragg
+  - readr
+plotFamily: enrichment
 preview:
   bytes: 300178
   mediaType: image/png
   path: preview.png
   sha256: 088498a20be28cf2b0a0d8c2ccfae045379ab16fac265ecc13ed61720becf67c
 provenance:
-- note: Prepared from the reviewed Local Published entry go-enrichment-comet-combined; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry go-enrichment-comet-combined; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/enrichment_comet.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/enrichment_comet.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 多个肺细胞类型是否共享同一套 GO 生物学过程？
 tags:
-- combined
-- comet
-- enrichment
-- enrichment_comet_overlay
-- go
-- go-enrichment-comet-combined
+  - GO富集
+  - R
+  - combined
+  - comet
+  - comet-plot
+  - enrichment
+  - enrichment_comet_facet
+  - enrichment_comet_overlay
+  - facet
+  - ggforce
+  - ggplot2
+  - go
+  - go-enrichment-comet-combined
+  - go-enrichment-comet-facet
+  - single-cell
+  - 分面
+  - 单细胞
+  - 叠加
+  - 彗星图
+  - 流星图
 thumbnail:
   bytes: 55450
   mediaType: image/jpeg
   path: thumbnail.jpg
   sha256: 03b564ec5ed7f883d41400401c51db89e2b6fff54ee5b30c6fe0c035d55c08af
-title: 单细胞GO富集彗星图（叠加）
-titleEn: Overlay GO enrichment comet plot
+title: 单细胞GO富集彗星图（多群叠加与按群分面双模式）
+titleEn: Single-Cell GO Enrichment Comet Plot (Overlay and Faceted Modes)

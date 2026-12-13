@@ -45,7 +45,7 @@ packages:
   - ggrepel
   - patchwork
   - ragg
-plotFamily: ordination
+plotFamily: embedding
 preview:
   bytes: 477236
   mediaType: image/png
@@ -88,8 +88,10 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 不同植被恢复年限的样方在群落组成上如何分布，哪些土壤梯度与这种排序关联较强，简化模型能否保留主要分布格局？
 tags:
+  - embedding
   - ggplot2
   - ggrepel
+  - microbiome-ecology
   - ordination
   - patchwork
   - r-plot

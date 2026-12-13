@@ -38,7 +38,7 @@ packages:
   - patchwork
   - ragg
   - tidyr
-plotFamily: oncoprint
+plotFamily: manhattan
 preview:
   bytes: 431203
   mediaType: image/png
@@ -79,8 +79,12 @@ scientificQuestion: 肿瘤队列中各信号通路及其驱动基因的体细胞
 tags:
   - clinical
   - clinical-oncoprint
+  - clinical-prognosis
   - dplyr
+  - genome
+  - genomic-variation
   - ggplot2
+  - immune-microenvironment
   - oncoprint
   - patchwork
   - r-plot

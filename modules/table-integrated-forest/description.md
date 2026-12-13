@@ -1,17 +1,19 @@
 # 三种表格森林图
 
-Three table-integrated forest plots
+**English title:** Three table-integrated forest plots
 
-## 科学问题
+## Scientific question
 
 效应量及其不确定性在疾病、人群或细胞群之间如何比较？
 
-**Three table-integrated forest plots**
+## Description
 
-## 应用场景
+效应量及其不确定性在疾病、人群或细胞群之间如何比较？ 分区beta森林图、双人群HR森林图、彩色编号免疫亚群森林图。
+
+## Application
 
 分区beta森林图、双人群HR森林图、彩色编号免疫亚群森林图。
 
-## 输入
+## Data profile
 
 合成示例输入；3个运行期输入表。autoimmune.csv：21行×9列；cancer_hr.csv：40行×8列

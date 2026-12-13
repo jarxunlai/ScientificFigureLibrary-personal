@@ -1,16 +1,22 @@
 # 分组重叠直方图
 
-展示两组模拟连续变量的重叠频数直方图。横轴为模拟数值，纵轴为每个区间的计数；橙色为 Case，蓝色为 Control。
+**English title:** Overlap histogram
 
-## 应用
+## Scientific question
+
+分组分布如何重叠读出？
+
+## Description
+
+用半透明直方图比较 Control 与 Case 的分布。
+
+## Application
 
 展示分组重叠直方图。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据
+## Data profile
 
 脚本内生成两组各 1000 个正态随机数，不是真实表达数据。
-
-仅提供绘图示例；上游分析与科学结论未验证。

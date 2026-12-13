@@ -4,7 +4,7 @@ codeFiles:
   - code/example.R
   - code/organized.R
 dataProfile: A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.
-description: A portable R module for grouped dodged bars of absolute cell counts, using a fully synthetic sample-level count table.
+description: 按细胞亚群总体丰度排序展示单细胞绝对计数并列柱（柱顶标注千分位细胞数）：同一脚本同时支持按实验组汇总对比（Group dodge）与按组内单样本分面展开对比（Sample dodge）。
 files:
   - README.md
   - code/example.R
@@ -29,7 +29,7 @@ packages:
   - forcats
   - ggplot2
   - scales
-plotFamily: grouped_bar
+plotFamily: bar
 preview:
   bytes: 88329
   mediaType: image/png
@@ -61,14 +61,24 @@ requiredFiles:
   - preview.png
   - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: Control 与 HF 各细胞类型的绝对细胞数如何？
 tags:
+  - R
   - absolute-count
+  - bar
   - cell-composition
+  - cell-count
+  - dodged-bar
+  - dodge柱
+  - ggplot2
   - single-cell
+  - 单细胞
+  - 样本异质性
+  - 细胞数
 thumbnail:
   bytes: 32603
   mediaType: image/jpeg
   path: thumbnail.jpg
   sha256: 735f0726d8d2b5764deb3891b3953779c1fec5bd31e324bb0d7e726fa610c884
-title: 分组细胞绝对数 dodge 柱状图
-titleEn: Grouped dodged bars of absolute cell counts
+title: 单细胞分组与样本级细胞绝对数并列柱状图
+titleEn: Grouped and Per-Sample Dodged Single-Cell Count Bar Charts

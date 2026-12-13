@@ -1,15 +1,15 @@
 # 差异表达热图加GO富集组合图
 
-A composite DEG-state heatmap and GO enrichment panel driven by bundled synthetic inputs.
+**English title:** Combined DEG heatmap and GO enrichment panel
+
+## Description
+
+在同一组合视图中联动展示多比较组差异表达状态热图与上下调基因的 GO 功能富集条形图，便于直观对照核心差异基因簇及其富集生物学过程。
 
 ## Application
 
 Present tissue annotations, differential states, module blocks, and pathway bars in one panel.
 
-## Data boundary
+## Data profile
 
-Three synthetic CSV inputs: cell annotations, gene-by-cell regulation states, and GO terms. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Three synthetic CSV inputs: cell annotations, gene-by-cell regulation states, and GO terms.

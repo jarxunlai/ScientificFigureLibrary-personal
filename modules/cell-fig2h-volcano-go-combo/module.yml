@@ -1,25 +1,25 @@
 application: Show fold-change and percentage-difference signals beside a compact directional pathway panel.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
-dataProfile: 'Two example tables: DEG rows with fold-change/percentage fields and GO rows with direction and bar coordinates.'
-description: A cleaned plotting-layer module combining a percentage-difference bubble scatter with directional GO bars.
+  - code/example.R
+  - code/organized.R
+dataProfile: "Two example tables: DEG rows with fold-change/percentage fields and GO rows with direction and bar coordinates."
+description: Cell Fig. 2H 风格的组合绘图模板：左侧是 Percentage Difference × log2FC 气泡散点，右侧是上下调 GO/通路水平条。不是论文数据或原文分析的复现。GitHub/Zenodo 无 Fig. 2H 脚本；微信只公开了 PBMC 入口。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_de.csv
-- data/example_go.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_de.csv
+  - data/example_go.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_de.csv
-- data/example_go.csv
+  - data/example_de.csv
+  - data/example_go.csv
 language: R
 licenses:
   code: MIT
@@ -27,52 +27,60 @@ licenses:
   documentation: CC BY 4.0
 moduleId: cell-fig2h-volcano-go-combo
 packages:
-- dplyr
-- ggplot2
-- grid
-- patchwork
-plotFamily: volcano_go_combo
+  - dplyr
+  - ggplot2
+  - grid
+  - patchwork
+plotFamily: volcano_enrichment
 preview:
   bytes: 297911
   mediaType: image/png
   path: preview.png
   sha256: c5bd179b3c9dbcd5f32077a39e88c8e73d04e4a12434d4dca19fae457e5c484c
 provenance:
-- note: Prepared from the reviewed Local Published entry cell-fig2h-volcano-go-combo; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry cell-fig2h-volcano-go-combo; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_de.csv
-- data/example_go.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_de.csv
+  - data/example_go.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 两组细胞在表达阳性比例差和 log2FC 上如何分离，且上调与下调基因分别富集在哪些 GO/通路？
 tags:
-- cell
-- cell-fig2h-volcano-go-combo
-- combo
-- fig2h
-- go
-- volcano
-- volcano_go_combo
+  - Cell
+  - Fig2H
+  - GO
+  - cell
+  - cell-fig2h-volcano-go-combo
+  - combo
+  - enrichment
+  - fig2h
+  - ggplot2
+  - go
+  - patchwork
+  - percentage-difference
+  - single-cell
+  - volcano
+  - volcano_go_combo
 thumbnail:
   bytes: 72082
   mediaType: image/jpeg

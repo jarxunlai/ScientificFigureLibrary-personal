@@ -1,11 +1,19 @@
 # 南丁格尔玫瑰细胞构成图
 
-适用于以极坐标形式比较各样本的细胞类型构成。
+**English title:** Nightingale rose chart of cell composition
 
-## 数据结构
+## Scientific question
 
-输入是合成的样本级长表，包含 `Sample_ID`、`Group`、`celltype` 和 `n`。数值仅用于展示版式，不代表患者、实验样本、论文数据或科研结论。
+以极坐标形式展示各样本的细胞构成是什么？
 
-## 公开边界
+## Description
 
-模块只分发清洗后的 R 代码、合成 CSV、重新生成的预览和文档。Local Published 中的来源截图、原始作者代码、内部 evidence、receipt、PDF、日志和本机状态均不在分发范围内。
+Control/HF 两个极坐标玫瑰图；半径为比例；≥10% 扇区标注百分比。
+
+## Application
+
+Display per-sample cell-type proportions as faceted polar stacked bars.
+
+## Data profile
+
+A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.

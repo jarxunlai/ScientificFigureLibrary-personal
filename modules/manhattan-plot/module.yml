@@ -1,39 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: manhattan-plot
-title: 曼哈顿图
-titleEn: manhattan plot
-description: 用 CMplot 画曼哈顿图与 QQ 图。canonical preview 由 organized.R 渲染的 Multi-tracks JPEG 转成真 PNG（上一版 preview.png 实际是 JPEG
-  字节，Local Published 无法显示）。示例用包内 pig60K，不是论文 GWAS 结果。
 application: |-
   展示全基因组关联位点的染色体位置与显著性。
 
   - 作为该图类型的 R 代码与布局参考。
   - 在确认前不作为论文结果或上游分析复现。
-scientificQuestion: 显著位点如何沿染色体读出？
-dataProfile: CMplot::pig60K 示例 p 值表，无外部文件。
-plotFamily: manhattan
-language: R
-tags:
-  - CMplot
-  - R
-  - manhattan
-  - personal-gallery
-packages:
-  - CMplot
-  - dplyr
-  - ggplot2
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: CMplot::pig60K 示例 p 值表，无外部文件。
+description: 使用多轨矩形曼哈顿图叠加展示多个性状的全基因组关联位点染色体分布与 -log10(p) 显著性，双阈值线高亮显著遗传变异位点。
 files:
   - README.md
   - code/organized.R
@@ -43,30 +17,55 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 318386
-  sha256: 5962250914387968cc206163cac3e6c710be9c77c4456d55c0f863889d337bc4
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 28486
-  sha256: 1f46e9ed1647f31ec9baabd1be065e1a9036e7ee7b40af1f9f5a33179ea3cc5f
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: manhattan-plot
+packages:
+  - CMplot
+  - dplyr
+  - ggplot2
+plotFamily: manhattan
+preview:
+  bytes: 318386
+  mediaType: image/png
+  path: preview.png
+  sha256: 5962250914387968cc206163cac3e6c710be9c77c4456d55c0f863889d337bc4
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry manhattan-plot; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: clean_room_transformation
-    note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and
-      machine-local state are excluded.
+  - note: Prepared from the reviewed Local Published entry manhattan-plot; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 显著位点如何沿染色体读出？
+tags:
+  - CMplot
+  - R
+  - genome
+  - genomic-variation
+  - manhattan
+  - personal-gallery
+thumbnail:
+  bytes: 28486
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 1f46e9ed1647f31ec9baabd1be065e1a9036e7ee7b40af1f9f5a33179ea3cc5f
+title: 曼哈顿图
+titleEn: Manhattan plot

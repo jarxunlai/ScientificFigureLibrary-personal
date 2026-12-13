@@ -1,16 +1,22 @@
 # 表达定量雷达图
 
-## 需求描述
+**English title:** Expression radar
 
-表达定量雷达图。preview 由 organized.R 渲染。
+## Scientific question
 
-## 应用场景
+多指标表达如何用雷达图对比？
+
+## Description
+
+多指标表达如何用雷达图对比？ 展示多指标表达雷达图。
+
+## Application
 
 展示多指标表达雷达图。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据特征
+## Data profile
 
 示例示例 xlsx。

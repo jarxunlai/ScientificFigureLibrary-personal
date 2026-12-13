@@ -1,23 +1,23 @@
 application: Compare nine niche proportions across a sample series with a stable palette.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Long-form sample-by-niche proportions with patient, ctniche, and Proportion columns.
-description: A 100% stacked-bar module for comparing spatial niche composition across samples.
+description: 复刻空转 27 个样本中 9 个细胞生态位的 100% 堆积柱。样本名对齐期刊；比例为合成。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/niche_proportions.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/niche_proportions.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/niche_proportions.csv
+  - data/niche_proportions.csv
 language: R
 licenses:
   code: MIT
@@ -25,51 +25,57 @@ licenses:
   documentation: CC BY 4.0
 moduleId: nature-spatial-niche-stacked-bar
 packages:
-- dplyr
-- ggplot2
-- ragg
-- readr
-plotFamily: stacked_proportion_bar
+  - dplyr
+  - ggplot2
+  - ragg
+  - readr
+plotFamily: proportion
 preview:
   bytes: 76303
   mediaType: image/png
   path: preview.png
   sha256: 074ac6858e76d14455da31e2f0a50e324631619fc0e769967b64be4b55fa939e
 provenance:
-- note: Prepared from the reviewed Local Published entry nature-spatial-niche-stacked-bar; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry nature-spatial-niche-stacked-bar; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/niche_proportions.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/niche_proportions.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 不同病人区域中 9 个细胞生态位的比例如何变化？
 tags:
-- bar
-- nature
-- nature-spatial-niche-stacked-bar
-- niche
-- spatial
-- stacked
-- stacked_proportion_bar
+  - Nature
+  - R
+  - bar
+  - ggplot2
+  - nature
+  - nature-spatial-niche-stacked-bar
+  - niche
+  - proportion
+  - spatial
+  - spatial-transcriptomics
+  - stacked
+  - stacked bar
+  - stacked_proportion_bar
 thumbnail:
   bytes: 74904
   mediaType: image/jpeg

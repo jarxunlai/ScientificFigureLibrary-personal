@@ -68,6 +68,7 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 不同处理或风险分层组在随访时间轴上的生存概率差异及各时间点在险样本量如何同步呈现？
 tags:
+  - clinical-prognosis
   - ggplot2
   - km
   - km-risk-table

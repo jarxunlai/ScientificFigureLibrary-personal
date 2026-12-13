@@ -1,16 +1,22 @@
 # 堆积与百分比柱状图
 
-## 需求描述
+**English title:** Stacked percent bar
 
-堆积与百分比柱状图。preview 由 organized.R 渲染。
+## Scientific question
 
-## 应用场景
+组成与百分比如何对照？
+
+## Description
+
+组成与百分比如何对照？ 展示堆积柱与百分比柱对照。
+
+## Application
 
 展示堆积柱与百分比柱对照。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据特征
+## Data profile
 
 示例示例或脚本内模拟数据。

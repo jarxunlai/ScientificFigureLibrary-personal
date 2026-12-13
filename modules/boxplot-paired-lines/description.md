@@ -1,16 +1,22 @@
-# 带连线箱线图
+# 配对箱线散点与贝塞尔个体连线图
 
-用配对箱线和个体连线展示模拟处理前后。preview 由 organized.R 渲染；数据为 rnorm 模拟，不是论文结果。
+**English title:** Paired Boxplot with Jittered Points and Bezier Subject Lines
 
-## 应用
+## Scientific question
+
+配对测量的个体变化如何读出？
+
+## Description
+
+在配对前后（Baseline vs Treated / 0M vs 3M）箱线与散点分布上叠加每名个体的平滑三次贝塞尔轨迹连线及配对 Wilcoxon 检验 P 值，直观呈现组水平分布偏移与个体响应方向一致性。
+
+## Application
 
 展示配对箱线与个体连线。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据
+## Data profile
 
 脚本内 rnorm 模拟的配对处理，无外部文件。
-
-仅提供绘图示例；上游分析与科学结论未验证。

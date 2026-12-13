@@ -1,37 +1,11 @@
-schema: figure-library.personal-module.v1
-moduleId: ks-density-histogram
-title: 同义替换率密度直方图
-titleEn: ks density histogram
-description: 在同一 Ks 轴上叠加多对比较的同义替换率分布。数据由 rnorm 模拟 8 列。
 application: |-
   -已有多对 Ks 向量时，用叠加密度比较峰值位置。
   -不适合：还没有 Ks 估计。
-scientificQuestion: 多对比较的同义替换率峰值是否分开？
-dataProfile: 脚本内 rnorm 模拟 8 列。无外部表。
-plotFamily: density_histogram
-language: R
-tags:
-  - Ks
-  - R
-  - density
-  - ggplot2
-  - histogram
-packages:
-  - dplyr
-  - ggplot2
-  - ragg
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 脚本内 rnorm 模拟 8 列。无外部表。
+description: 在同一 Ks 轴上叠加多对比较的同义替换率分布。
 files:
   - README.md
   - code/organized.R
@@ -41,30 +15,55 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 49187
-  sha256: cca091609e6c02548487c37a544527b6117b0b8070ecb2fd9a451e1407ebea15
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 8380
-  sha256: b2e6b4c705004140d8e92bdfa9f08f0f877937f07c84ae64bcb2cc0c13b28949
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: ks-density-histogram
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+plotFamily: distribution
+preview:
+  bytes: 49187
+  mediaType: image/png
+  path: preview.png
+  sha256: cca091609e6c02548487c37a544527b6117b0b8070ecb2fd9a451e1407ebea15
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry ks-density-histogram; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: authorized_adaptation
-    note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship.
-      Only the declared public files are included.
+  - note: Prepared from the reviewed Local Published entry ks-density-histogram; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship. Only the declared public files are included.
+    type: authorized_adaptation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 多对比较的同义替换率峰值是否分开？
+tags:
+  - Ks
+  - R
+  - density
+  - distribution
+  - ggplot2
+  - histogram
+thumbnail:
+  bytes: 8380
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: b2e6b4c705004140d8e92bdfa9f08f0f877937f07c84ae64bcb2cc0c13b28949
+title: 同义替换率密度直方图
+titleEn: Ks density histogram

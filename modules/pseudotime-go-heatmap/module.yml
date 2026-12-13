@@ -34,7 +34,7 @@ packages:
   - dplyr
   - ggplot2
   - ragg
-plotFamily: pseudotime_heatmap
+plotFamily: heatmap
 preview:
   bytes: 637929
   mediaType: image/png
@@ -81,6 +81,7 @@ tags:
   - pseudotime_heatmap
   - r-plot
   - ragg
+  - single-cell
   - synthetic-example
 thumbnail:
   bytes: 30130

@@ -36,7 +36,7 @@ packages:
   - patchwork
   - ragg
   - tidyr
-plotFamily: clinical_timeline
+plotFamily: timeline
 preview:
   bytes: 259536
   mediaType: image/png
@@ -74,6 +74,7 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 在多线序贯治疗队列中，每位患者的治疗持续时间、中间桥接方案、最佳疗效、停药原因及持续治疗状态如何与其基线临床和分子亚型特征对齐展示？
 tags:
+  - clinical-prognosis
   - clinical_timeline
   - dplyr
   - ggplot2
@@ -83,6 +84,7 @@ tags:
   - swimmer
   - synthetic-example
   - tidyr
+  - timeline
   - treatment
   - treatment-swimmer
 thumbnail:

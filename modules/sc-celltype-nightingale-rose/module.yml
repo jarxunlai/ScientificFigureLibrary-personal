@@ -4,7 +4,7 @@ codeFiles:
   - code/example.R
   - code/organized.R
 dataProfile: A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.
-description: A portable R module for nightingale rose chart of cell composition, using a fully synthetic sample-level count table.
+description: Control/HF 两个极坐标玫瑰图；半径为比例；≥10% 扇区标注百分比。
 files:
   - README.md
   - code/example.R
@@ -29,7 +29,7 @@ packages:
   - forcats
   - ggplot2
   - scales
-plotFamily: polar_bar
+plotFamily: proportion
 preview:
   bytes: 220348
   mediaType: image/png
@@ -61,10 +61,18 @@ requiredFiles:
   - preview.png
   - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 以极坐标形式展示各样本的细胞构成是什么？
 tags:
+  - R
   - cell-composition
+  - ggplot2
   - polar-chart
+  - proportion
   - single-cell
+  - 单细胞
+  - 南丁格尔玫瑰
+  - 极坐标
+  - 细胞比例
 thumbnail:
   bytes: 59549
   mediaType: image/jpeg

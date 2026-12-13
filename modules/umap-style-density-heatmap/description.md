@@ -1,15 +1,19 @@
 # 暗夜密度热力UMAP
 
-A dark-background density UMAP with white cluster ellipses and direct labels.
+**English title:** Dark magma density UMAP
+
+## Scientific question
+
+细胞在 UMAP 上的密度热点与簇边界如何？
+
+## Description
+
+magma 密度热力图 + 白色虚线边界与标签。
 
 ## Application
 
 Show density hotspots and cluster boundaries in a single-cell embedding.
 
-## Data boundary
+## Data profile
 
-Synthetic cell-level coordinates with cell, UMAP_1, UMAP_2, celltype, and group columns. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Synthetic cell-level coordinates with cell, UMAP_1, UMAP_2, celltype, and group columns.

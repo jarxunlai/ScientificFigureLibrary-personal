@@ -1,15 +1,19 @@
 # 编号加侧边图例UMAP
 
-A numbered UMAP with a side legend that reports cell counts for each cluster.
+**English title:** Numbered UMAP with count legend
+
+## Scientific question
+
+各细胞类型的 UMAP 位置与细胞数是什么？
+
+## Description
+
+簇编号 + 右侧带细胞数的图例。原文 SCP::CellDimPlot；整理版用 ggplot 复刻信息密度。
 
 ## Application
 
 Keep a dense embedding readable with compact numeric labels and counts.
 
-## Data boundary
+## Data profile
 
-Synthetic cell-level UMAP coordinates and cell-type labels. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Synthetic cell-level UMAP coordinates and cell-type labels.

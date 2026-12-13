@@ -1,23 +1,23 @@
 application: Show broad cell-type territories around subclusters in a synthetic embedding.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic cell-level coordinates with subcluster and main-cell-type columns.
-description: A UMAP module with colored main-type hull outlines, subcluster labels, and a compact coordinate cue.
+description: 用 ggunchull::stat_unchull 按大群画虚线非凸包，点按亚群着色，同时标注亚群编号与大群名，左下角 tidydr 小箭头轴。代码为线性脚本，无自写绘图函数。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_umap.csv
+  - data/example_umap.csv
 language: R
 licenses:
   code: MIT
@@ -25,53 +25,59 @@ licenses:
   documentation: CC BY 4.0
 moduleId: umap-unchull-main-type-circles
 packages:
-- dplyr
-- ggplot2
-- ggrepel
-- ggunchull
-- grid
-- tidydr
-plotFamily: umap_hulls
+  - dplyr
+  - ggplot2
+  - ggrepel
+  - ggunchull
+  - grid
+  - tidydr
+plotFamily: embedding
 preview:
   bytes: 215610
   mediaType: image/png
   path: preview.png
   sha256: d77680ef2f415d92adc15013fc0bbcafb0d74c52109f620229f2530a2c1136e9
 provenance:
-- note: Prepared from the reviewed Local Published entry umap-unchull-main-type-circles; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry umap-unchull-main-type-circles; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 如何在 UMAP 上同时显示亚群点色与编号，并用虚线非凸包把大群轮廓圈出来。
 tags:
-- circles
-- main
-- type
-- umap
-- umap-unchull-main-type-circles
-- umap_hulls
-- unchull
+  - R
+  - circles
+  - embedding
+  - ggplot2
+  - ggunchull
+  - main
+  - single-cell
+  - tidydr
+  - type
+  - umap
+  - umap-unchull-main-type-circles
+  - umap_hulls
+  - unchull
 thumbnail:
   bytes: 55085
   mediaType: image/jpeg

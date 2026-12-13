@@ -82,6 +82,7 @@ tags:
   - r-plot
   - ragg
   - readr
+  - single-cell
   - synthetic-example
 thumbnail:
   bytes: 54009

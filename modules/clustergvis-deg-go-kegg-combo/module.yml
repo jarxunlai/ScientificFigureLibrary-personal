@@ -1,27 +1,27 @@
 application: Present cluster-level expression patterns, marker genes, and pathway annotations in one composite panel.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic Z-score and pathway tables are bundled as reproducible example inputs for the plotting layer.
-description: A ComplexHeatmap module showing clustered synthetic expression patterns with GO and KEGG text annotations.
+description: ClusterGVis visCluster(plotType=both) 风格的 DEG 聚类热图：左侧 cluster 中位折线与灰色梯形连接，中间 14 列 WT_control/KRAS_G12D Z-score 热图（行顺序 C3/C1/C4/C2），右侧 cluster 色条加 GO 与 KEGG 彩色文本。绘图层用 ComplexHeatmap 复刻版式；。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/go_terms.csv
-- data/kegg_terms.csv
-- data/synthetic_zscore.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/go_terms.csv
+  - data/kegg_terms.csv
+  - data/synthetic_zscore.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/go_terms.csv
-- data/kegg_terms.csv
-- data/synthetic_zscore.csv
+  - data/go_terms.csv
+  - data/kegg_terms.csv
+  - data/synthetic_zscore.csv
 language: R
 licenses:
   code: MIT
@@ -29,57 +29,68 @@ licenses:
   documentation: CC BY 4.0
 moduleId: clustergvis-deg-go-kegg-combo
 packages:
-- ComplexHeatmap
-- circlize
-- dplyr
-- grid
-- ragg
-- readr
-- scales
-- tibble
-plotFamily: clustered_heatmap_annotation
+  - ComplexHeatmap
+  - circlize
+  - dplyr
+  - grid
+  - ragg
+  - readr
+  - scales
+  - tibble
+plotFamily: heatmap_enrichment
 preview:
   bytes: 188422
   mediaType: image/png
   path: preview.png
   sha256: a69e67339f78d170f1abd3581bcf0f5a2a4645558d385f08eb637424b3232ed4
 provenance:
-- note: Prepared from the reviewed Local Published entry clustergvis-deg-go-kegg-combo; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry clustergvis-deg-go-kegg-combo; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/go_terms.csv
-- data/kegg_terms.csv
-- data/synthetic_zscore.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/go_terms.csv
+  - data/kegg_terms.csv
+  - data/synthetic_zscore.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: KRAS_G12D 相对 WT 的显著 DEG 按表达模式聚成哪几类，每类对应什么 GO/KEGG 功能？本条目只复刻该版式，不证明该生物学结论。
 tags:
-- clustered_heatmap_annotation
-- clustergvis
-- clustergvis-deg-go-kegg-combo
-- combo
-- deg
-- go
-- kegg
+  - ClusterGVis
+  - ComplexHeatmap
+  - DEG
+  - GO
+  - KEGG
+  - RNA-seq
+  - clustered_heatmap_annotation
+  - clustergvis
+  - clustergvis-deg-go-kegg-combo
+  - combo
+  - deg
+  - enrichment
+  - go
+  - heatmap
+  - k-means
+  - kegg
+  - transcriptomics
+  - visCluster
 thumbnail:
   bytes: 69345
   mediaType: image/jpeg

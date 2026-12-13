@@ -1,23 +1,23 @@
 application: Compare differential-gene counts across three time points and cell-type groups.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic cell-type rows with SNI_3day, SNI_3week, SNI_3month, and Group columns.
-description: A three-time-point grouped DEG bar layout with color-coded cell-type classes.
+description: 复刻清同趣科研 2026-03-19 文中的 Nature 风格三时间点 DEG 条形图：23 个皮层细胞类型在 SNI 3 天 / 3 周 / 3 月的 DEG 计数。数据从微信文章表格抄录，不是原文单细胞分析复现。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/DEGs.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/DEGs.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/DEGs.csv
+  - data/DEGs.csv
 language: R
 licenses:
   code: MIT
@@ -25,49 +25,57 @@ licenses:
   documentation: CC BY 4.0
 moduleId: nature-deg-grouped-barplot
 packages:
-- ggplot2
-- ragg
-- readr
-plotFamily: grouped_deg_bar
+  - ggplot2
+  - ragg
+  - readr
+plotFamily: bar
 preview:
   bytes: 139600
   mediaType: image/png
   path: preview.png
   sha256: 3cee381a91aeacd056947265ef3293f2d86ae616bc78bbfaae0a93380df4ec60
 provenance:
-- note: Prepared from the reviewed Local Published entry nature-deg-grouped-barplot; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry nature-deg-grouped-barplot; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/DEGs.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/DEGs.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 神经损伤后不同皮层细胞类型的 DEG 计数如何随 3 天 / 3 周 / 3 月变化？
 tags:
-- barplot
-- deg
-- grouped
-- grouped_deg_bar
-- nature
-- nature-deg-grouped-barplot
+  - DEG
+  - Nature
+  - R
+  - SNI
+  - bar
+  - barplot
+  - cell type
+  - deg
+  - ggplot2
+  - grouped
+  - grouped_deg_bar
+  - nature
+  - nature-deg-grouped-barplot
+  - single-cell
 thumbnail:
   bytes: 79306
   mediaType: image/jpeg

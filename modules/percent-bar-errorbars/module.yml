@@ -1,39 +1,11 @@
-schema: figure-library.personal-module.v1
-moduleId: percent-bar-errorbars
-title: 百分比堆积柱加误差棒
-titleEn: percent bar errorbars
-description: 展示 30 个样本的三组分祖先比例。均值和标准差每次运行都会变。
 application: |-
   -已有多样本祖先成分计数时，用 100% 堆积柱加误差棒。
   -不适合把误差棒解释成 ADMIXTURE SE。
-scientificQuestion: 30 个样本的三组分祖先比例如何变化？
-dataProfile: 30 样本 × A/B/C 由 sample() 生成。
-plotFamily: percent_bar
-language: R
-tags:
-  - R
-  - ancestry
-  - errorbar
-  - ggplot2
-  - percent
-  - stacked-bar
-packages:
-  - dplyr
-  - ggplot2
-  - ragg
-  - tidyr
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 30 样本 × A/B/C 由 sample() 生成。
+description: 展示 30 个样本的三组分祖先比例。均值和标准差每次运行都会变。
 files:
   - README.md
   - code/organized.R
@@ -43,30 +15,57 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 81541
-  sha256: daaeffd1f590680df9454e7c01eb897249ddfa7c050ea998c1afa80ca126d210
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 20144
-  sha256: 165bba5c4e6fd096940b83e9d74e39fc99a04f7dcbfeecfb13a192bced142125
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: percent-bar-errorbars
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+  - tidyr
+plotFamily: proportion
+preview:
+  bytes: 81541
+  mediaType: image/png
+  path: preview.png
+  sha256: daaeffd1f590680df9454e7c01eb897249ddfa7c050ea998c1afa80ca126d210
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry percent-bar-errorbars; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: authorized_adaptation
-    note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship.
-      Only the declared public files are included.
+  - note: Prepared from the reviewed Local Published entry percent-bar-errorbars; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship. Only the declared public files are included.
+    type: authorized_adaptation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 30 个样本的三组分祖先比例如何变化？
+tags:
+  - R
+  - ancestry
+  - errorbar
+  - ggplot2
+  - percent
+  - proportion
+  - stacked-bar
+thumbnail:
+  bytes: 20144
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 165bba5c4e6fd096940b83e9d74e39fc99a04f7dcbfeecfb13a192bced142125
+title: 百分比堆积柱加误差棒
+titleEn: Percent bar errorbars

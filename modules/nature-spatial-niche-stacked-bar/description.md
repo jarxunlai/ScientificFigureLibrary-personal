@@ -1,15 +1,19 @@
 # Nature同款空转生态位堆积柱
 
-A 100% stacked-bar module for comparing spatial niche composition across samples.
+**English title:** Nature-style spatial niche stacked bar
+
+## Scientific question
+
+不同病人区域中 9 个细胞生态位的比例如何变化？
+
+## Description
+
+复刻空转 27 个样本中 9 个细胞生态位的 100% 堆积柱。样本名对齐期刊；比例为合成。
 
 ## Application
 
 Compare nine niche proportions across a sample series with a stable palette.
 
-## Data boundary
+## Data profile
 
-Long-form sample-by-niche proportions with patient, ctniche, and Proportion columns. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Long-form sample-by-niche proportions with patient, ctniche, and Proportion columns.

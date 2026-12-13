@@ -1,42 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: tile-heatmap
-title: 方块热图
-titleEn: tile heatmap
-description: 方块热图。preview 由 organized.R 渲染。
 application: |-
   展示矩阵值的方块热图布局。
 
   - 作为该图类型的 R 代码与布局参考。
   - 在确认前不作为论文结果或上游分析复现。
-scientificQuestion: 矩阵中的值如何用方块热图读出？
-dataProfile: 示例示例或脚本内模拟数据。
-plotFamily: heatmap
-language: R
-tags:
-  - R
-  - ggplot2
-  - heatmap
-  - personal-gallery
-packages:
-  - dplyr
-  - ggplot2
-  - ggtext
-  - grid
-  - patchwork
-  - png
-  - tidyr
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 示例示例或脚本内模拟数据。
+description: 矩阵中的值如何用方块热图读出？ 展示矩阵值的方块热图布局。
 files:
   - README.md
   - code/organized.R
@@ -46,30 +17,57 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 65951
-  sha256: b6aef4c47f5c3c26a1ab74ae23537136ffa5a90621e4250d3ae4f0a59d3c153d
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 26358
-  sha256: b630900451dd6ec12414e749fe34bd44862d266ac4ea7dd8465620093224d2e1
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: tile-heatmap
+packages:
+  - dplyr
+  - ggplot2
+  - ggtext
+  - grid
+  - patchwork
+  - png
+  - tidyr
+plotFamily: heatmap
+preview:
+  bytes: 65951
+  mediaType: image/png
+  path: preview.png
+  sha256: b6aef4c47f5c3c26a1ab74ae23537136ffa5a90621e4250d3ae4f0a59d3c153d
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry tile-heatmap; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: clean_room_transformation
-    note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and
-      machine-local state are excluded.
+  - note: Prepared from the reviewed Local Published entry tile-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 矩阵中的值如何用方块热图读出？
+tags:
+  - R
+  - ggplot2
+  - heatmap
+  - personal-gallery
+thumbnail:
+  bytes: 26358
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: b630900451dd6ec12414e749fe34bd44862d266ac4ea7dd8465620093224d2e1
+title: 方块热图
+titleEn: Tile heatmap

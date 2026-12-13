@@ -1,42 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: fold-change-significance-heatmap
-title: 显著性星号倍数变化热图
-titleEn: Fold-change heatmap with significance stars
-description: "**Fold-change heatmap with significance stars**"
-scientificQuestion: 不同处理对代谢物的效应方向、幅度与显著性如何共同呈现？
 application: |-
   代谢组或扰动实验的倍数变化；行分类、对数色标与逐格星号。
 
   输入、绘图步骤与配色均在 `code/organized.R` 中；数据来源和执行边界见 `provenance.json`。
-dataProfile: 合成示例输入；1个运行期输入表。fold_changes.csv：320行×6列
-plotFamily: heatmap
-language: R
-tags:
-  - heatmap
-  - synthetic-example
-  - wechat-visual-recreation
-packages:
-  - ggplot2
-  - ragg
-  - scales
+canonicalCode: code/organized.R
 codeFiles:
   - code/export.R
   - code/organized.R
-inputFiles:
-  - data/fold_changes.csv
-canonicalCode: code/organized.R
-requiredFiles:
-  - LICENSE-CODE.txt
-  - LICENSE-CONTENT.txt
-  - README.md
-  - code/export.R
-  - code/organized.R
-  - data/fold_changes.csv
-  - data_schema.yml
-  - description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 合成示例输入；1个运行期输入表。fold_changes.csv：320行×6列
+description: 不同处理对代谢物的效应方向、幅度与显著性如何共同呈现？ 代谢组或扰动实验的倍数变化；行分类、对数色标与逐格星号。
 files:
   - LICENSE-CODE.txt
   - LICENSE-CONTENT.txt
@@ -50,43 +21,70 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 121157
-  sha256: f3af1a4df5319b2dc1a7965e2dbe054f773989b0b0f0875e012f67db35acc29d
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 19684
-  sha256: 0f4d1eca1d9fd3091c454ecc45eba19e5435e3766536944353ed8770cf315f5b
-  mediaType: image/jpeg
+inputFiles:
+  - data/fold_changes.csv
+language: R
 licenses:
   code: MIT
   content: CC BY 4.0
   documentation: CC BY 4.0
+moduleId: fold-change-significance-heatmap
+packages:
+  - ggplot2
+  - ragg
+  - scales
+plotFamily: heatmap
+preview:
+  bytes: 121157
+  mediaType: image/png
+  path: preview.png
+  sha256: f3af1a4df5319b2dc1a7965e2dbe054f773989b0b0f0875e012f67db35acc29d
+provenance:
+  - note: Prepared from the reviewed plotting template fold-change-significance-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - type: visual_inspiration
+    url: https://mp.weixin.qq.com/s?__biz=MzkxNDcwNzY2NQ==&mid=2247484165&idx=1&sn=74445c6a6a90a659e0f7330c490ead99&chksm=c16b06bbf61c8fad20dd10f92922a55f92e361ec8e1fc980a70d9483c517c24ea494881af5f8#rd
+  - note: All distributed inputs are synthetic plotting examples; not original experimental data or paper results.
+    type: synthetic_data
+  - note: The portable code and declared dependencies were actually run against the distributed inputs, producing 1 independently saved PNGs and paired runtime PDFs. Scientific validation was not assessed.
+    type: public_package_execution
+  - grade: close
+    nextStep: 使用同一示例FC/SE重算星号；如需原结果，替换为作者核受体响应表。
+    remainingDifferences: 八列恢复FXR/VDR/CAR-3/PXR/AHR/PPARA/PPARD/PPARG，类别分隔和色阶保留；值与星号为合成。
+    type: source_fidelity
+  - note: Third-party original code and source images, PDFs, raw logs, receipts, private data and machine-local state are not included or relicensed.
+    type: public_boundary
 publisher:
-  reviewStatus: approved
-  executionStatus: passed
-  executionScope: synthetic_data
   evidence:
     - README.md
     - data_schema.yml
     - preview.png
-provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed plotting template fold-change-significance-heatmap; internal Library state is not
-      distributed.
-  - type: visual_inspiration
-    url: https://mp.weixin.qq.com/s?__biz=MzkxNDcwNzY2NQ==&mid=2247484165&idx=1&sn=74445c6a6a90a659e0f7330c490ead99&chksm=c16b06bbf61c8fad20dd10f92922a55f92e361ec8e1fc980a70d9483c517c24ea494881af5f8#rd
-  - type: synthetic_data
-    note: All distributed inputs are synthetic plotting examples; not original experimental data or paper results.
-  - type: public_package_execution
-    note: The portable code and declared dependencies were actually run against the distributed inputs, producing 1
-      independently saved PNGs and paired runtime PDFs. Scientific validation was not assessed.
-  - type: source_fidelity
-    grade: close
-    remainingDifferences: 八列恢复FXR/VDR/CAR-3/PXR/AHR/PPARA/PPARD/PPARG，类别分隔和色阶保留；值与星号为合成。
-    nextStep: 使用同一示例FC/SE重算星号；如需原结果，替换为作者核受体响应表。
-  - type: public_boundary
-    note: Third-party original code and source images, PDFs, raw logs, receipts, private data and machine-local state are
-      not included or relicensed.
+  executionScope: synthetic_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - LICENSE-CODE.txt
+  - LICENSE-CONTENT.txt
+  - README.md
+  - code/export.R
+  - code/organized.R
+  - data/fold_changes.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 不同处理对代谢物的效应方向、幅度与显著性如何共同呈现？
+tags:
+  - heatmap
+  - synthetic-example
+  - transcriptomics
+  - wechat-visual-recreation
+thumbnail:
+  bytes: 19684
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 0f4d1eca1d9fd3091c454ecc45eba19e5435e3766536944353ed8770cf315f5b
+title: 显著性星号倍数变化热图
+titleEn: Fold-change heatmap with significance stars

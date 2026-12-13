@@ -1,49 +1,9 @@
-schema: figure-library.personal-module.v1
-moduleId: nature-2022-fig2a-gcc-overview
-title: 海洋微生物 BGC 的 GCC 新颖性与组成概览
-titleEn: nature 2022 fig2a gcc overview
-description: Paoli et al. Nature 2022 Fig.2a independent local-private reference. GCC tree plus genome type, phylum, BGC
-  class, count, prevalence and RefSeq novelty rings. Upstream assembly/binning/antiSMASH/BiG-SLICE not rerun; final
-  author reroot/leaf order unavailable.
 application: 未单独记录。此历史模板尚未提供独立应用场景。
-scientificQuestion: How are ocean BGC novelty and composition distributed across GCCs, host genome sources, phyla and prevalence?
-dataProfile: 151 GCC; 17,689 representative BGC; six entry-local CSV/Newick inputs.
-plotFamily: circular_hierarchical_annotation
-language: R
-tags:
-  - BGC
-  - Fig.2a
-  - GCC
-  - Nature
-  - private_reference
-packages:
-  - ape
-  - dplyr
-  - ggplot2
-  - patchwork
-  - ragg
-  - scales
-  - tidyr
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles:
-  - data/gcc-class.csv
-  - data/gcc-phylum.csv
-  - data/gcc-summary.csv
-  - data/tree-params.csv
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - data/gcc-class.csv
-  - data/gcc-phylum.csv
-  - data/gcc-summary.csv
-  - data/tree-params.csv
-  - data_schema.yml
-  - description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 151 GCC; 17,689 representative BGC; six entry-local CSV/Newick inputs.
+description: Paoli et al. Nature 2022 Fig.2a independent local-private reference. GCC tree plus genome type, phylum, BGC class, count, prevalence and RefSeq novelty rings. Upstream assembly/binning/antiSMASH/BiG-SLICE not rerun; final author reroot/leaf order unavailable.
 files:
   - README.md
   - code/organized.R
@@ -57,32 +17,70 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 490766
-  sha256: c9053f3cfbd62bbe45a6953698e7f9266ce2ba2892785a294b9ef7f7b2c65ac6
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 23293
-  sha256: 869c4bd2d3406ca9e1c759ecf451838209c463b07a2e70caf6280584fc48fe0c
-  mediaType: image/jpeg
+inputFiles:
+  - data/gcc-class.csv
+  - data/gcc-phylum.csv
+  - data/gcc-summary.csv
+  - data/tree-params.csv
+language: R
 licenses:
   code: MIT
   content: CC BY 4.0
   documentation: CC BY 4.0
+moduleId: nature-2022-fig2a-gcc-overview
+packages:
+  - ape
+  - dplyr
+  - ggplot2
+  - patchwork
+  - ragg
+  - scales
+  - tidyr
+plotFamily: tree_circular
+preview:
+  bytes: 490766
+  mediaType: image/png
+  path: preview.png
+  sha256: c9053f3cfbd62bbe45a6953698e7f9266ce2ba2892785a294b9ef7f7b2c65ac6
+provenance:
+  - note: Prepared from the reviewed Local Published entry nature-2022-fig2a-gcc-overview; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
-  reviewStatus: approved
-  executionStatus: passed
-  executionScope: real_data
   evidence:
     - preview.png
-provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry nature-2022-fig2a-gcc-overview; internal Library state is not
-      distributed.
-  - type: synthetic_data
-    note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  - type: clean_room_transformation
-    note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and
-      machine-local state are excluded.
+  executionScope: real_data
+  executionStatus: passed
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - data/gcc-class.csv
+  - data/gcc-phylum.csv
+  - data/gcc-summary.csv
+  - data/tree-params.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: How are ocean BGC novelty and composition distributed across GCCs, host genome sources, phyla and prevalence?
+tags:
+  - BGC
+  - Fig.2a
+  - GCC
+  - Nature
+  - circular
+  - microbiome-ecology
+  - tree
+thumbnail:
+  bytes: 23293
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 869c4bd2d3406ca9e1c759ecf451838209c463b07a2e70caf6280584fc48fe0c
+title: 海洋微生物 BGC 的 GCC 新颖性与组成概览
+titleEn: Nature 2022 fig2a gcc overview

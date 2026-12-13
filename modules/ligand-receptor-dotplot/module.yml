@@ -34,7 +34,7 @@ packages:
   - ragg
   - readr
   - scales
-plotFamily: dotplot
+plotFamily: bubble
 preview:
   bytes: 450471
   mediaType: image/png
@@ -71,6 +71,7 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 在不同细胞发送-接收配对之间，关键配体-受体轴的标准化表达强度与统计显著性如何分布并区分双向信号方向？
 tags:
+  - bubble
   - dotplot
   - dplyr
   - ggplot2
@@ -81,6 +82,7 @@ tags:
   - readr
   - receptor
   - scales
+  - single-cell
   - synthetic-example
 thumbnail:
   bytes: 55138

@@ -1,15 +1,19 @@
 # 黑边颗粒风UMAP
 
-A marker UMAP with black outlines, cluster labels, and a compact bottom legend.
+**English title:** Black-stroke granule UMAP
+
+## Scientific question
+
+黑边颗粒风格下各细胞类型如何分布？
+
+## Description
+
+shape=21 黑边颗粒质感，簇上描边标签，底部图例。原文 SCpubr 风格；整理版补了原文缺失的 label_df。
 
 ## Application
 
 Emphasize point boundaries and preserve cluster identity in a dense embedding.
 
-## Data boundary
+## Data profile
 
-Synthetic cell-level UMAP coordinates and cell-type labels. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Synthetic cell-level UMAP coordinates and cell-type labels.

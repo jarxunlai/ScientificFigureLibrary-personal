@@ -1,16 +1,22 @@
 # 共定位矩阵散点柱状注释
 
-## 需求描述
+**English title:** Colocalization matrix
 
-共定位矩阵散点柱状注释。preview 由 organized.R 渲染。
+## Scientific question
 
-## 应用场景
+共定位矩阵如何读出？
+
+## Description
+
+共定位矩阵如何读出？ 展示共定位矩阵散点与柱状注释。
+
+## Application
 
 展示共定位矩阵散点与柱状注释。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据特征
+## Data profile
 
 示例示例 xlsx/csv。

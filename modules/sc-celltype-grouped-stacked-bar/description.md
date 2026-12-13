@@ -1,11 +1,19 @@
-# 分组堆叠柱状细胞构成图
+# 单细胞分组细胞构成比例图（堆叠柱与水平百分比条）
 
-适用于比较各组的细胞类型比例构成。
+**English title:** Single-Cell Group Composition (100% Stacked Bar and Horizontal Fraction Bars)
 
-## 数据结构
+## Scientific question
 
-输入是合成的样本级长表，包含 `Sample_ID`、`Group`、`celltype` 和 `n`。数值仅用于展示版式，不代表患者、实验样本、论文数据或科研结论。
+Control 与 HF 的总体细胞构成如何？
 
-## 公开边界
+## Description
 
-模块只分发清洗后的 R 代码、合成 CSV、重新生成的预览和文档。Local Published 中的来源截图、原始作者代码、内部 evidence、receipt、PDF、日志和本机状态均不在分发范围内。
+展示不同实验组间单细胞亚群构成比例变化：脚本同时提供 100% 竖向堆叠构成柱（直观呈现总体份额）与分面水平百分比标注条（右侧精确标注各亚群百分比数值，便于对比稀有亚群）。
+
+## Application
+
+Compare group-level cell composition with normalized stacked bars.
+
+## Data profile
+
+A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.

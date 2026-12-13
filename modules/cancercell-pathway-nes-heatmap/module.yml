@@ -1,23 +1,23 @@
 application: Compare pathway NES values across A–D subtypes with category annotations and significance marks.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: A pathway table with Pathway, Category, A, B, C, D, and significance-marker columns.
-description: A portable ComplexHeatmap module for comparing pathway normalized enrichment scores across four subtypes.
+description: 按微信作者 ComplexHeatmap 代码绘制通路 NES 热图（A–D 亚型）。注释色用 ggsci 近似。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/pathway_nes.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/pathway_nes.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/pathway_nes.csv
+  - data/pathway_nes.csv
 language: R
 licenses:
   code: MIT
@@ -25,12 +25,12 @@ licenses:
   documentation: CC BY 4.0
 moduleId: cancercell-pathway-nes-heatmap
 packages:
-- ComplexHeatmap
-- circlize
-- ggsci
-- grid
-- readr
-- tibble
+  - ComplexHeatmap
+  - circlize
+  - ggsci
+  - grid
+  - readr
+  - tibble
 plotFamily: heatmap
 preview:
   bytes: 160125
@@ -38,38 +38,43 @@ preview:
   path: preview.png
   sha256: 3a4134da5e4a5eab8e243e8b653b0edd639aa24936b10fca4be7dbba6cc02834
 provenance:
-- note: Prepared from the reviewed Local Published entry cancercell-pathway-nes-heatmap; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry cancercell-pathway-nes-heatmap; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/pathway_nes.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/pathway_nes.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: A–D 亚型在细胞周期、代谢、免疫和信号通路上的 NES 如何分区？
 tags:
-- cancercell
-- cancercell-pathway-nes-heatmap
-- heatmap
-- nes
-- pathway
+  - Cancer Cell
+  - ComplexHeatmap
+  - NES
+  - R
+  - cancercell
+  - cancercell-pathway-nes-heatmap
+  - heatmap
+  - nes
+  - pathway
+  - transcriptomics
 thumbnail:
   bytes: 83448
   mediaType: image/jpeg

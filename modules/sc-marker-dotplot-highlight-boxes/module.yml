@@ -1,23 +1,23 @@
 application: Compare marker expression across named cell clusters while emphasizing selected cluster blocks.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: A DotPlot-style table with avg.exp, pct.exp, features.plot, id, and avg.exp.scaled columns.
-description: A marker dot plot with expression color, percent-expressed size, and three highlighted cluster regions.
+description: "对照 Nat Immunol 2026 Fig.1b：11 个命名胸腺 DC cluster、23 个基因、三个黑框标 cDC1/cDC2/aDC。字体 Arial；公开预览改为 Archive Linux 沙箱重绘 PNG（PR #32 artifact SHA-256 c32bed9ea0c069c39515113953827d192c1ffe93cbbe3a8e65e583a3247e44bb）。"
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/dotplot_dt.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/dotplot_dt.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/dotplot_dt.csv
+  - data/dotplot_dt.csv
 language: R
 licenses:
   code: MIT
@@ -25,51 +25,57 @@ licenses:
   documentation: CC BY 4.0
 moduleId: sc-marker-dotplot-highlight-boxes
 packages:
-- ggplot2
-- ragg
-- readr
-plotFamily: marker_dotplot
+  - ggplot2
+  - ragg
+  - readr
+plotFamily: bubble
 preview:
   bytes: 242049
   mediaType: image/png
   path: preview.png
   sha256: e0a2b30dbff88447f665cc35c08fffb53d3d34d68aef3a206c1fc24261745897
 provenance:
-- note: Prepared from the reviewed Local Published entry sc-marker-dotplot-highlight-boxes; internal Library state is not
-    distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry sc-marker-dotplot-highlight-boxes; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/dotplot_dt.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/dotplot_dt.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 胸腺 cDC1/cDC2/aDC 亚群的 marker 组合如何用加框气泡图标出？
 tags:
-- boxes
-- dotplot
-- highlight
-- marker
-- marker_dotplot
-- sc
-- sc-marker-dotplot-highlight-boxes
+  - Nat Immunol
+  - R
+  - boxes
+  - bubble
+  - dotplot
+  - ggplot2
+  - highlight
+  - immune-microenvironment
+  - marker
+  - marker_dotplot
+  - sc
+  - sc-marker-dotplot-highlight-boxes
+  - single-cell
+  - thymic DC
 thumbnail:
   bytes: 90086
   mediaType: image/jpeg

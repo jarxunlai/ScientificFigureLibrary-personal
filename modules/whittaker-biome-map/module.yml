@@ -34,7 +34,7 @@ packages:
   - ggplot2
   - patchwork
   - ragg
-plotFamily: map_ecology
+plotFamily: scatter
 preview:
   bytes: 728452
   mediaType: image/png
@@ -76,9 +76,11 @@ tags:
   - ggplot2
   - map
   - map_ecology
+  - microbiome-ecology
   - patchwork
   - r-plot
   - ragg
+  - scatter
   - synthetic-example
   - whittaker
   - whittaker-biome-map

@@ -1,23 +1,23 @@
 application: Present ranked pathway enrichment in a minimal, label-forward bar layout.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Fifteen synthetic pathway descriptions with adjusted p-values.
-description: A compact KEGG enrichment bar variant with a warm gradient and pathway names written inside the bars.
+description: 将冗长的 KEGG/GO 通路名称直接排入水平条形柱内部以节省论文窄栏左侧留白；单一脚本内置黄橙红暖色无框图例版、蓝黄红全黑字经典版及蓝黄红高显著深色柱反白字版三套样式。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/kegg_top15.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/kegg_top15.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/kegg_top15.csv
+  - data/kegg_top15.csv
 language: R
 licenses:
   code: MIT
@@ -25,54 +25,67 @@ licenses:
   documentation: CC BY 4.0
 moduleId: kegg-variant-inside-label-bar
 packages:
-- ggplot2
-- ragg
-- readr
-plotFamily: enrichment_bar
+  - ggplot2
+  - ragg
+  - readr
+plotFamily: enrichment
 preview:
   bytes: 132470
   mediaType: image/png
   path: preview.png
   sha256: d8f3210db57b0d9ad346063fd64fd23c116ae66a6d6b764a6e47f1be3f9e0aa4
 provenance:
-- note: Prepared from the reviewed Local Published entry kegg-variant-inside-label-bar; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry kegg-variant-inside-label-bar; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/kegg_top15.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/kegg_top15.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 如何用柱内通路名展示 KEGG 富集排序？
 tags:
-- bar
-- enrichment_bar
-- inside
-- kegg
-- kegg-variant-inside-label-bar
-- label
-- variant
+  - KEGG
+  - R
+  - bar
+  - barplot
+  - blue
+  - bw
+  - classic
+  - enrichment
+  - enrichment_bar
+  - ggplot2
+  - inside
+  - inside-label
+  - kegg
+  - kegg-variant-blue-inside-label
+  - kegg-variant-bw-text-classic
+  - kegg-variant-inside-label-bar
+  - label
+  - text
+  - transcriptomics
+  - variant
 thumbnail:
   bytes: 96001
   mediaType: image/jpeg
   path: thumbnail.jpg
   sha256: ee4edad850b5bdd5f825738b54876ebc5b70972ae3029b3f20720889bd7a4d01
-title: KEGG变体条形图（柱内通路名）
-titleEn: KEGG variant bar with inside-bar pathway labels
+title: KEGG柱内通路名富集条形图（三套渐变与反白字样式）
+titleEn: In-Bar Labelled KEGG Enrichment Bar Chart (Three Palette Variants)

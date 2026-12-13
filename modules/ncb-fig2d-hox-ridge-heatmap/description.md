@@ -1,15 +1,19 @@
 # HOX前后轴山脊图加热图
 
-A four-panel HOX expression module combining ridgelines and an average-expression heatmap.
+**English title:** HOX A-P ridgeline with average-expression heatmap
+
+## Scientific question
+
+CS9 猕猴胚胎沿前后轴是否已出现 HOX 组合式 positional code，而不是单纯的越往后表达越高？
+
+## Description
+
+复刻 Nature Cell Biology 2026 Fig. 2d：CS9 猕猴胚胎 31 个 HOX 基因沿 A–P 轴的山脊图 + 行 z-score 热图。2×2 为 HOXA/B/C/D。绘图层使用。
 
 ## Application
 
 Display spatial expression trends along an anterior-posterior axis for HOX groups.
 
-## Data boundary
+## Data profile
 
-A synthetic gene-by-position CSV with one expression value for each AP layer. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+A synthetic gene-by-position CSV with one expression value for each AP layer.

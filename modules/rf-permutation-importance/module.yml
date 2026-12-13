@@ -33,7 +33,7 @@ packages:
   - ggplot2
   - patchwork
   - ragg
-plotFamily: model_evaluation
+plotFamily: forest
 preview:
   bytes: 319438
   mediaType: image/png
@@ -70,7 +70,9 @@ requiredFiles:
 schema: figure-library.personal-module.v1
 scientificQuestion: 在预测土壤多样性指数的随机森林回归模型中，哪些环境变量具有统计显著的置换重要性，且模型在训练集与测试集上的预测拟合表现如何？
 tags:
+  - clinical-prognosis
   - dplyr
+  - forest
   - ggplot2
   - importance
   - model_evaluation

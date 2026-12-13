@@ -4,7 +4,7 @@ codeFiles:
   - code/example.R
   - code/organized.R
 dataProfile: A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.
-description: A portable R module for grouped 100% stacked bars of cell composition, using a fully synthetic sample-level count table.
+description: 展示不同实验组间单细胞亚群构成比例变化：脚本同时提供 100% 竖向堆叠构成柱（直观呈现总体份额）与分面水平百分比标注条（右侧精确标注各亚群百分比数值，便于对比稀有亚群）。
 files:
   - README.md
   - code/example.R
@@ -28,7 +28,7 @@ packages:
   - RColorBrewer
   - dplyr
   - ggplot2
-plotFamily: stacked_bar
+plotFamily: proportion
 preview:
   bytes: 46804
   mediaType: image/png
@@ -60,14 +60,27 @@ requiredFiles:
   - preview.png
   - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: Control 与 HF 的总体细胞构成如何？
 tags:
+  - R
+  - bar
   - cell-composition
+  - cell-proportion
+  - ggplot2
   - group-comparison
+  - horizontal-bar
+  - proportion
   - single-cell
+  - stacked-bar
+  - 分面
+  - 单细胞
+  - 堆叠柱
+  - 水平条形图
+  - 细胞比例
 thumbnail:
   bytes: 28581
   mediaType: image/jpeg
   path: thumbnail.jpg
   sha256: 45f98a42bb65edb46f5cb7c203f268cbdf09f10f675d0a401a166a977990fba1
-title: 分组堆叠柱状细胞构成图
-titleEn: Grouped 100% stacked bars of cell composition
+title: 单细胞分组细胞构成比例图（堆叠柱与水平百分比条）
+titleEn: Single-Cell Group Composition (100% Stacked Bar and Horizontal Fraction Bars)

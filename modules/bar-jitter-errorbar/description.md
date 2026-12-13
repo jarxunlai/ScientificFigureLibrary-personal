@@ -1,16 +1,22 @@
 # 柱状抖动散点误差棒
 
-用柱、抖动点和误差棒展示分组模拟丰度。preview 由 organized.R 渲染；数据为 sample() 模拟，不是论文结果。
+**English title:** Bar jitter errorbar
 
-## 应用
+## Scientific question
+
+组均值与个体点如何同时读出？
+
+## Description
+
+用柱、抖动点和误差棒展示分组丰度。
+
+## Application
 
 展示均值柱、抖动点与误差棒。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据
+## Data profile
 
 脚本内 sample() 模拟的分组丰度，无外部文件。
-
-仅提供绘图示例；上游分析与科学结论未验证。

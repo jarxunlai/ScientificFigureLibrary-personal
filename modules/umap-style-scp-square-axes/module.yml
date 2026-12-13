@@ -1,23 +1,23 @@
 application: Present a compact, equal-aspect embedding with stable axis limits.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic cell-level UMAP coordinates and cell-type labels.
-description: A square-axis UMAP with direct cluster labels and a fixed symmetric coordinate range.
+description: 簇内名称标签 + 等比例方形坐标。原文 SCP::CellDimPlot 并限制 ±12；整理版用 ggplot 复刻。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_umap.csv
+  - data/example_umap.csv
 language: R
 licenses:
   code: MIT
@@ -25,49 +25,56 @@ licenses:
   documentation: CC BY 4.0
 moduleId: umap-style-scp-square-axes
 packages:
-- dplyr
-- ggplot2
-plotFamily: umap_square_axes
+  - dplyr
+  - ggplot2
+plotFamily: embedding
 preview:
   bytes: 379397
   mediaType: image/png
   path: preview.png
   sha256: 2b022d2d11934f1e438c68d0ce79b0d48e9e972d77acae537a0d17aba4666af1
 provenance:
-- note: Prepared from the reviewed Local Published entry umap-style-scp-square-axes; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry umap-style-scp-square-axes; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 在等比例方形坐标下各细胞类型如何分布？
 tags:
-- axes
-- scp
-- square
-- style
-- umap
-- umap-style-scp-square-axes
-- umap_square_axes
+  - R
+  - SCP
+  - UMAP
+  - axes
+  - embedding
+  - ggplot2
+  - scp
+  - single-cell
+  - square
+  - style
+  - umap
+  - umap-style-scp-square-axes
+  - umap_square_axes
+  - 单细胞
 thumbnail:
   bytes: 53368
   mediaType: image/jpeg

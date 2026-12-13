@@ -1,11 +1,19 @@
-# 分组细胞绝对数 dodge 柱状图
+# 单细胞分组与样本级细胞绝对数并列柱状图
 
-适用于比较不同组中各细胞类型的绝对数量。
+**English title:** Grouped and Per-Sample Dodged Single-Cell Count Bar Charts
 
-## 数据结构
+## Scientific question
 
-输入是合成的样本级长表，包含 `Sample_ID`、`Group`、`celltype` 和 `n`。数值仅用于展示版式，不代表患者、实验样本、论文数据或科研结论。
+Control 与 HF 各细胞类型的绝对细胞数如何？
 
-## 公开边界
+## Description
 
-模块只分发清洗后的 R 代码、合成 CSV、重新生成的预览和文档。Local Published 中的来源截图、原始作者代码、内部 evidence、receipt、PDF、日志和本机状态均不在分发范围内。
+按细胞亚群总体丰度排序展示单细胞绝对计数并列柱（柱顶标注千分位细胞数）：同一脚本同时支持按实验组汇总对比（Group dodge）与按组内单样本分面展开对比（Sample dodge）。
+
+## Application
+
+Compare aggregate absolute cell counts between groups for each cell type.
+
+## Data profile
+
+A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.

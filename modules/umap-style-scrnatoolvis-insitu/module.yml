@@ -1,23 +1,23 @@
 application: Place cell-type names in the embedding while retaining a small coordinate cue.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic cell-level UMAP coordinates and cell-type labels.
-description: A directly labelled UMAP with corner arrows standing in for a specialized cluster-axis theme.
+description: 在 UMAP 簇上直接写细胞类型名，角落坐标轴。原文 scRNAtoolVis::clusterCornerAxes；整理版用 ggplot 点 + 簇内标签 + 角落箭头轴近似。这只证明绘图层可执行，不是 UMAP.Rdata / 降维复现。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_umap.csv
+  - data/example_umap.csv
 language: R
 licenses:
   code: MIT
@@ -25,48 +25,56 @@ licenses:
   documentation: CC BY 4.0
 moduleId: umap-style-scrnatoolvis-insitu
 packages:
-- dplyr
-- ggplot2
-plotFamily: umap_in_situ_labels
+  - dplyr
+  - ggplot2
+plotFamily: embedding
 preview:
   bytes: 352498
   mediaType: image/png
   path: preview.png
   sha256: 3bde65ba3832f3072fa825beed8f38b1aa9db8a9c344a6e36eb74a9e5a81d2f1
 provenance:
-- note: Prepared from the reviewed Local Published entry umap-style-scrnatoolvis-insitu; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry umap-style-scrnatoolvis-insitu; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 各细胞类型在 UMAP 上如何分布，且能否在簇内直接读出名称？
 tags:
-- insitu
-- scrnatoolvis
-- style
-- umap
-- umap-style-scrnatoolvis-insitu
-- umap_in_situ_labels
+  - R
+  - UMAP
+  - embedding
+  - ggplot2
+  - insitu
+  - scRNAtoolVis
+  - scrnatoolvis
+  - single-cell
+  - style
+  - umap
+  - umap-style-scrnatoolvis-insitu
+  - umap_in_situ_labels
+  - 单细胞
+  - 细胞注释
 thumbnail:
   bytes: 42749
   mediaType: image/jpeg

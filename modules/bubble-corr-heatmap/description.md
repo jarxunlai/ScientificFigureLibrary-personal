@@ -1,16 +1,22 @@
 # 气泡图加相关性热图
 
-## 需求描述
+**English title:** Bubble corr heatmap
 
-气泡图加相关性热图。preview 由 organized.R 渲染；示例表 exprSet.csv。
+## Scientific question
 
-## 应用场景
+变量间相关如何用气泡与热图同时读出？
+
+## Description
+
+气泡图加相关性热图。示例表 exprSet.csv。
+
+## Application
 
 展示变量间相关强度与热图对照。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据特征
+## Data profile
 
 示例示例表 data/exprSet.csv。

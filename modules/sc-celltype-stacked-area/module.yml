@@ -4,7 +4,7 @@ codeFiles:
   - code/example.R
   - code/organized.R
 dataProfile: A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.
-description: A portable R module for stacked area of cell composition across samples, using a fully synthetic sample-level count table.
+description: 横轴样本 ID，纵轴比例；虚线分隔 Control/HF；NPG 配色；Fibroblasts 在底部。
 files:
   - README.md
   - code/example.R
@@ -29,7 +29,7 @@ packages:
   - forcats
   - ggplot2
   - scales
-plotFamily: stacked_area
+plotFamily: proportion
 preview:
   bytes: 86809
   mediaType: image/png
@@ -61,10 +61,17 @@ requiredFiles:
   - preview.png
   - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 样本间细胞构成如何从 Control 过渡到 HF？
 tags:
+  - R
   - cell-composition
+  - ggplot2
+  - proportion
   - sample-comparison
   - single-cell
+  - 单细胞
+  - 堆叠面积
+  - 细胞比例
 thumbnail:
   bytes: 33730
   mediaType: image/jpeg

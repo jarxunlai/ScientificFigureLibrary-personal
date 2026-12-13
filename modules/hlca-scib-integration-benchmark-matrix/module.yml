@@ -1,23 +1,23 @@
 application: Compare batch-correction and biological-conservation metrics across integration methods and preprocessing settings.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: A newly generated scIB-shaped metrics table used to demonstrate the weighted score display.
-description: A reproducible benchmark-table visualization for comparing integration metrics and weighted scores.
+description: 复刻 Sikkema et al., Nature Medicine 2023 Supplementary Figure 1：在 Human Lung Cell Atlas 固定肺图谱任务上，按 Overall Score 排序比较单细胞整合方法的批次校正与生物学保留。Overall = 0.4 × Batch correction + 0.6 × Bio conservation。计分跟官方 plotSingleTaskRNA.R 完全一致（与 lung_atlas_fixed_summary_scores.csv 的 35 行 Method/Output/Overall Score 最大绝对差 = 0）。Output 图标为 ggplot 矢量重画，不是官方 PNG。未像素级复现期刊排版。版权 ，仅 。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/metrics_scgen_added.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/metrics_scgen_added.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/metrics_scgen_added.csv
+  - data/metrics_scgen_added.csv
 language: R
 licenses:
   code: MIT
@@ -25,57 +25,67 @@ licenses:
   documentation: CC BY 4.0
 moduleId: hlca-scib-integration-benchmark-matrix
 packages:
-- RColorBrewer
-- dplyr
-- ggforce
-- ggplot2
-- grid
-- ragg
-- readr
-- scales
-- stringr
-plotFamily: benchmark_matrix
+  - RColorBrewer
+  - dplyr
+  - ggforce
+  - ggplot2
+  - grid
+  - ragg
+  - readr
+  - scales
+  - stringr
+plotFamily: heatmap
 preview:
   bytes: 400417
   mediaType: image/png
   path: preview.png
   sha256: 59d19e8417a5d473567bca1d70f0daf2f7e9873244d62bfd0b54529de1293b4c
 provenance:
-- note: Prepared from the reviewed Local Published entry hlca-scib-integration-benchmark-matrix; internal Library state is
-    not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry hlca-scib-integration-benchmark-matrix; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/metrics_scgen_added.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/metrics_scgen_added.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 在 HLCA 固定肺图谱上，哪些单细胞整合方法和预处理组合能同时校正批次并保留细胞类型结构？
 tags:
-- benchmark
-- benchmark_matrix
-- hlca
-- hlca-scib-integration-benchmark-matrix
-- integration
-- matrix
-- scib
+  - HLCA
+  - Nature Medicine
+  - R
+  - batch correction
+  - benchmark
+  - benchmark_matrix
+  - bio conservation
+  - dot heatmap
+  - ggplot2
+  - heatmap
+  - hlca
+  - hlca-scib-integration-benchmark-matrix
+  - integration
+  - matrix
+  - microbiome-ecology
+  - scIB
+  - scib
+  - single-cell
 thumbnail:
   bytes: 177581
   mediaType: image/jpeg

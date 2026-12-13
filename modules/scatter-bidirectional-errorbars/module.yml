@@ -1,37 +1,11 @@
-schema: figure-library.personal-module.v1
-moduleId: scatter-bidirectional-errorbars
-title: 双向误差棒散点图
-titleEn: scatter bidirectional errorbars
-description: 同时显示 x、y 方向标记分数区间。xmin/xmax/ymin/ymax 由 runif 模拟。
 application: |-
   -已有成对代谢物标记分数及其 x/y 区间时，用双向误差棒散点看是否落在 y=x 附近。
   -不适合只有点估计没有区间。
-scientificQuestion: 各观测的标记 aKG 与 glutamate 分数是否沿 y=x？
-dataProfile: 40 行模拟。无外部表。
-plotFamily: scatter_errorbar
-language: R
-tags:
-  - R
-  - errorbar
-  - ggplot2
-  - metabolite
-  - scatter
-packages:
-  - dplyr
-  - ggplot2
-  - ragg
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 40 行模拟。无外部表。
+description: 同时显示 x、y 方向标记分数区间。
 files:
   - README.md
   - code/organized.R
@@ -41,31 +15,55 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 121639
-  sha256: b46005aff6668bf5c11a0e70a326c227bcd286e41056e12a54614b66b640b82a
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 14597
-  sha256: 8e0a0a17ee970cf9a9dce09f08bcebe4b2c001689bf67392c39bce0ac0d889d8
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: scatter-bidirectional-errorbars
+packages:
+  - dplyr
+  - ggplot2
+  - ragg
+plotFamily: scatter
+preview:
+  bytes: 121639
+  mediaType: image/png
+  path: preview.png
+  sha256: b46005aff6668bf5c11a0e70a326c227bcd286e41056e12a54614b66b640b82a
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry scatter-bidirectional-errorbars; internal Library state is not
-      distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: authorized_adaptation
-    note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship.
-      Only the declared public files are included.
+  - note: Prepared from the reviewed Local Published entry scatter-bidirectional-errorbars; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship. Only the declared public files are included.
+    type: authorized_adaptation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 各观测的标记 aKG 与 glutamate 分数是否沿 y=x？
+tags:
+  - R
+  - errorbar
+  - ggplot2
+  - metabolite
+  - multi-omics
+  - scatter
+thumbnail:
+  bytes: 14597
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 8e0a0a17ee970cf9a9dce09f08bcebe4b2c001689bf67392c39bce0ac0d889d8
+title: 双向误差棒散点图
+titleEn: Scatter bidirectional errorbars

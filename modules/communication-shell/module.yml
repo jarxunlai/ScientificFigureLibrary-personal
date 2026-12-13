@@ -84,6 +84,7 @@ tags:
   - ragg
   - readr
   - shell
+  - single-cell
   - synthetic-example
 thumbnail:
   bytes: 39680

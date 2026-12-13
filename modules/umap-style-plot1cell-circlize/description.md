@@ -1,15 +1,19 @@
 # 环形Circos风格UMAP
 
-A circular UMAP presentation with cell-type and group rings around the embedding.
+**English title:** Circular circos-style UMAP
+
+## Scientific question
+
+各细胞类型与 Control/Treat 分组在环形布局下如何对应？
+
+## Description
+
+中心 UMAP、外围细胞类型色环与分组蓝/橙弧。原文 plot1cell::plot_circlize；整理版用 ggplot 同心极坐标近似。这只证明绘图层可执行，。
 
 ## Application
 
 Combine a central embedding with categorical rings and group composition arcs.
 
-## Data boundary
+## Data profile
 
-Synthetic UMAP coordinates with celltype and group columns. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Synthetic UMAP coordinates with celltype and group columns.

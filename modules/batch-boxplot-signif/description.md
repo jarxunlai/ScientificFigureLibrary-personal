@@ -1,16 +1,22 @@
 # 批量箱线显著性图
 
-用多组箱线和 Wilcoxon 检验展示模拟评分。preview 由 organized.R 渲染；数据为 runif 模拟，不是论文结果。
+**English title:** Batch boxplot signif
 
-## 应用
+## Scientific question
+
+多指标箱线如何批量对比？
+
+## Description
+
+用多组箱线和 Wilcoxon 检验展示评分。
+
+## Application
 
 展示多面板箱线与组间显著性。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据
+## Data profile
 
 脚本内 runif 模拟的 5 组评分，无外部文件。
-
-仅提供绘图示例；上游分析与科学结论未验证。

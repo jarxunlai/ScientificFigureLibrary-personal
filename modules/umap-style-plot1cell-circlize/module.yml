@@ -1,23 +1,23 @@
 application: Combine a central embedding with categorical rings and group composition arcs.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic UMAP coordinates with celltype and group columns.
-description: A circular UMAP presentation with cell-type and group rings around the embedding.
+description: 中心 UMAP、外围细胞类型色环与分组蓝/橙弧。原文 plot1cell::plot_circlize；整理版用 ggplot 同心极坐标近似。这只证明绘图层可执行，。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/example_umap.csv
+  - data/example_umap.csv
 language: R
 licenses:
   code: MIT
@@ -25,48 +25,55 @@ licenses:
   documentation: CC BY 4.0
 moduleId: umap-style-plot1cell-circlize
 packages:
-- dplyr
-- ggplot2
-plotFamily: circular_umap
+  - dplyr
+  - ggplot2
+plotFamily: embedding
 preview:
   bytes: 203800
   mediaType: image/png
   path: preview.png
   sha256: 7e98a85f94252482a43a7fbc32dab1def49d2881992c6182f8c35c1fbaa2cbf7
 provenance:
-- note: Prepared from the reviewed Local Published entry umap-style-plot1cell-circlize; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry umap-style-plot1cell-circlize; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/example_umap.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/example_umap.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 各细胞类型与 Control/Treat 分组在环形布局下如何对应？
 tags:
-- circlize
-- circular_umap
-- plot1cell
-- style
-- umap
-- umap-style-plot1cell-circlize
+  - Circos
+  - R
+  - UMAP
+  - circlize
+  - circular_umap
+  - embedding
+  - ggplot2
+  - plot1cell
+  - single-cell
+  - style
+  - umap
+  - umap-style-plot1cell-circlize
+  - 单细胞
 thumbnail:
   bytes: 61378
   mediaType: image/jpeg

@@ -1,42 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: colocalization-matrix
-title: 共定位矩阵散点柱状注释
-titleEn: colocalization matrix
-description: 共定位矩阵散点柱状注释。preview 由 organized.R 渲染。
 application: |-
   展示共定位矩阵散点与柱状注释。
 
   - 作为该图类型的 R 代码与布局参考。
   - 在确认前不作为论文结果或上游分析复现。
-scientificQuestion: 共定位矩阵如何读出？
-dataProfile: 示例示例 xlsx/csv。
-plotFamily: scatter
-language: R
-tags:
-  - R
-  - ggplot2
-  - personal-gallery
-  - scatter
-packages:
-  - dplyr
-  - ggplot2
-  - readxl
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles:
-  - data/data.xlsx
-  - data/group.csv
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - data/data.xlsx
-  - data/group.csv
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 示例示例 xlsx/csv。
+description: 共定位矩阵如何读出？ 展示共定位矩阵散点与柱状注释。
 files:
   - README.md
   - code/organized.R
@@ -48,30 +19,58 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 175200
-  sha256: bb283ce7cf23db7c271724e5bd5ed50518d6d39276aa4882bfe9de885c310c91
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 15086
-  sha256: 109b14c6a193fd328783644fa2976dd5aea0a398221a7bfb6931f767f99cfd0f
-  mediaType: image/jpeg
+inputFiles:
+  - data/data.xlsx
+  - data/group.csv
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: colocalization-matrix
+packages:
+  - dplyr
+  - ggplot2
+  - readxl
+plotFamily: heatmap_scatter
+preview:
+  bytes: 175200
+  mediaType: image/png
+  path: preview.png
+  sha256: bb283ce7cf23db7c271724e5bd5ed50518d6d39276aa4882bfe9de885c310c91
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry colocalization-matrix; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: clean_room_transformation
-    note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and
-      machine-local state are excluded.
+  - note: Prepared from the reviewed Local Published entry colocalization-matrix; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - data/data.xlsx
+  - data/group.csv
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 共定位矩阵如何读出？
+tags:
+  - R
+  - ggplot2
+  - heatmap
+  - personal-gallery
+  - scatter
+thumbnail:
+  bytes: 15086
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: 109b14c6a193fd328783644fa2976dd5aea0a398221a7bfb6931f767f99cfd0f
+title: 共定位矩阵散点柱状注释
+titleEn: Colocalization matrix

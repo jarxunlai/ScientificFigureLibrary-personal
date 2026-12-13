@@ -4,7 +4,7 @@ codeFiles:
   - code/example.R
   - code/organized.R
 dataProfile: A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.
-description: A portable R module for cell type to group sankey, using a fully synthetic sample-level count table.
+description: 左侧细胞类型节点按类型着色，右侧 HF/控制分组节点着色，带 celltype 与 group 图例。原文使用 scop::CellStatPlot；整理版用 ggforce 平行集近似。这只证明绘图层可执行，。
 files:
   - README.md
   - code/example.R
@@ -60,10 +60,18 @@ requiredFiles:
   - preview.png
   - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 各细胞类型如何流向 Control 与 HF？
 tags:
+  - R
   - cell-composition
+  - flow
+  - ggforce
+  - ggplot2
   - sankey
   - single-cell
+  - 单细胞
+  - 桑基图
+  - 细胞比例
 thumbnail:
   bytes: 43786
   mediaType: image/jpeg

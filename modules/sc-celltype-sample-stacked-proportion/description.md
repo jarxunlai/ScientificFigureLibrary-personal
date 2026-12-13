@@ -1,11 +1,19 @@
 # 样本堆叠比例加总数柱状图
 
-适用于同时展示每个样本的细胞组成、总细胞数和分组。
+**English title:** Sample stacked proportions with totals
 
-## 数据结构
+## Scientific question
 
-输入是合成的样本级长表，包含 `Sample_ID`、`Group`、`celltype` 和 `n`。数值仅用于展示版式，不代表患者、实验样本、论文数据或科研结论。
+每个样本的细胞构成和总细胞数是什么？
 
-## 公开边界
+## Description
 
-模块只分发清洗后的 R 代码、合成 CSV、重新生成的预览和文档。Local Published 中的来源截图、原始作者代码、内部 evidence、receipt、PDF、日志和本机状态均不在分发范围内。
+100% 堆叠柱；内部百分比；柱顶 n=；Control/HF 分面。
+
+## Application
+
+Show per-sample cell-type proportions with sample totals and group facets.
+
+## Data profile
+
+A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.

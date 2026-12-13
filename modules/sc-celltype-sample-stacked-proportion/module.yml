@@ -4,7 +4,7 @@ codeFiles:
   - code/example.R
   - code/organized.R
 dataProfile: A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.
-description: A portable R module for sample stacked proportions with totals, using a fully synthetic sample-level count table.
+description: 100% 堆叠柱；内部百分比；柱顶 n=；Control/HF 分面。
 files:
   - README.md
   - code/example.R
@@ -29,7 +29,7 @@ packages:
   - forcats
   - ggplot2
   - scales
-plotFamily: stacked_bar
+plotFamily: proportion
 preview:
   bytes: 103113
   mediaType: image/png
@@ -61,10 +61,16 @@ requiredFiles:
   - preview.png
   - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 每个样本的细胞构成和总细胞数是什么？
 tags:
+  - R
   - cell-composition
+  - ggplot2
   - proportion
   - single-cell
+  - 单细胞
+  - 堆叠柱
+  - 细胞比例
 thumbnail:
   bytes: 49208
   mediaType: image/jpeg

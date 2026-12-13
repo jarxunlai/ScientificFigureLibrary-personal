@@ -1,39 +1,13 @@
-schema: figure-library.personal-module.v1
-moduleId: boxplot-paired-lines
-title: 带连线箱线图
-titleEn: boxplot paired lines
-description: 用配对箱线和个体连线展示模拟处理前后。preview 由 organized.R 渲染；数据为 rnorm 模拟，不是论文结果。
 application: |-
   展示配对箱线与个体连线。
 
   - 作为该图类型的 R 代码与布局参考。
   - 在确认前不作为论文结果或上游分析复现。
-scientificQuestion: 配对测量的个体变化如何读出？
-dataProfile: 脚本内 rnorm 模拟的配对处理，无外部文件。
-plotFamily: boxplot
-language: R
-tags:
-  - R
-  - boxplot
-  - ggplot2
-  - personal-gallery
-packages:
-  - RColorBrewer
-  - dplyr
-  - ggplot2
-  - ggpubr
+canonicalCode: code/organized.R
 codeFiles:
   - code/organized.R
-inputFiles: []
-canonicalCode: code/organized.R
-requiredFiles:
-  - README.md
-  - code/organized.R
-  - description.md
-  - docs/doc-description.md
-  - module.yml
-  - preview.png
-  - thumbnail.jpg
+dataProfile: 脚本内 rnorm 模拟的配对处理，无外部文件。
+description: 在配对前后（Baseline vs Treated / 0M vs 3M）箱线与散点分布上叠加每名个体的平滑三次贝塞尔轨迹连线及配对 Wilcoxon 检验 P 值，直观呈现组水平分布偏移与个体响应方向一致性。
 files:
   - README.md
   - code/organized.R
@@ -43,30 +17,59 @@ files:
   - preview.png
   - provenance.md
   - thumbnail.jpg
-preview:
-  path: preview.png
-  bytes: 91972
-  sha256: 534b2bef7dd14e42d6489d1b657902e2fb1eec5257b0025ab1a9d60cbde02f11
-  mediaType: image/png
-thumbnail:
-  path: thumbnail.jpg
-  bytes: 15956
-  sha256: 8850d321f222eedd715c3669a36ce8625963c2702f46ce42e95f7fd3916baa64
-  mediaType: image/jpeg
+inputFiles: []
+language: R
 licenses:
   code: MIT
   content: CC-BY-4.0
   documentation: CC BY 4.0
-publisher:
-  reviewStatus: approved
-  executionStatus: not_run
-  executionScope: unknown
+moduleId: boxplot-paired-lines
+packages:
+  - dplyr
+  - ggforce
+  - ggplot2
+  - tidyr
+plotFamily: boxplot
+preview:
+  bytes: 104730
+  mediaType: image/png
+  path: preview.png
+  sha256: 9d09302e43ea88b33e9a015c0d79293dd1ce9a4d22ddbc9d670b82d8a8043637
 provenance:
-  - type: local_published_cleaning
-    note: Prepared from the reviewed Local Published entry boxplot-paired-lines; internal Library state is not distributed.
-  - type: public_input_scope
-    note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation
-      claims are not inherited.
-  - type: authorized_adaptation
-    note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship.
-      Only the declared public files are included.
+  - note: Prepared from the reviewed Local Published entry boxplot-paired-lines; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Only explicitly selected public input assets are distributed; Local Published execution and scientific-validation claims are not inherited.
+    type: public_input_scope
+  - note: Adapted implementation redistributed with contributor authorization. This is not a claim of original authorship. Only the declared public files are included.
+    type: authorized_adaptation
+publisher:
+  executionScope: unknown
+  executionStatus: not_run
+  reviewStatus: approved
+requiredFiles:
+  - README.md
+  - code/organized.R
+  - description.md
+  - docs/doc-description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
+schema: figure-library.personal-module.v1
+scientificQuestion: 配对测量的个体变化如何读出？
+tags:
+  - R
+  - bezier
+  - boxplot
+  - ggplot2
+  - paired
+  - paired-boxplot
+  - personal-gallery
+  - synthetic-example
+  - wilcoxon
+thumbnail:
+  bytes: 33568
+  mediaType: image/jpeg
+  path: thumbnail.jpg
+  sha256: e1e7ee2a48d6d8feb1d9722e00a5861e1a44c4e5f420855e654c955c78b30870
+title: 配对箱线散点与贝塞尔个体连线图
+titleEn: Paired Boxplot with Jittered Points and Bezier Subject Lines

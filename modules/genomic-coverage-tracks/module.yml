@@ -42,7 +42,7 @@ packages:
   - patchwork
   - ragg
   - scales
-plotFamily: genomic_track
+plotFamily: manhattan
 preview:
   bytes: 376776
   mediaType: image/png
@@ -85,6 +85,8 @@ scientificQuestion: "在目标真核基因位点（chr2: 86,784,500–86,808,500
 tags:
   - coverage
   - dplyr
+  - epigenomics
+  - genome
   - genomic
   - genomic-coverage-tracks
   - genomic_track
@@ -93,6 +95,7 @@ tags:
   - r-plot
   - ragg
   - scales
+  - single-cell
   - synthetic-example
   - tracks
 thumbnail:

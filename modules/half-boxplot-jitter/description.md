@@ -1,16 +1,22 @@
 # 分半箱线抖动散点图
 
-用半箱线和抖动点展示模拟分组。preview 由 organized.R 渲染；数据为 rnorm 模拟，不是论文结果。ggplot2 4 下 gghalves 失败时整理版用箱线+jitter 近似。
+**English title:** Half-Boxplot with Half-Side Jittered Points
 
-## 应用
+## Scientific question
+
+组分布与个体点如何同时读出？
+
+## Description
+
+在同一分类坐标左侧绘制真实分半箱线（上下须端帽、Q1–Q3 半箱体、中位线与离群点），右侧并排绘制按亚组着色的半侧抖动散点；纯 ggplot2 原生几何层实现，无需 gghalves 即可完全兼容 ggplot2 4.x。
+
+## Application
 
 展示分半箱线与抖动点。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据
+## Data profile
 
 脚本内 rnorm 模拟的分组值，无外部文件。
-
-仅提供绘图示例；上游分析与科学结论未验证。

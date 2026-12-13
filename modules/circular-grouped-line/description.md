@@ -1,16 +1,22 @@
 # 环形分组折线图
 
-用极坐标分组折线展示多组模拟曲线。preview 由 organized.R 渲染；数据为 runif 模拟，不是论文结果。
+**English title:** Circular grouped line
 
-## 应用
+## Scientific question
+
+环形分组趋势如何读出？
+
+## Description
+
+环形分组趋势如何读出？ 展示环形分组折线。 环形分组折线图标准科研版式布局（基于 ggplot2/dplyr 实现），包含完整坐标轴、分组色板与统计图层编码。
+
+## Application
 
 展示环形分组折线。
 
 - 作为该图类型的 R 代码与布局参考。
 - 在确认前不作为论文结果或上游分析复现。
 
-## 数据
+## Data profile
 
 脚本内 runif 模拟的 4 大组×10 小组折线，无外部文件。
-
-仅提供绘图示例；上游分析与科学结论未验证。

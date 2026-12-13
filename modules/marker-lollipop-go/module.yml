@@ -30,7 +30,7 @@ packages:
   - ggplot2
   - patchwork
   - ragg
-plotFamily: composite_enrichment
+plotFamily: enrichment
 preview:
   bytes: 300083
   mediaType: image/png
@@ -67,6 +67,7 @@ schema: figure-library.personal-module.v1
 scientificQuestion: 各细胞状态能识别到多少标记基因，其代表性 GO 主题和富集显著性如何对应？
 tags:
   - composite_enrichment
+  - enrichment
   - ggplot2
   - go
   - lollipop
@@ -75,6 +76,7 @@ tags:
   - patchwork
   - r-plot
   - ragg
+  - single-cell
   - synthetic-example
 thumbnail:
   bytes: 43579

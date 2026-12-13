@@ -1,15 +1,19 @@
 # 方形坐标轴UMAP
 
-A square-axis UMAP with direct cluster labels and a fixed symmetric coordinate range.
+**English title:** Square-axis labelled UMAP
+
+## Scientific question
+
+在等比例方形坐标下各细胞类型如何分布？
+
+## Description
+
+簇内名称标签 + 等比例方形坐标。原文 SCP::CellDimPlot 并限制 ±12；整理版用 ggplot 复刻。
 
 ## Application
 
 Present a compact, equal-aspect embedding with stable axis limits.
 
-## Data boundary
+## Data profile
 
-Synthetic cell-level UMAP coordinates and cell-type labels. The included inputs are for plotting-layer demonstration and do not assert reproduction of an upstream analysis or scientific conclusion.
-
-## Distribution boundary
-
-Only the files declared in `module.yml` are distributed. Source/reference images, PDFs, internal Library records, logs, credentials, and machine-local state are excluded.
+Synthetic cell-level UMAP coordinates and cell-type labels.

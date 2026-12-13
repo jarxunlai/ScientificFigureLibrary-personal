@@ -1,23 +1,23 @@
 application: Show group separation and sample labels in a clean PCA panel.
 canonicalCode: code/organized.R
 codeFiles:
-- code/example.R
-- code/organized.R
+  - code/example.R
+  - code/organized.R
 dataProfile: Synthetic sample-level coordinates with sample, group, PC1, and PC2 columns.
-description: A four-group PCA presentation with confidence ellipses, outlined points, and direct sample labels.
+description: 作者 ggplot 美化段：椭圆 + 黑描边点 + healthy/NAFLD/NASH/obese 配色。坐标合成。
 files:
-- README.md
-- code/example.R
-- code/organized.R
-- data/pca_df.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- provenance.md
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/pca_df.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - provenance.md
+  - thumbnail.jpg
 inputFiles:
-- data/pca_df.csv
+  - data/pca_df.csv
 language: R
 licenses:
   code: MIT
@@ -25,49 +25,56 @@ licenses:
   documentation: CC BY 4.0
 moduleId: nature-metabolome-style-pca
 packages:
-- ggplot2
-- ggrepel
-- ragg
-- readr
-plotFamily: pca
+  - ggplot2
+  - ggrepel
+  - ragg
+  - readr
+plotFamily: embedding
 preview:
   bytes: 133430
   mediaType: image/png
   path: preview.png
   sha256: 170dbde30a674ae6d8adb4e721da45eb3b096c46881e7bdbae3bd72262cf4d17
 provenance:
-- note: Prepared from the reviewed Local Published entry nature-metabolome-style-pca; internal Library state is not distributed.
-  type: local_published_cleaning
-- note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
-  type: synthetic_data
-- note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local
-    state are excluded.
-  type: clean_room_transformation
+  - note: Prepared from the reviewed Local Published entry nature-metabolome-style-pca; internal Library state is not distributed.
+    type: local_published_cleaning
+  - note: Example inputs were generated for portable execution and do not represent real samples or scientific conclusions.
+    type: synthetic_data
+  - note: Only files listed in this manifest are distributed; source/reference images, PDFs, logs, receipts, and machine-local state are excluded.
+    type: clean_room_transformation
 publisher:
   evidence:
-  - README.md
-  - data_schema.yml
-  - preview.png
+    - README.md
+    - data_schema.yml
+    - preview.png
   executionScope: synthetic_data
   executionStatus: passed
   reviewStatus: approved
 requiredFiles:
-- README.md
-- code/example.R
-- code/organized.R
-- data/pca_df.csv
-- data_schema.yml
-- description.md
-- module.yml
-- preview.png
-- thumbnail.jpg
+  - README.md
+  - code/example.R
+  - code/organized.R
+  - data/pca_df.csv
+  - data_schema.yml
+  - description.md
+  - module.yml
+  - preview.png
+  - thumbnail.jpg
 schema: figure-library.personal-module.v1
+scientificQuestion: 四疾病分组在 PC1/PC2 上如何分离？
 tags:
-- metabolome
-- nature
-- nature-metabolome-style-pca
-- pca
-- style
+  - Nature
+  - PCA
+  - R
+  - ellipse
+  - embedding
+  - ggplot2
+  - metabolome
+  - multi-omics
+  - nature
+  - nature-metabolome-style-pca
+  - pca
+  - style
 thumbnail:
   bytes: 35699
   mediaType: image/jpeg

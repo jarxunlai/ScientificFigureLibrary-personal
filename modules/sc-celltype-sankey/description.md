@@ -1,11 +1,19 @@
 # 细胞类型到分组桑基图
 
-适用于展示不同细胞类型向实验分组汇总后的数量流向。
+**English title:** Cell type to group Sankey
 
-## 数据结构
+## Scientific question
 
-输入是合成的样本级长表，包含 `Sample_ID`、`Group`、`celltype` 和 `n`。数值仅用于展示版式，不代表患者、实验样本、论文数据或科研结论。
+各细胞类型如何流向 Control 与 HF？
 
-## 公开边界
+## Description
 
-模块只分发清洗后的 R 代码、合成 CSV、重新生成的预览和文档。Local Published 中的来源截图、原始作者代码、内部 evidence、receipt、PDF、日志和本机状态均不在分发范围内。
+左侧细胞类型节点按类型着色，右侧 HF/控制分组节点着色，带 celltype 与 group 图例。原文使用 scop::CellStatPlot；整理版用 ggforce 平行集近似。这只证明绘图层可执行，。
+
+## Application
+
+Show aggregate flows from cell types to experimental groups with parallel-set ribbons.
+
+## Data profile
+
+A sample-level long table with Sample_ID, Group, celltype, and n. All distributed values are newly generated synthetic examples.

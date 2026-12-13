@@ -1,15 +1,14 @@
 # =============================================================================
-# 带连线箱线图
-# organized：线性脚本 + 中文分节；路径相对本条目目录
-# =============================================================================
+# 配对箱线散点连线图（分面贝塞尔曲线配对 & 双时间点虚线配对双样式）
+# 纯 ggplot2 + ggforce 原生实现，内建配对 Wilcoxon 显著性标注，兼容 ggplot2 4.x
 # =============================================================================
 
 script_dir <- tryCatch(
-  dirname(normalizePath(sys.frame(1)$ofile)),
+  dirname(normalizePath(sys.frame(1)$ofile, winslash = "/")),
   error = function(e) {
     args <- commandArgs(trailingOnly = FALSE)
     file_arg <- grep("^--file=", args, value = TRUE)
-    if (length(file_arg)) dirname(normalizePath(sub("^--file=", "", file_arg))) else normalizePath(getwd())
+    if (length(file_arg)) dirname(normalizePath(sub("^--file=", "", file_arg), winslash = "/")) else normalizePath(getwd(), winslash = "/")
   }
 )
 root <- if (basename(script_dir) == "code") dirname(script_dir) else script_dir
@@ -20,133 +19,88 @@ suppressPackageStartupMessages({
   library(ggplot2)
   library(dplyr)
   library(tidyr)
-  library(readr)
-  library(tibble)
-  library(stringr)
-  library(forcats)
+  library(ggforce)
 })
 
-# 载入R包：
-library(ggplot2)
-library(RColorBrewer)
-library(ggpubr) 
+# ---- 样式一（主预览）：多分面配对箱线 + 平滑三次贝塞尔个体连线 + 配对检验 P 值 ----
+set.seed(20260912)
+classes <- c("Cohort A", "Cohort B", "Cohort C")
+paired_df <- bind_rows(lapply(seq_along(classes), function(k) {
+  n_sub <- 14
+  base_val <- rnorm(n_sub, mean = 0.2 * k, sd = 0.75)
+  shift <- c(0.85, 0.18, -0.72)[k]
+  after_val <- base_val + shift + rnorm(n_sub, 0, 0.38)
+  bind_rows(
+    data.frame(subject = paste0(classes[k], "_", seq_len(n_sub)), class = classes[k], treatment = "Baseline", x_num = 1, value = base_val),
+    data.frame(subject = paste0(classes[k], "_", seq_len(n_sub)), class = classes[k], treatment = "Treated",  x_num = 2, value = after_val)
+  )
+}))
+paired_df$treatment <- factor(paired_df$treatment, levels = c("Baseline", "Treated"))
+paired_df$class <- factor(paired_df$class, levels = classes)
 
-# 构建模拟数据：
-set.seed(2000)
-data <- data.frame(BAI2013 = rnorm(60),
-                   class = rep(rep(letters[1:3], each=10),2),
-                   treatment = rep(c("elevated","ambient"),each=30),
-                   index=rep(seq(1,30),2))
+# 构造每名受试者从 x=1 到 x=2 的四控制点三次贝塞尔曲线
+wide_df <- paired_df %>%
+  select(subject, class, treatment, value) %>%
+  pivot_wider(names_from = treatment, values_from = value)
 
-head(data)
-#      BAI2013 class treatment index
-# 1  0.9001420     a  elevated     1
-# 2 -1.1733458     a  elevated     2
-# 3 -0.8974854     a  elevated     3
-# 4 -1.4445014     a  elevated     4
-# 5 -0.3310136     a  elevated     5
-# 6 -2.9006290     a  elevated     6
+bezier_df <- bind_rows(
+  wide_df %>% transmute(subject, class, pt_order = 1L, x = 1.00, y = Baseline),
+  wide_df %>% transmute(subject, class, pt_order = 2L, x = 1.32, y = Baseline),
+  wide_df %>% transmute(subject, class, pt_order = 3L, x = 1.68, y = Treated),
+  wide_df %>% transmute(subject, class, pt_order = 4L, x = 2.00, y = Treated)
+) %>%
+  arrange(class, subject, pt_order)
 
-# 设置颜色模式：
-palette <- c(brewer.pal(7,"Set2")[c(4,5)])
+pval_df <- wide_df %>%
+  group_by(class) %>%
+  summarise(
+    p = wilcox.test(Treated, Baseline, paired = TRUE, exact = FALSE)$p.value,
+    y_pos = max(c(Baseline, Treated)) + 0.35,
+    label = ifelse(p < 0.001, sprintf("Paired Wilcoxon p = %.2e", p), sprintf("Paired Wilcoxon p = %.3f", p)),
+    .groups = "drop"
+  )
 
+pal_pair <- c("Baseline" = "#8da0cb", "Treated" = "#fc8d62")
 
-###### 使用ggpaired函数 ###########
-# ggpaired是ggpurb包中绘制配对箱线图的函数
-ggpaired(data, x = "treatment", y = "BAI2013",
-         fill = "treatment",  # fill指定分组变量：
-         palette = palette,  # 颜色
-         line.color = "grey50", # 散点连线颜色
-         line.size = 0.15,  # 连线粗细
-         point.size = 1.5,  # 散点大小
-         width=0.6,  # 箱线图宽度
-         facet.by = "class",  # 分面变量
-         short.panel.labs = FALSE)+
-  # 添加显著性检验：
-  stat_compare_means(paired = TRUE)+
-  # 设置主题：
-  theme_minimal()+
-  theme(strip.background = element_rect(fill="grey90"),
-        strip.text = element_text(size=13,face="plain",color="black"),
-        axis.title=element_text(size=13,face="plain",color="black"),
-        axis.text = element_text(size=11,face="plain",color="black"),
-        panel.background=element_rect(colour="black",fill=NA),
-        panel.grid=element_blank(),
-        legend.position="none",
-        legend.background=element_rect(colour=NA,fill=NA),
-        axis.ticks=element_line(colour="black"))
+p_faceted <- ggplot(paired_df, aes(x = x_num, y = value)) +
+  stat_boxplot(
+    aes(group = treatment, color = treatment),
+    geom = "errorbar", width = 0.16, linewidth = 0.45
+  ) +
+  geom_boxplot(
+    aes(group = treatment, fill = treatment),
+    width = 0.36, alpha = 0.78, color = "grey20", outlier.shape = NA, linewidth = 0.45
+  ) +
+  ggforce::geom_bezier(
+    data = bezier_df,
+    aes(x = x, y = y, group = subject),
+    color = "grey35", alpha = 0.55, linewidth = 0.35
+  ) +
+  geom_point(
+    aes(fill = treatment),
+    shape = 21, color = "grey15", size = 2.1, stroke = 0.35
+  ) +
+  geom_text(
+    data = pval_df,
+    aes(x = 1.5, y = y_pos, label = label),
+    inherit.aes = FALSE, size = 3.3, color = "grey15"
+  ) +
+  facet_wrap(~ class, nrow = 1) +
+  scale_x_continuous(breaks = c(1, 2), labels = c("Baseline", "Treated"), limits = c(0.55, 2.45)) +
+  scale_y_continuous(expand = expansion(mult = c(0.06, 0.12))) +
+  scale_fill_manual(values = pal_pair) +
+  scale_color_manual(values = pal_pair) +
+  labs(x = NULL, y = "Normalized score") +
+  theme_classic(base_size = 11) +
+  theme(
+    legend.position = "none",
+    strip.background = element_rect(fill = "#f2f3ee", color = "grey30", linewidth = 0.5),
+    strip.text = element_text(size = 11, face = "bold", color = "black"),
+    panel.border = element_rect(color = "grey30", fill = NA, linewidth = 0.5),
+    axis.text = element_text(color = "black", size = 10)
+  )
 
-ggsave(file.path(out_dir, "boxplot_line.pdf"), height = 5, width = 8)
-
-
-############### 使用ggplot2绘制 ###########
-library(reshape2)
-library(ggforce)
-library(dplyr)
-
-
-# 构建贝塞尔曲线所需数据：
-type <- as.character(unique(data$class))
-
-df_bezier <- data.frame(matrix(ncol = 4, nrow = 0))
-colnames(df_bezier) <- c("index","treatment","class","value")
-
-for (i in 1:length(type)){
-  data0<-data[data$class==type[i],]
-  
-  data1<-split(data0,data0$treatment)
-  
-  data2<-data.frame(ambient=data1$ambient[,1],
-                    elevated=data1$elevated[,1],
-                    index=data1$ambient[,4])
-  
-  colnames(data2)<-c(1,2,"index")
-  data2$'1.3'<-data2$'1'
-  data2$'1.7'<-data2$'2'
-  
-  data3 <- melt(data2,id="index",variable.name ="treatment")
-  data3$treatment <- as.numeric((as.character(data3$treatment)))
-  
-  data4<-arrange(data3,index,treatment) 
-  data4$class<-type[i]
-  
-  df_bezier<-rbind(df_bezier,data4)
-}
-
-
-# 绘图：
-# [local-repro skipped dangling ggplot+] ggplot(data)+
-    # 箱线图：
-    geom_boxplot(aes(x = factor(treatment), y = BAI2013,fill=factor(treatment)),
-                 width=0.35,position = position_dodge(0),size=0.5,outlier.size = 0) + 
-    # 散点：
-    geom_point(aes(x = factor(treatment), y = BAI2013,fill=factor(treatment)),
-               shape=21,colour="black",size=2)+
-    # geom_bezier函数创建贝塞尔曲线：
-    geom_bezier(data=df_bezier,
-                aes(x= treatment, y = value, 
-                    group = index,linetype = 'cubic'),
-                size=0.25,colour="grey20") +
-    # 设置填充颜色
-    scale_fill_manual(values=brewer.pal(7,"Set2")[c(4,5)])+
-    # 添加显著性检验：
-    stat_compare_means(aes(x = factor(treatment), y = BAI2013),
-                       paired = TRUE, method = "t.test")+
-    # 分面：
-    facet_grid(.~class, labeller = label_both)+
-    # X轴y轴标题：
-    labs(x="treatment",y="Value")+
-    # 设置主题：
-    theme_minimal()+
-    theme(text = element_text(family = "serif"),  # 全部改成新罗马字体
-        strip.background = element_rect(fill="#eaeae0", color = "#dcddcf"),  # 分面颜色
-        strip.text = element_text(size=15,face="plain",color="black"),
-        axis.title=element_text(size=13,face="plain",color="black"),
-        axis.text = element_text(size=11,face="plain",color="black"),
-        panel.background=element_rect(colour="black",fill=NA),
-        panel.grid.minor=element_blank(),
-        legend.position="none",
-        legend.background=element_rect(colour=NA,fill=NA),
-        axis.ticks=element_line(colour="black"))
-
-ggsave(file.path(out_dir, "boxplot_besier.pdf"), height = 5, width = 8)
+ggsave(file.path(out_dir, "paired_boxplot_bezier.pdf"), p_faceted, width = 8.6, height = 4.4, bg = "white")
+ggsave(file.path(out_dir, "paired_boxplot_bezier.png"), p_faceted, width = 8.6, height = 4.4, dpi = 240, bg = "white")
+ggsave(file.path(root, "preview.png"), p_faceted, width = 8.6, height = 4.4, dpi = 240, bg = "white")
+message("wrote paired_boxplot_bezier preview.png")
