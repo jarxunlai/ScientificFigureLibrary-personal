@@ -3,19 +3,19 @@
   "catalog": {
     "bytes": 1115895,
     "mediaType": "application/json",
-    "sha256": "7654a888da61d41203a9f6b0f2c0381644d9f22e74d6067815cc906e24eb2022",
-    "url": "https://raw.githubusercontent.com/jarxunlai/ScientificFigureLibrary-personal/cbe37ee29636e303312efbec19864220acc69fc1/snapshots/8/module-catalog.json"
+    "sha256": "7e784301b149137e40f0949da6e8f44157d3ad9df7a593ce179b93152152ab94",
+    "url": "https://raw.githubusercontent.com/jarxunlai/ScientificFigureLibrary-personal/6394b72ab5e832b7df1b829c077dc07c841f09a4/snapshots/9/module-catalog.json"
   },
-  "generatedAt": "2026-12-13T08:37:21.000Z",
+  "generatedAt": "2026-12-13T08:49:25.000Z",
   "previews": {
-    "bytes": 53053293,
+    "bytes": 53033829,
     "mediaType": "application/zip",
-    "sha256": "1d98ee27c3eae807625332c1879ab41a055318c9bf98e0c011fd916d22094eae",
-    "url": "https://raw.githubusercontent.com/jarxunlai/ScientificFigureLibrary-personal/cbe37ee29636e303312efbec19864220acc69fc1/snapshots/8/module-previews.zip"
+    "sha256": "01a4a9f686117608acd8642c316b00407912629cd8ec5f95a7cdfbf7fc75c3bd",
+    "url": "https://raw.githubusercontent.com/jarxunlai/ScientificFigureLibrary-personal/6394b72ab5e832b7df1b829c077dc07c841f09a4/snapshots/9/module-previews.zip"
   },
   "providerId": "io.github.jarxunlai.personal-figures",
   "schema": "figure-library.provider-source-manifest.v1",
-  "sequence": 8,
+  "sequence": 9,
   "tombstones": [
     "circular-gene-heatmap-venn",
     "correlation-figure-case-collection",

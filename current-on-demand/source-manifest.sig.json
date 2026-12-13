@@ -1,7 +1,7 @@
 {
   "algorithm": "Ed25519",
   "keyId": "3d20f50049b44e3d45ceef1c4f4a640656608c0ebbb9c35f9ab4857395785f69",
-  "manifestSha256": "cfe976ce7c761728a625c527748a16f8ca916a180c6646e0b2066263a80c6945",
+  "manifestSha256": "b040475874b1971c28634795120ea6ba553fff4873f7745a2d2c5d3fe279a016",
   "schema": "figure-library.provider-source-signature.v1",
-  "signatureBase64": "qbgQaflHmATR7u+N8CZeZA7Fjimy6IqbiHpQERL7CGS189vq3Wua7y+BEssqqFpyQxmDFqkDuqfKJoYXDrA2CQ=="
+  "signatureBase64": "V6l3KXntQlBOYwFtCnRY3mp9RtyB96dXXs2qlcKAHZlbCQy5NM6N/u9gZhiPptehAEVAru2si6v2RzTaY1bjAw=="
 }
