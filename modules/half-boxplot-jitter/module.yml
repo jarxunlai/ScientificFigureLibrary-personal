@@ -63,9 +63,9 @@ tags:
   - microbiome-ecology
   - personal-gallery
 thumbnail:
-  bytes: 44347
+  bytes: 34673
   mediaType: image/jpeg
   path: thumbnail.jpg
-  sha256: 5151c5a3f630e6d31e90cceb5f88b63e9de7072ed4f8fe3c3f490880bba35f08
+  sha256: b85e88dff9fd246d85054f4deafb40d0430a544cd72f5c3713628a26b5e804b1
 title: 分半箱线抖动散点图
 titleEn: Half-Boxplot with Half-Side Jittered Points

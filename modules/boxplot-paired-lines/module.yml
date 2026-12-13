@@ -67,9 +67,9 @@ tags:
   - synthetic-example
   - wilcoxon
 thumbnail:
-  bytes: 33568
+  bytes: 27475
   mediaType: image/jpeg
   path: thumbnail.jpg
-  sha256: e1e7ee2a48d6d8feb1d9722e00a5861e1a44c4e5f420855e654c955c78b30870
+  sha256: 2b27986d4ad7fa38d7498dd8fb903535af74eb48652d672b826272905bce97a0
 title: 配对箱线散点与贝塞尔个体连线图
 titleEn: Paired Boxplot with Jittered Points and Bezier Subject Lines
