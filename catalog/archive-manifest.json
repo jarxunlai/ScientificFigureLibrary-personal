@@ -176,7 +176,7 @@
       "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 132779,
+      "bytes": 124807,
       "file": "archives/boxplot-paired-lines.zip",
       "files": [
         "README.md",
@@ -189,8 +189,8 @@
         "thumbnail.jpg"
       ],
       "moduleId": "boxplot-paired-lines",
-      "sha256": "6d09b5d7fbf11992c8464f8469b060019f0dba7a029dc8b43b9971ecabad3bca",
-      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
+      "sha256": "ad453277a91ceaeea3dbf2fd3d44ef528bda9a95baa46f5efef9ce372b90881e",
+      "sourceCommit": "f2a7088ffa18de9506b0030c627736ed26dd87f6"
     },
     {
       "bytes": 149251,
@@ -1739,7 +1739,7 @@
       "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
     },
     {
-      "bytes": 203381,
+      "bytes": 191886,
       "file": "archives/half-boxplot-jitter.zip",
       "files": [
         "README.md",
@@ -1752,8 +1752,8 @@
         "thumbnail.jpg"
       ],
       "moduleId": "half-boxplot-jitter",
-      "sha256": "c9d9f262449aeca0206c31496906977bdb14ca2ae82de477b153368f36683199",
-      "sourceCommit": "62612a25413f58ba59739b62957ef33bf68d141b"
+      "sha256": "c42da2628fb3bc400b3e6ce86a397e470ab2c3cc72fa4e6df8daeb5b50eb8678",
+      "sourceCommit": "f2a7088ffa18de9506b0030c627736ed26dd87f6"
     },
     {
       "bytes": 217968,
